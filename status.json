@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T20:20:09.915Z",
+  "updatedAt": "2026-11-29T01:24:44.040Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-11-28T20:20:09.908Z",
-    "lastSuccessAt": "2026-11-28T20:20:09.908Z",
+    "lastCheckedAt": "2026-11-29T01:24:43.961Z",
+    "lastSuccessAt": "2026-11-29T01:24:43.961Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2126372241201848462",
-    "text": "Build a voice agent with GPT-Live-1.1:\n\nhttps://t.co/XD1ZJm1A1p",
-    "url": "https://x.com/OpenAIDevs/status/2126372241201848462",
-    "postCreatedAt": "2026-11-27T17:47:03.000Z"
+    "id": "2126794069506695319",
+    "text": "@kagigz Congrats! So glad to be on a team with you :) legendary run so far!",
+    "url": "https://x.com/dkundel/status/2126794069506695319",
+    "postCreatedAt": "2026-11-28T21:43:14.000Z"
   },
   "latest": {
     "reset": null,
