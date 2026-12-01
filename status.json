@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T15:43:02.217Z",
+  "updatedAt": "2026-12-01T06:08:22.464Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-11-30T15:43:02.211Z",
-    "lastSuccessAt": "2026-11-30T15:43:02.211Z",
+    "lastCheckedAt": "2026-12-01T06:08:22.458Z",
+    "lastSuccessAt": "2026-12-01T06:08:22.458Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2126909481150038444",
-    "text": "@simonw @pvncher built a whole skill around it for the 6.2 Astra launch",
-    "url": "https://x.com/dkundel/status/2126909481150038444",
-    "postCreatedAt": "2026-11-29T05:21:51.000Z"
+    "id": "2127641263952589018",
+    "text": "@MatthewBerman @ForwardEditor @MatthewBerman you gotta follow @charliermarsh \n\nhttps://t.co/hRiU62g74E",
+    "url": "https://x.com/dkundel/status/2127641263952589018",
+    "postCreatedAt": "2026-12-01T05:49:41.000Z"
   },
   "latest": {
     "reset": null,
