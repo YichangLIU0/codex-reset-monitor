@@ -1,22 +1,45 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T06:08:22.464Z",
+  "updatedAt": "2026-12-02T02:08:25.980Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-01T06:08:22.458Z",
-    "lastSuccessAt": "2026-12-01T06:08:22.458Z",
+    "lastCheckedAt": "2026-12-02T02:08:25.971Z",
+    "lastSuccessAt": "2026-12-02T02:08:25.971Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2127641263952589018",
-    "text": "@MatthewBerman @ForwardEditor @MatthewBerman you gotta follow @charliermarsh \n\nhttps://t.co/hRiU62g74E",
-    "url": "https://x.com/dkundel/status/2127641263952589018",
-    "postCreatedAt": "2026-12-01T05:49:41.000Z"
+    "id": "2127923202923860274",
+    "text": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. \n\nTo help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our expanded partnership with @AWS. Our teams will also work directly with customers through a joint forward-deployed engineering offering.\n\nEligible customers will get early access to GPT-6.2 Cyber through the OpenAI API, Codex, and Amazon Bedrock. On Bedrock, that early access builds on what eligible AWS customers can already use today, with GPT-6 Cyber through Daybreak Red and GPT-6 Sol and GPT-6 Luna through Daybreak Blue.\n\nLearn more about our partnership: https://t.co/ZryuAKxc5b\n\nApply for cyber credits for essential services: https://t.co/88PqVpv0PZ",
+    "url": "https://x.com/OpenAI/status/2127923202923860274",
+    "postCreatedAt": "2026-12-02T00:30:01.000Z"
   },
   "latest": {
-    "reset": null,
+    "reset": {
+      "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
+      "id": "2127647342405054646",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "postCreatedAt": "2026-12-01T06:13:50.000Z",
+      "detectedAt": "2026-12-02T02:08:20.401Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Global reset tomorrow around 4pm PST",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Global reset tomorrow around 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     "bankCredit": {
       "version": "835ed93f0e9c918ba28d31e16f39e798c0f7c3238ee5db00edc64fc7486984c5",
       "id": "2125784147889393806",
@@ -44,6 +67,30 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
+      "id": "2127647342405054646",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "postCreatedAt": "2026-12-01T06:13:50.000Z",
+      "detectedAt": "2026-12-02T02:08:20.401Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Global reset tomorrow around 4pm PST",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Global reset tomorrow around 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     {
       "version": "6b5790d016ebf63d0312e82650f7121dca62394f9536fe0b60d437633f237fe2",
       "id": "2125853628250599730",
@@ -493,30 +540,6 @@
             "start": null,
             "end": null,
             "evidence": "@theo I demand a reset",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "deliveryChannels": [],
-      "origin": "live"
-    },
-    {
-      "version": "4d9af2b3bec9bb61cf8d47e37ee68ba3439228225d37ef8a38314cc8826cac0b",
-      "id": "2112432076767289678",
-      "text": "Day 15/ Nevermind, we're still cooking... and reset. Enjoy.",
-      "url": "https://x.com/thsottiaux/status/2112432076767289678",
-      "postCreatedAt": "2026-10-20T06:33:48.000Z",
-      "detectedAt": "2026-10-20T11:28:03.721Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "and reset",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "and reset",
             "note": "未形成明确的重置承诺或完成确认"
           }
         }
