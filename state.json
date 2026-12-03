@@ -14,85 +14,85 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2127649979397525698",
-      "lastCheckedAt": "2026-12-02T02:08:20.403Z",
-      "lastSuccessAt": "2026-12-02T02:08:20.403Z",
-      "lastRunStatus": "checked-4-posts",
-      "postsScanned": 379,
+      "sinceId": "2128238343527989714",
+      "lastCheckedAt": "2026-12-03T00:20:24.246Z",
+      "lastSuccessAt": "2026-12-03T00:20:24.246Z",
+      "lastRunStatus": "checked-9-posts",
+      "postsScanned": 388,
       "latestObservedPost": {
-        "id": "2127649979397525698",
-        "canonicalId": "2127649979397525698",
-        "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
-        "createdAt": "2026-12-01T06:24:19.000Z",
-        "url": "https://x.com/thsottiaux/status/2127649979397525698",
+        "id": "2128238343527989714",
+        "canonicalId": "2128238343527989714",
+        "text": "@AdamHoltererer At least we break things less",
+        "createdAt": "2026-12-02T21:22:16.000Z",
+        "url": "https://x.com/thsottiaux/status/2128238343527989714",
         "media": []
       }
     },
     "sama": {
       "username": "sama",
       "userId": "1605",
-      "sinceId": "2127482054468386835",
-      "lastCheckedAt": "2026-12-02T02:08:21.265Z",
-      "lastSuccessAt": "2026-12-02T02:08:21.265Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 47,
+      "sinceId": "2128248766792618217",
+      "lastCheckedAt": "2026-12-03T00:20:25.973Z",
+      "lastSuccessAt": "2026-12-03T00:20:25.973Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 48,
       "latestObservedPost": {
-        "id": "2127482054468386835",
-        "canonicalId": "2127482054468386835",
-        "text": "(For example, I don't really know how to make a prediction like this for the next 4 years.)",
-        "createdAt": "2026-11-30T19:17:03.000Z",
-        "url": "https://x.com/sama/status/2127482054468386835",
+        "id": "2128248766792618217",
+        "canonicalId": "2128248766792618217",
+        "text": "Dots come to Plus today! And the EU.\n\nAlso a redesign of the ChatGPT app I like much better.",
+        "createdAt": "2026-12-02T22:03:41.000Z",
+        "url": "https://x.com/sama/status/2128248766792618217",
         "media": []
       }
     },
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2127922680372633952",
-      "lastCheckedAt": "2026-12-02T02:08:22.809Z",
-      "lastSuccessAt": "2026-12-02T02:08:22.809Z",
-      "lastRunStatus": "checked-3-posts",
-      "postsScanned": 104,
+      "sinceId": "2128263579338149963",
+      "lastCheckedAt": "2026-12-03T00:20:28.092Z",
+      "lastSuccessAt": "2026-12-03T00:20:28.092Z",
+      "lastRunStatus": "checked-4-posts",
+      "postsScanned": 108,
       "latestObservedPost": {
-        "id": "2127922680372633952",
-        "canonicalId": "2127922680372633952",
-        "text": "excited to expand our partnership with AWS. in less than 6 months running on Bedrock, OpenAI models have grown faster than any other provider!",
-        "createdAt": "2026-12-02T00:27:56.000Z",
-        "url": "https://x.com/gdb/status/2127922680372633952",
+        "id": "2128263579338149963",
+        "canonicalId": "2128263579338149963",
+        "text": "@_simonsmith keep the feedback coming!",
+        "createdAt": "2026-12-02T23:02:33.000Z",
+        "url": "https://x.com/gdb/status/2128263579338149963",
         "media": []
       }
     },
     "openai": {
       "username": "OpenAI",
       "userId": "4398626122",
-      "sinceId": "2127923202923860274",
-      "lastCheckedAt": "2026-12-02T02:08:23.610Z",
-      "lastSuccessAt": "2026-12-02T02:08:23.610Z",
-      "lastRunStatus": "checked-2-posts",
-      "postsScanned": 91,
+      "sinceId": "2128275305320399293",
+      "lastCheckedAt": "2026-12-03T00:20:28.905Z",
+      "lastSuccessAt": "2026-12-03T00:20:28.905Z",
+      "lastRunStatus": "checked-6-posts",
+      "postsScanned": 97,
       "latestObservedPost": {
-        "id": "2127923202923860274",
-        "canonicalId": "2127923202923860274",
-        "text": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. \n\nTo help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our expanded partnership with @AWS. Our teams will also work directly with customers through a joint forward-deployed engineering offering.\n\nEligible customers will get early access to GPT-6.2 Cyber through the OpenAI API, Codex, and Amazon Bedrock. On Bedrock, that early access builds on what eligible AWS customers can already use today, with GPT-6 Cyber through Daybreak Red and GPT-6 Sol and GPT-6 Luna through Daybreak Blue.\n\nLearn more about our partnership: https://t.co/ZryuAKxc5b\n\nApply for cyber credits for essential services: https://t.co/88PqVpv0PZ",
-        "createdAt": "2026-12-02T00:30:01.000Z",
-        "url": "https://x.com/OpenAI/status/2127923202923860274",
+        "id": "2128275305320399293",
+        "canonicalId": "2128275305320399293",
+        "text": "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to @Build (formerly Cursor).\n\nTogether, we've made important technical progress that will allow us to keep our models available in a tool developers use everyday.",
+        "createdAt": "2026-12-02T23:49:08.000Z",
+        "url": "https://x.com/OpenAI/status/2128275305320399293",
         "media": []
       }
     },
     "openaidevs": {
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
-      "sinceId": "2127922870944706906",
-      "lastCheckedAt": "2026-12-02T02:08:25.033Z",
-      "lastSuccessAt": "2026-12-02T02:08:25.033Z",
-      "lastRunStatus": "checked-7-posts",
-      "postsScanned": 256,
+      "sinceId": "2128203669837595117",
+      "lastCheckedAt": "2026-12-03T00:20:29.936Z",
+      "lastSuccessAt": "2026-12-03T00:20:29.936Z",
+      "lastRunStatus": "checked-5-posts",
+      "postsScanned": 261,
       "latestObservedPost": {
-        "id": "2127922870944706906",
-        "canonicalId": "2127922870944706906",
-        "text": "@meshtimes_ @trunarla Thank you for coming!",
-        "createdAt": "2026-12-02T00:28:41.000Z",
-        "url": "https://x.com/OpenAIDevs/status/2127922870944706906",
+        "id": "2128203669837595117",
+        "canonicalId": "2128203669837595117",
+        "text": "Install the plugin and try:\n\n“Upgrade my agent to use OpenAI's latest models and Responses API features. Keep its existing tools working and benchmark the difference.”\n\nhttps://t.co/CKdq01Xw1b",
+        "createdAt": "2026-12-02T19:04:29.000Z",
+        "url": "https://x.com/OpenAIDevs/status/2128203669837595117",
         "media": []
       }
     },
@@ -109,17 +109,17 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2127828153825636395",
-      "lastCheckedAt": "2026-12-02T02:08:25.971Z",
-      "lastSuccessAt": "2026-12-02T02:08:25.971Z",
+      "sinceId": "2128030231172977045",
+      "lastCheckedAt": "2026-12-03T00:20:30.925Z",
+      "lastSuccessAt": "2026-12-03T00:20:30.925Z",
       "lastRunStatus": "checked-1-posts",
-      "postsScanned": 152,
+      "postsScanned": 153,
       "latestObservedPost": {
-        "id": "2127828153825636395",
-        "canonicalId": "2127828153825636395",
-        "text": "@craigsdennis Are you going to have Dorothy do ad reads? 😄",
-        "createdAt": "2026-12-01T18:12:19.000Z",
-        "url": "https://x.com/dkundel/status/2127828153825636395",
+        "id": "2128030231172977045",
+        "canonicalId": "2128030231172977045",
+        "text": "@RealSwimburger 👋 can you share some feedback IDs where it's ignoring your instructions? And also for clarity it's opening web pages to test things or perform actions where the MCP should trigger?",
+        "createdAt": "2026-12-02T07:35:18.000Z",
+        "url": "https://x.com/dkundel/status/2128030231172977045",
         "media": []
       }
     }
@@ -127,9 +127,36 @@
   "lastRunStatus": "checked-6-accounts",
   "matches": [
     {
+      "version": "805bd3a30b50edf9294842aa36d51d6ac09556b89e8e0e72a4a74046d70d79f0",
+      "id": "2127987172976529572",
+      "canonicalId": "2127987172976529572",
+      "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
+      "createdAt": "2026-12-02T04:44:12.000Z",
+      "url": "https://x.com/thsottiaux/status/2127987172976529572",
+      "media": [],
+      "detectedAt": "2026-12-03T00:20:24.245Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Tomorrow, we reset again",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Tomorrow, we reset again",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-03T00:20:30.927Z"
+    },
+    {
       "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
       "id": "2127647342405054646",
-      "canonicalId": "2127647342405054646",
       "text": "Global reset tomorrow around 4pm PST. We're so back",
       "createdAt": "2026-12-01T06:13:50.000Z",
       "url": "https://x.com/thsottiaux/status/2127647342405054646",
@@ -149,10 +176,10 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-02T02:08:25.974Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-02T02:08:25.974Z"
+      ]
     },
     {
       "version": "6b5790d016ebf63d0312e82650f7121dca62394f9536fe0b60d437633f237fe2",
@@ -636,33 +663,6 @@
         }
       ],
       "notifiedAt": "2026-10-22T10:35:37.917Z",
-      "channels": [
-        "github-actions"
-      ]
-    },
-    {
-      "version": "ed5d41aa8bfe4c73cc891ac09420b29bbe0115dd803c2ce9430be134be21cf44",
-      "id": "2112798407928713717",
-      "text": "@theo I demand a reset",
-      "createdAt": "2026-10-21T06:49:29.000Z",
-      "url": "https://x.com/thsottiaux/status/2112798407928713717",
-      "media": [],
-      "detectedAt": "2026-10-21T10:33:14.322Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@theo I demand a reset",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@theo I demand a reset",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "notifiedAt": "2026-10-21T10:33:18.040Z",
       "channels": [
         "github-actions"
       ]
@@ -1698,7 +1698,33 @@
     "2127908778163179922": "0a403fb8fea245187a43eb4a19b9a38d392a32757cecdc9075dc42fa490fc903",
     "2127920075009302701": "03298d4c485e524202fa40f0577c114ce01b57d915de28ed331bfa574f7e2550",
     "2127922870944706906": "0dd1789733369d7c71276830f208bd5010c4c8b6b3bbd12a876e74b8f96e3cb5",
-    "2127828153825636395": "505f9cd693dcd73f492b08b540c16a3f258a61cdded4ab7198c5e3b6fe16106e"
+    "2127828153825636395": "505f9cd693dcd73f492b08b540c16a3f258a61cdded4ab7198c5e3b6fe16106e",
+    "2127979299307430090": "35cc6b831e2c5b386ec06c4d6c3ef5772f0f2c3d6cb5bc1da2ffb9e4c86caf29",
+    "2127981425240797284": "d31d21a3a1678fcab3eeb74f66015889801e14e175417b0cc438801af511961a",
+    "2127987172976529572": "805bd3a30b50edf9294842aa36d51d6ac09556b89e8e0e72a4a74046d70d79f0",
+    "2127989535388917983": "b074d51caf823d8fd13074f019bf31f84d26d390471349eca89982d2e808fe9a",
+    "2128040464645542323": "65785fcf8371f5eacbe4f13116214d63a745659ebe3f0aee6c7e64378673237d",
+    "2128179727626359204": "1433fc1195f75b71729fc9d9d610805a5c648b20a24f580541401f9b6d28232f",
+    "2128180097371021400": "0a1552a748991498534f6749abf189d7abcf26c34faf86d40cf64b31443bca95",
+    "2128186557094097294": "1340c0452aaa93a414aeb7b3090e445b4a86dfb0d68f79afe647a5f79cfe511a",
+    "2128238343527989714": "72ab61dcdd9c88e8b66b2d6571375d81d62c4a59019b280950630e9aa7715ec3",
+    "2128248766792618217": "2f9faaec61426647ee8213d1cb802ceb342faab73298d9e10fe10055eb5840f3",
+    "2128146567425331643": "3cdc657b6599a64a7e327202d4d1d9e67b35cf5657691e80626f2274b851c090",
+    "2128170309836800443": "abd77b2a0b2914a455497c01735993f5c9a6e11e6c01dd1ff617aa6a23f0bd1c",
+    "2128227206942146744": "2f8b0e68991ad5914ef4fd1e23325c890f6ee769725b1a7fa2d49d0da0efaf2e",
+    "2128263579338149963": "456b9e7be8d0773fcca6c313c7432b720af49d91fb356e09d468a14471c3c228",
+    "2128136924430991456": "ce8a890569e7346c5f5cfce67a846610006e774f4ed05f010ad3bcd1aad4a79c",
+    "2128137041762533531": "a590aeb6372df88a03d6197fb261cb2a83d512ac83734dd71969ffd56d1fd975",
+    "2128140116573241756": "9dac57dbd562beb70f76e97a3a3e9fcfa33b6e8d969bdc48e90db6f947db2a60",
+    "2128193948124619259": "9affbb66ad8328039964fd0dfc5b4905a281172cc1acc0131cd3dd824f43445e",
+    "2128235894683648028": "4c8c3f52cb7f1773f4f5a136f752034bc0250f6d588b6a36622085e0ec71773d",
+    "2128275305320399293": "7423e4256f996acaa67119087ae3f54d0d274dd4d80610efb58103d161dbe612",
+    "2128148538475552819": "0f369ac455551efc20c9a41ede806fabdc50fc93f0a6df0ae637c6ab98e40b50",
+    "2128148539834544387": "fc96ad6d7fb619eec488ae176d1e9657726d126f69963a5f5c5b5d36b7ba9cf8",
+    "2128203645791641664": "ffd187cfc162945f3c314ea5bbf4e31aa36603b95a35aa315ef207c574269eb5",
+    "2128203657758019991": "60381f947b9988a8b4fb390fe9bac3dc32f0f746fad07271a87612231707053e",
+    "2128203669837595117": "5a98adfa8ea836b553704a12bab33ab2caf772b1537d03f4f207a6e9d83f41cb",
+    "2128030231172977045": "a0e105494da9ac5415bd5d37b666052935e34a277578b97359c9b9c15816451e"
   },
   "eventParserVersion": 5
 }
