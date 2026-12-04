@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2128238343527989714",
-      "lastCheckedAt": "2026-12-03T00:20:24.246Z",
-      "lastSuccessAt": "2026-12-03T00:20:24.246Z",
-      "lastRunStatus": "checked-9-posts",
-      "postsScanned": 388,
+      "sinceId": "2128395632465576043",
+      "lastCheckedAt": "2026-12-04T01:14:10.049Z",
+      "lastSuccessAt": "2026-12-04T01:14:10.049Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 391,
       "latestObservedPost": {
-        "id": "2128238343527989714",
-        "canonicalId": "2128238343527989714",
-        "text": "@AdamHoltererer At least we break things less",
-        "createdAt": "2026-12-02T21:22:16.000Z",
-        "url": "https://x.com/thsottiaux/status/2128238343527989714",
+        "id": "2128395632465576043",
+        "canonicalId": "2128395632465576043",
+        "text": "My dot just confirmed that the reset is done",
+        "createdAt": "2026-12-03T07:47:17.000Z",
+        "url": "https://x.com/thsottiaux/status/2128395632465576043",
         "media": []
       }
     },
@@ -32,9 +32,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2128248766792618217",
-      "lastCheckedAt": "2026-12-03T00:20:25.973Z",
-      "lastSuccessAt": "2026-12-03T00:20:25.973Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-04T01:14:10.501Z",
+      "lastSuccessAt": "2026-12-04T01:14:10.501Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 48,
       "latestObservedPost": {
         "id": "2128248766792618217",
@@ -48,51 +48,51 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2128263579338149963",
-      "lastCheckedAt": "2026-12-03T00:20:28.092Z",
-      "lastSuccessAt": "2026-12-03T00:20:28.092Z",
+      "sinceId": "2128605632261697772",
+      "lastCheckedAt": "2026-12-04T01:14:11.989Z",
+      "lastSuccessAt": "2026-12-04T01:14:11.989Z",
       "lastRunStatus": "checked-4-posts",
-      "postsScanned": 108,
+      "postsScanned": 112,
       "latestObservedPost": {
-        "id": "2128263579338149963",
-        "canonicalId": "2128263579338149963",
-        "text": "@_simonsmith keep the feedback coming!",
-        "createdAt": "2026-12-02T23:02:33.000Z",
-        "url": "https://x.com/gdb/status/2128263579338149963",
+        "id": "2128605632261697772",
+        "canonicalId": "2128605632261697772",
+        "text": "seems right!",
+        "createdAt": "2026-12-03T21:41:44.000Z",
+        "url": "https://x.com/gdb/status/2128605632261697772",
         "media": []
       }
     },
     "openai": {
       "username": "OpenAI",
       "userId": "4398626122",
-      "sinceId": "2128275305320399293",
-      "lastCheckedAt": "2026-12-03T00:20:28.905Z",
-      "lastSuccessAt": "2026-12-03T00:20:28.905Z",
-      "lastRunStatus": "checked-6-posts",
-      "postsScanned": 97,
+      "sinceId": "2128580034936087028",
+      "lastCheckedAt": "2026-12-04T01:14:12.778Z",
+      "lastSuccessAt": "2026-12-04T01:14:12.778Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 100,
       "latestObservedPost": {
-        "id": "2128275305320399293",
-        "canonicalId": "2128275305320399293",
-        "text": "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to @Build (formerly Cursor).\n\nTogether, we've made important technical progress that will allow us to keep our models available in a tool developers use everyday.",
-        "createdAt": "2026-12-02T23:49:08.000Z",
-        "url": "https://x.com/OpenAI/status/2128275305320399293",
+        "id": "2128580034936087028",
+        "canonicalId": "2128580034936087028",
+        "text": "The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI to benefit their communities.\n\nNonprofits can choose whichever AI tools best serve their work. OpenAI experts and engineers will work alongside them to support those choices and help turn AI’s potential into tangible benefits for people and communities.",
+        "createdAt": "2026-12-03T20:00:02.000Z",
+        "url": "https://x.com/OpenAI/status/2128580034936087028",
         "media": []
       }
     },
     "openaidevs": {
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
-      "sinceId": "2128203669837595117",
-      "lastCheckedAt": "2026-12-03T00:20:29.936Z",
-      "lastSuccessAt": "2026-12-03T00:20:29.936Z",
-      "lastRunStatus": "checked-5-posts",
-      "postsScanned": 261,
+      "sinceId": "2128613848714563879",
+      "lastCheckedAt": "2026-12-04T01:14:13.729Z",
+      "lastSuccessAt": "2026-12-04T01:14:13.729Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 264,
       "latestObservedPost": {
-        "id": "2128203669837595117",
-        "canonicalId": "2128203669837595117",
-        "text": "Install the plugin and try:\n\n“Upgrade my agent to use OpenAI's latest models and Responses API features. Keep its existing tools working and benchmark the difference.”\n\nhttps://t.co/CKdq01Xw1b",
-        "createdAt": "2026-12-02T19:04:29.000Z",
-        "url": "https://x.com/OpenAIDevs/status/2128203669837595117",
+        "id": "2128613848714563879",
+        "canonicalId": "2128613848714563879",
+        "text": "@cerebral_valley Apply for your spot and join the plugins team and @cerebral_valley for a build session:\n\nhttps://t.co/WDwtRUVX36",
+        "createdAt": "2026-12-03T22:14:23.000Z",
+        "url": "https://x.com/OpenAIDevs/status/2128613848714563879",
         "media": []
       }
     },
@@ -109,17 +109,17 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2128030231172977045",
-      "lastCheckedAt": "2026-12-03T00:20:30.925Z",
-      "lastSuccessAt": "2026-12-03T00:20:30.925Z",
-      "lastRunStatus": "checked-1-posts",
-      "postsScanned": 153,
+      "sinceId": "2128654919595069514",
+      "lastCheckedAt": "2026-12-04T01:14:15.252Z",
+      "lastSuccessAt": "2026-12-04T01:14:15.252Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 156,
       "latestObservedPost": {
-        "id": "2128030231172977045",
-        "canonicalId": "2128030231172977045",
-        "text": "@RealSwimburger 👋 can you share some feedback IDs where it's ignoring your instructions? And also for clarity it's opening web pages to test things or perform actions where the MCP should trigger?",
-        "createdAt": "2026-12-02T07:35:18.000Z",
-        "url": "https://x.com/dkundel/status/2128030231172977045",
+        "id": "2128654919595069514",
+        "canonicalId": "2128654919595069514",
+        "text": "Work is going away/merging with chat and Codex is for coding :) also all use the same agent harness so it's more the form factor of do you want a personal agent (dots), micromanage (chat), do heavy coding/software work or just have the deepest view into things (codex) but it's all inside chatgpt.",
+        "createdAt": "2026-12-04T00:57:35.000Z",
+        "url": "https://x.com/dkundel/status/2128654919595069514",
         "media": []
       }
     }
@@ -127,9 +127,36 @@
   "lastRunStatus": "checked-6-accounts",
   "matches": [
     {
+      "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
+      "id": "2128395632465576043",
+      "canonicalId": "2128395632465576043",
+      "text": "My dot just confirmed that the reset is done",
+      "createdAt": "2026-12-03T07:47:17.000Z",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "media": [],
+      "detectedAt": "2026-12-04T01:14:10.049Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "completed",
+          "evidence": "My dot just confirmed that the reset is done",
+          "time": {
+            "kind": "observed",
+            "start": "2026-12-03T07:47:17.000Z",
+            "end": null,
+            "evidence": "My dot just confirmed that the reset is done",
+            "note": "使用公告发布时间；不代表账户实际到账时刻"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-04T01:14:15.257Z"
+    },
+    {
       "version": "805bd3a30b50edf9294842aa36d51d6ac09556b89e8e0e72a4a74046d70d79f0",
       "id": "2127987172976529572",
-      "canonicalId": "2127987172976529572",
       "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility.",
       "createdAt": "2026-12-02T04:44:12.000Z",
       "url": "https://x.com/thsottiaux/status/2127987172976529572",
@@ -149,10 +176,10 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-03T00:20:30.927Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-03T00:20:30.927Z"
+      ]
     },
     {
       "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
@@ -636,33 +663,6 @@
         }
       ],
       "notifiedAt": "2026-10-23T05:35:39.847Z",
-      "channels": [
-        "github-actions"
-      ]
-    },
-    {
-      "version": "2417cdb9e6c0e6c4846af3702c3c24fb721ec4961912d951745e526999497bd1",
-      "id": "2113162277688070445",
-      "text": "Day 17/ Bet you thought we forgot, but no, it’s reset day today.\n\nAlso good time to remind you to get Daybreak Blue access, it only takes 15 mins and you don’t want to have to do it in the middle of an incident.",
-      "createdAt": "2026-10-22T06:55:22.000Z",
-      "url": "https://x.com/thsottiaux/status/2113162277688070445",
-      "media": [],
-      "detectedAt": "2026-10-22T10:35:33.005Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Day 17/ Bet you thought we forgot, but no, it’s reset day today",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Day 17/ Bet you thought we forgot, but no, it’s reset day today",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "notifiedAt": "2026-10-22T10:35:37.917Z",
       "channels": [
         "github-actions"
       ]
@@ -1724,7 +1724,23 @@
     "2128203645791641664": "ffd187cfc162945f3c314ea5bbf4e31aa36603b95a35aa315ef207c574269eb5",
     "2128203657758019991": "60381f947b9988a8b4fb390fe9bac3dc32f0f746fad07271a87612231707053e",
     "2128203669837595117": "5a98adfa8ea836b553704a12bab33ab2caf772b1537d03f4f207a6e9d83f41cb",
-    "2128030231172977045": "a0e105494da9ac5415bd5d37b666052935e34a277578b97359c9b9c15816451e"
+    "2128030231172977045": "a0e105494da9ac5415bd5d37b666052935e34a277578b97359c9b9c15816451e",
+    "2128316342713385357": "fb41b993da1a9d8216202b597d0e73527080e19edd1ef717c47fa5a8c571db95",
+    "2128319517700841793": "d9c42d8a0d1f00d19c742e67ede450d65b28d2c769572684088ec737b024244f",
+    "2128395632465576043": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
+    "2128346246264082813": "197b117737a5c38daf0e27158f793fc75cad2da47d7f0201f4bc1dd376d3e8b5",
+    "2128346455891222668": "939164a08f6671f922d5c64259e8040a2bac025c0383fb3e21ed31ad313e1a56",
+    "2128421415821173115": "e1e1f30def76258e697223b4b96a1ff1fb788c7925d04a5a9411ea9a4c38b960",
+    "2128605632261697772": "c15f6b0eb6c1efba508b7c2ae8c0257786f7df544b9ec4e86bbf7419375bfd15",
+    "2128337212819357795": "9d904c733cdb275e3da9102aa687b8a59f0596da724f66f0c27f4bb72e113a6e",
+    "2128551052429635794": "c3447fa78ca5faf7a746d076a905c0cc270e8044d0bca8f60b5f5716eb5df107",
+    "2128580034936087028": "04c4d3443b3be0c69994c68c1e0c679942841052dc9b6d601a267226009c4131",
+    "2128518631839404114": "a0e4987ded5040363d1f0cf5894e28e028718fd1253034377de54b18179f7e25",
+    "2128613836022526291": "2deb30319f4b970fc2edb3f6348319e5046bc32a241da29a85a5e191487d0145",
+    "2128613848714563879": "84b74eed5632f519a6c928ebae1c2861ea413c3fa781cd62572d8f629556f08f",
+    "2128650177829654862": "be53df3001a1e3ba30a5a40a2743f170c034d5046f4076b8604f91988400c5e9",
+    "2128654272342671477": "d8130c70d861b6aef35396c212e922ea689f02043ade32c515708bebb7e653da",
+    "2128654919595069514": "61f9b5362be8c7858894ed47542f45993ef88a5c1601d84a5d7a997542e423d2"
   },
   "eventParserVersion": 5
 }

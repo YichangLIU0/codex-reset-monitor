@@ -1,39 +1,39 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T00:20:30.935Z",
+  "updatedAt": "2026-12-04T01:14:15.267Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-03T00:20:30.925Z",
-    "lastSuccessAt": "2026-12-03T00:20:30.925Z",
+    "lastCheckedAt": "2026-12-04T01:14:15.252Z",
+    "lastSuccessAt": "2026-12-04T01:14:15.252Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2128275305320399293",
-    "text": "Good news for builders, the teams at OpenAI and SpaceX have worked hard to reach a new agreement that brings OpenAI models, including Astra, to @Build (formerly Cursor).\n\nTogether, we've made important technical progress that will allow us to keep our models available in a tool developers use everyday.",
-    "url": "https://x.com/OpenAI/status/2128275305320399293",
-    "postCreatedAt": "2026-12-02T23:49:08.000Z"
+    "id": "2128654919595069514",
+    "text": "Work is going away/merging with chat and Codex is for coding :) also all use the same agent harness so it's more the form factor of do you want a personal agent (dots), micromanage (chat), do heavy coding/software work or just have the deepest view into things (codex) but it's all inside chatgpt.",
+    "url": "https://x.com/dkundel/status/2128654919595069514",
+    "postCreatedAt": "2026-12-04T00:57:35.000Z"
   },
   "latest": {
     "reset": {
-      "version": "a967420a2708b1ba8523b95302811320af3cf6a2bc1f1c61bbf9e49737ecb085",
-      "id": "2127647342405054646",
-      "text": "Global reset tomorrow around 4pm PST. We're so back",
-      "url": "https://x.com/thsottiaux/status/2127647342405054646",
-      "postCreatedAt": "2026-12-01T06:13:50.000Z",
-      "detectedAt": "2026-12-02T02:08:20.401Z",
+      "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
+      "id": "2128395632465576043",
+      "text": "My dot just confirmed that the reset is done",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "postCreatedAt": "2026-12-03T07:47:17.000Z",
+      "detectedAt": "2026-12-04T01:14:10.049Z",
       "events": [
         {
           "type": "reset",
-          "status": "announced",
-          "evidence": "Global reset tomorrow around 4pm PST",
+          "status": "completed",
+          "evidence": "My dot just confirmed that the reset is done",
           "time": {
-            "kind": "unknown",
-            "start": null,
+            "kind": "observed",
+            "start": "2026-12-03T07:47:17.000Z",
             "end": null,
-            "evidence": "Global reset tomorrow around 4pm PST",
-            "note": "同一事件包含多个时间，需要核对原文"
+            "evidence": "My dot just confirmed that the reset is done",
+            "note": "使用公告发布时间；不代表账户实际到账时刻"
           }
         }
       ],
@@ -67,6 +67,30 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
+      "id": "2128395632465576043",
+      "text": "My dot just confirmed that the reset is done",
+      "url": "https://x.com/thsottiaux/status/2128395632465576043",
+      "postCreatedAt": "2026-12-03T07:47:17.000Z",
+      "detectedAt": "2026-12-04T01:14:10.049Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "completed",
+          "evidence": "My dot just confirmed that the reset is done",
+          "time": {
+            "kind": "observed",
+            "start": "2026-12-03T07:47:17.000Z",
+            "end": null,
+            "evidence": "My dot just confirmed that the reset is done",
+            "note": "使用公告发布时间；不代表账户实际到账时刻"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     {
       "version": "805bd3a30b50edf9294842aa36d51d6ac09556b89e8e0e72a4a74046d70d79f0",
       "id": "2127987172976529572",
@@ -516,30 +540,6 @@
             "start": null,
             "end": null,
             "evidence": "But yes… that’s a reset!",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "deliveryChannels": [],
-      "origin": "live"
-    },
-    {
-      "version": "2417cdb9e6c0e6c4846af3702c3c24fb721ec4961912d951745e526999497bd1",
-      "id": "2113162277688070445",
-      "text": "Day 17/ Bet you thought we forgot, but no, it’s reset day today.\n\nAlso good time to remind you to get Daybreak Blue access, it only takes 15 mins and you don’t want to have to do it in the middle of an incident.",
-      "url": "https://x.com/thsottiaux/status/2113162277688070445",
-      "postCreatedAt": "2026-10-22T06:55:22.000Z",
-      "detectedAt": "2026-10-22T10:35:33.005Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Day 17/ Bet you thought we forgot, but no, it’s reset day today",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Day 17/ Bet you thought we forgot, but no, it’s reset day today",
             "note": "未形成明确的重置承诺或完成确认"
           }
         }
