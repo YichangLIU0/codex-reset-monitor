@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T01:14:15.267Z",
+  "updatedAt": "2026-12-04T13:33:13.061Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-04T01:14:15.252Z",
-    "lastSuccessAt": "2026-12-04T01:14:15.252Z",
+    "lastCheckedAt": "2026-12-04T13:33:13.051Z",
+    "lastSuccessAt": "2026-12-04T13:33:13.051Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2128654919595069514",
-    "text": "Work is going away/merging with chat and Codex is for coding :) also all use the same agent harness so it's more the form factor of do you want a personal agent (dots), micromanage (chat), do heavy coding/software work or just have the deepest view into things (codex) but it's all inside chatgpt.",
-    "url": "https://x.com/dkundel/status/2128654919595069514",
-    "postCreatedAt": "2026-12-04T00:57:35.000Z"
+    "id": "2128746424276001085",
+    "text": "@ajambrosino @pwnies @ajambrosino Could you send this to your dot so that it can send it to you to read",
+    "url": "https://x.com/thsottiaux/status/2128746424276001085",
+    "postCreatedAt": "2026-12-04T07:01:12.000Z"
   },
   "latest": {
     "reset": {

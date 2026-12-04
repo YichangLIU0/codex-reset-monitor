@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2128395632465576043",
-      "lastCheckedAt": "2026-12-04T01:14:10.049Z",
-      "lastSuccessAt": "2026-12-04T01:14:10.049Z",
+      "sinceId": "2128746424276001085",
+      "lastCheckedAt": "2026-12-04T13:33:09.784Z",
+      "lastSuccessAt": "2026-12-04T13:33:09.784Z",
       "lastRunStatus": "checked-3-posts",
-      "postsScanned": 391,
+      "postsScanned": 394,
       "latestObservedPost": {
-        "id": "2128395632465576043",
-        "canonicalId": "2128395632465576043",
-        "text": "My dot just confirmed that the reset is done",
-        "createdAt": "2026-12-03T07:47:17.000Z",
-        "url": "https://x.com/thsottiaux/status/2128395632465576043",
+        "id": "2128746424276001085",
+        "canonicalId": "2128746424276001085",
+        "text": "@ajambrosino @pwnies @ajambrosino Could you send this to your dot so that it can send it to you to read",
+        "createdAt": "2026-12-04T07:01:12.000Z",
+        "url": "https://x.com/thsottiaux/status/2128746424276001085",
         "media": []
       }
     },
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2128248766792618217",
-      "lastCheckedAt": "2026-12-04T01:14:10.501Z",
-      "lastSuccessAt": "2026-12-04T01:14:10.501Z",
+      "lastCheckedAt": "2026-12-04T13:33:10.194Z",
+      "lastSuccessAt": "2026-12-04T13:33:10.194Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 48,
       "latestObservedPost": {
@@ -49,9 +49,9 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2128605632261697772",
-      "lastCheckedAt": "2026-12-04T01:14:11.989Z",
-      "lastSuccessAt": "2026-12-04T01:14:11.989Z",
-      "lastRunStatus": "checked-4-posts",
+      "lastCheckedAt": "2026-12-04T13:33:10.793Z",
+      "lastSuccessAt": "2026-12-04T13:33:10.793Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 112,
       "latestObservedPost": {
         "id": "2128605632261697772",
@@ -66,9 +66,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2128580034936087028",
-      "lastCheckedAt": "2026-12-04T01:14:12.778Z",
-      "lastSuccessAt": "2026-12-04T01:14:12.778Z",
-      "lastRunStatus": "checked-3-posts",
+      "lastCheckedAt": "2026-12-04T13:33:11.170Z",
+      "lastSuccessAt": "2026-12-04T13:33:11.170Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 100,
       "latestObservedPost": {
         "id": "2128580034936087028",
@@ -83,9 +83,9 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2128613848714563879",
-      "lastCheckedAt": "2026-12-04T01:14:13.729Z",
-      "lastSuccessAt": "2026-12-04T01:14:13.729Z",
-      "lastRunStatus": "checked-3-posts",
+      "lastCheckedAt": "2026-12-04T13:33:11.585Z",
+      "lastSuccessAt": "2026-12-04T13:33:11.585Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 264,
       "latestObservedPost": {
         "id": "2128613848714563879",
@@ -109,17 +109,17 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2128654919595069514",
-      "lastCheckedAt": "2026-12-04T01:14:15.252Z",
-      "lastSuccessAt": "2026-12-04T01:14:15.252Z",
-      "lastRunStatus": "checked-3-posts",
-      "postsScanned": 156,
+      "sinceId": "2128690053711093780",
+      "lastCheckedAt": "2026-12-04T13:33:13.051Z",
+      "lastSuccessAt": "2026-12-04T13:33:13.051Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 158,
       "latestObservedPost": {
-        "id": "2128654919595069514",
-        "canonicalId": "2128654919595069514",
-        "text": "Work is going away/merging with chat and Codex is for coding :) also all use the same agent harness so it's more the form factor of do you want a personal agent (dots), micromanage (chat), do heavy coding/software work or just have the deepest view into things (codex) but it's all inside chatgpt.",
-        "createdAt": "2026-12-04T00:57:35.000Z",
-        "url": "https://x.com/dkundel/status/2128654919595069514",
+        "id": "2128690053711093780",
+        "canonicalId": "2128690053711093780",
+        "text": "@ajambrosino Tibo in the basement, greg in the cloud? Where are we going next?",
+        "createdAt": "2026-12-04T03:17:12.000Z",
+        "url": "https://x.com/dkundel/status/2128690053711093780",
         "media": []
       }
     }
@@ -129,7 +129,6 @@
     {
       "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
       "id": "2128395632465576043",
-      "canonicalId": "2128395632465576043",
       "text": "My dot just confirmed that the reset is done",
       "createdAt": "2026-12-03T07:47:17.000Z",
       "url": "https://x.com/thsottiaux/status/2128395632465576043",
@@ -149,10 +148,10 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-04T01:14:15.257Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-04T01:14:15.257Z"
+      ]
     },
     {
       "version": "805bd3a30b50edf9294842aa36d51d6ac09556b89e8e0e72a4a74046d70d79f0",
@@ -1740,7 +1739,12 @@
     "2128613848714563879": "84b74eed5632f519a6c928ebae1c2861ea413c3fa781cd62572d8f629556f08f",
     "2128650177829654862": "be53df3001a1e3ba30a5a40a2743f170c034d5046f4076b8604f91988400c5e9",
     "2128654272342671477": "d8130c70d861b6aef35396c212e922ea689f02043ade32c515708bebb7e653da",
-    "2128654919595069514": "61f9b5362be8c7858894ed47542f45993ef88a5c1601d84a5d7a997542e423d2"
+    "2128654919595069514": "61f9b5362be8c7858894ed47542f45993ef88a5c1601d84a5d7a997542e423d2",
+    "2128684220033929593": "a92feece45a260fef618d15d58edd2013b0584d608451bc9cdf99218bc07f952",
+    "2128718792188703039": "9f61b5b22ffa754eafd22c349a3ca2806fa7993da85f6f16b90db429aed17f0f",
+    "2128746424276001085": "269a818ed0fa4be04a810e2a1d146a460ff392dd0778286bf6587662b15073de",
+    "2128676450341724635": "83b7ed93ea8b5873fedcdb3c9bd082e9324241d93ae4641f3e0e35ccf4fa3068",
+    "2128690053711093780": "df4ec4f74f6061d90c351c05fb21102afb2533d209eb7c01fb5bd541bc744130"
   },
   "eventParserVersion": 5
 }
