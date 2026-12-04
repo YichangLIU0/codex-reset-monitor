@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T13:33:13.061Z",
+  "updatedAt": "2026-12-04T21:36:21.494Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-04T13:33:13.051Z",
-    "lastSuccessAt": "2026-12-04T13:33:13.051Z",
+    "lastCheckedAt": "2026-12-04T21:36:21.282Z",
+    "lastSuccessAt": "2026-12-04T21:36:21.282Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2128746424276001085",
-    "text": "@ajambrosino @pwnies @ajambrosino Could you send this to your dot so that it can send it to you to read",
-    "url": "https://x.com/thsottiaux/status/2128746424276001085",
-    "postCreatedAt": "2026-12-04T07:01:12.000Z"
+    "id": "2128925705765605485",
+    "text": "For his CS107E final at Stanford, @tttorynnn built an LED cube that turns sound into waves of light.\n\nToryn used Astra to design a custom PCB, soldered all 512 LEDs by hand, and wrote a program in C that runs a fast Fourier transform to visualize eight audio frequency bands. https://t.co/xzlYOQWzpf",
+    "url": "https://x.com/OpenAIDevs/status/2128925705765605485",
+    "postCreatedAt": "2026-12-04T18:53:36.000Z"
   },
   "latest": {
     "reset": {

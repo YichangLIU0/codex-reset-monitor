@@ -15,9 +15,9 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2128746424276001085",
-      "lastCheckedAt": "2026-12-04T13:33:09.784Z",
-      "lastSuccessAt": "2026-12-04T13:33:09.784Z",
-      "lastRunStatus": "checked-3-posts",
+      "lastCheckedAt": "2026-12-04T21:36:18.478Z",
+      "lastSuccessAt": "2026-12-04T21:36:18.478Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 394,
       "latestObservedPost": {
         "id": "2128746424276001085",
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2128248766792618217",
-      "lastCheckedAt": "2026-12-04T13:33:10.194Z",
-      "lastSuccessAt": "2026-12-04T13:33:10.194Z",
+      "lastCheckedAt": "2026-12-04T21:36:18.862Z",
+      "lastSuccessAt": "2026-12-04T21:36:18.862Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 48,
       "latestObservedPost": {
@@ -49,8 +49,8 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2128605632261697772",
-      "lastCheckedAt": "2026-12-04T13:33:10.793Z",
-      "lastSuccessAt": "2026-12-04T13:33:10.793Z",
+      "lastCheckedAt": "2026-12-04T21:36:19.275Z",
+      "lastSuccessAt": "2026-12-04T21:36:19.275Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 112,
       "latestObservedPost": {
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2128580034936087028",
-      "lastCheckedAt": "2026-12-04T13:33:11.170Z",
-      "lastSuccessAt": "2026-12-04T13:33:11.170Z",
+      "lastCheckedAt": "2026-12-04T21:36:19.592Z",
+      "lastSuccessAt": "2026-12-04T21:36:19.592Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 100,
       "latestObservedPost": {
@@ -82,18 +82,26 @@
     "openaidevs": {
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
-      "sinceId": "2128613848714563879",
-      "lastCheckedAt": "2026-12-04T13:33:11.585Z",
-      "lastSuccessAt": "2026-12-04T13:33:11.585Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 264,
+      "sinceId": "2128925705765605485",
+      "lastCheckedAt": "2026-12-04T21:36:20.480Z",
+      "lastSuccessAt": "2026-12-04T21:36:20.480Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 265,
       "latestObservedPost": {
-        "id": "2128613848714563879",
-        "canonicalId": "2128613848714563879",
-        "text": "@cerebral_valley Apply for your spot and join the plugins team and @cerebral_valley for a build session:\n\nhttps://t.co/WDwtRUVX36",
-        "createdAt": "2026-12-03T22:14:23.000Z",
-        "url": "https://x.com/OpenAIDevs/status/2128613848714563879",
-        "media": []
+        "id": "2128925705765605485",
+        "canonicalId": "2128925705765605485",
+        "text": "For his CS107E final at Stanford, @tttorynnn built an LED cube that turns sound into waves of light.\n\nToryn used Astra to design a custom PCB, soldered all 512 LEDs by hand, and wrote a program in C that runs a fast Fourier transform to visualize eight audio frequency bands. https://t.co/xzlYOQWzpf",
+        "createdAt": "2026-12-04T18:53:36.000Z",
+        "url": "https://x.com/OpenAIDevs/status/2128925705765605485",
+        "media": [
+          {
+            "mediaKey": "2128924681990545409",
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2128924681990545409/vid/avc1/1920x1080/YPzc9bz-7sMpdqOX.mp4?tag=29",
+            "previewImageUrl": "https://pbs.twimg.com/media/HYt25VTacAAygVo.jpg",
+            "altText": null
+          }
+        ]
       }
     },
     "codex": {
@@ -110,9 +118,9 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2128690053711093780",
-      "lastCheckedAt": "2026-12-04T13:33:13.051Z",
-      "lastSuccessAt": "2026-12-04T13:33:13.051Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastCheckedAt": "2026-12-04T21:36:21.282Z",
+      "lastSuccessAt": "2026-12-04T21:36:21.282Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 158,
       "latestObservedPost": {
         "id": "2128690053711093780",
@@ -1744,7 +1752,8 @@
     "2128718792188703039": "9f61b5b22ffa754eafd22c349a3ca2806fa7993da85f6f16b90db429aed17f0f",
     "2128746424276001085": "269a818ed0fa4be04a810e2a1d146a460ff392dd0778286bf6587662b15073de",
     "2128676450341724635": "83b7ed93ea8b5873fedcdb3c9bd082e9324241d93ae4641f3e0e35ccf4fa3068",
-    "2128690053711093780": "df4ec4f74f6061d90c351c05fb21102afb2533d209eb7c01fb5bd541bc744130"
+    "2128690053711093780": "df4ec4f74f6061d90c351c05fb21102afb2533d209eb7c01fb5bd541bc744130",
+    "2128925705765605485": "e08a7bdcac9e1c1ef82fff0a3f7d10dbb40c7847615ced12b2f894eda4117070"
   },
   "eventParserVersion": 5
 }
