@@ -15,8 +15,8 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2128746424276001085",
-      "lastCheckedAt": "2026-12-04T21:36:18.478Z",
-      "lastSuccessAt": "2026-12-04T21:36:18.478Z",
+      "lastCheckedAt": "2026-12-05T03:02:23.343Z",
+      "lastSuccessAt": "2026-12-05T03:02:23.343Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 394,
       "latestObservedPost": {
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2128248766792618217",
-      "lastCheckedAt": "2026-12-04T21:36:18.862Z",
-      "lastSuccessAt": "2026-12-04T21:36:18.862Z",
+      "lastCheckedAt": "2026-12-05T03:02:24.205Z",
+      "lastSuccessAt": "2026-12-05T03:02:24.205Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 48,
       "latestObservedPost": {
@@ -49,8 +49,8 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2128605632261697772",
-      "lastCheckedAt": "2026-12-04T21:36:19.275Z",
-      "lastSuccessAt": "2026-12-04T21:36:19.275Z",
+      "lastCheckedAt": "2026-12-05T03:02:25.886Z",
+      "lastSuccessAt": "2026-12-05T03:02:25.886Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 112,
       "latestObservedPost": {
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2128580034936087028",
-      "lastCheckedAt": "2026-12-04T21:36:19.592Z",
-      "lastSuccessAt": "2026-12-04T21:36:19.592Z",
+      "lastCheckedAt": "2026-12-05T03:02:26.410Z",
+      "lastSuccessAt": "2026-12-05T03:02:26.410Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 100,
       "latestObservedPost": {
@@ -82,26 +82,18 @@
     "openaidevs": {
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
-      "sinceId": "2128925705765605485",
-      "lastCheckedAt": "2026-12-04T21:36:20.480Z",
-      "lastSuccessAt": "2026-12-04T21:36:20.480Z",
-      "lastRunStatus": "checked-1-posts",
-      "postsScanned": 265,
+      "sinceId": "2128999718500159818",
+      "lastCheckedAt": "2026-12-05T03:02:27.500Z",
+      "lastSuccessAt": "2026-12-05T03:02:27.500Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 267,
       "latestObservedPost": {
-        "id": "2128925705765605485",
-        "canonicalId": "2128925705765605485",
-        "text": "For his CS107E final at Stanford, @tttorynnn built an LED cube that turns sound into waves of light.\n\nToryn used Astra to design a custom PCB, soldered all 512 LEDs by hand, and wrote a program in C that runs a fast Fourier transform to visualize eight audio frequency bands. https://t.co/xzlYOQWzpf",
-        "createdAt": "2026-12-04T18:53:36.000Z",
-        "url": "https://x.com/OpenAIDevs/status/2128925705765605485",
-        "media": [
-          {
-            "mediaKey": "2128924681990545409",
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2128924681990545409/vid/avc1/1920x1080/YPzc9bz-7sMpdqOX.mp4?tag=29",
-            "previewImageUrl": "https://pbs.twimg.com/media/HYt25VTacAAygVo.jpg",
-            "altText": null
-          }
-        ]
+        "id": "2128999718500159818",
+        "canonicalId": "2128999718500159818",
+        "text": "@coreyching 🤝",
+        "createdAt": "2026-12-04T23:47:42.000Z",
+        "url": "https://x.com/OpenAIDevs/status/2128999718500159818",
+        "media": []
       }
     },
     "codex": {
@@ -117,17 +109,17 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2128690053711093780",
-      "lastCheckedAt": "2026-12-04T21:36:21.282Z",
-      "lastSuccessAt": "2026-12-04T21:36:21.282Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 158,
+      "sinceId": "2128973874465571298",
+      "lastCheckedAt": "2026-12-05T03:02:29.954Z",
+      "lastSuccessAt": "2026-12-05T03:02:29.954Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 159,
       "latestObservedPost": {
-        "id": "2128690053711093780",
-        "canonicalId": "2128690053711093780",
-        "text": "@ajambrosino Tibo in the basement, greg in the cloud? Where are we going next?",
-        "createdAt": "2026-12-04T03:17:12.000Z",
-        "url": "https://x.com/dkundel/status/2128690053711093780",
+        "id": "2128973874465571298",
+        "canonicalId": "2128973874465571298",
+        "text": "Friday ship by @kagigz  and @andyisonline 🙌",
+        "createdAt": "2026-12-04T22:05:00.000Z",
+        "url": "https://x.com/dkundel/status/2128973874465571298",
         "media": []
       }
     }
@@ -1753,7 +1745,10 @@
     "2128746424276001085": "269a818ed0fa4be04a810e2a1d146a460ff392dd0778286bf6587662b15073de",
     "2128676450341724635": "83b7ed93ea8b5873fedcdb3c9bd082e9324241d93ae4641f3e0e35ccf4fa3068",
     "2128690053711093780": "df4ec4f74f6061d90c351c05fb21102afb2533d209eb7c01fb5bd541bc744130",
-    "2128925705765605485": "e08a7bdcac9e1c1ef82fff0a3f7d10dbb40c7847615ced12b2f894eda4117070"
+    "2128925705765605485": "e08a7bdcac9e1c1ef82fff0a3f7d10dbb40c7847615ced12b2f894eda4117070",
+    "2128996835369042311": "03ba7343325b9008e76d3e0ee938996bb46dd3922992d9c1548bbbb34635d871",
+    "2128999718500159818": "25d8cd61bca995cf15e90419c1647a6f9bf94127d5374befce7eb120df9326e5",
+    "2128973874465571298": "0f88f66a9aad71ba6d55efefb23d76b780c0fca3324f68c95bf57ce51d167e82"
   },
   "eventParserVersion": 5
 }
