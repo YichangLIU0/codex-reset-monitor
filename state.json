@@ -15,9 +15,9 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2129127328727101543",
-      "lastCheckedAt": "2026-12-05T11:44:50.353Z",
-      "lastSuccessAt": "2026-12-05T11:44:50.353Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastCheckedAt": "2026-12-05T19:31:39.410Z",
+      "lastSuccessAt": "2026-12-05T19:31:39.410Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 396,
       "latestObservedPost": {
         "id": "2129127328727101543",
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2128248766792618217",
-      "lastCheckedAt": "2026-12-05T11:44:50.926Z",
-      "lastSuccessAt": "2026-12-05T11:44:50.926Z",
+      "lastCheckedAt": "2026-12-05T19:31:39.987Z",
+      "lastSuccessAt": "2026-12-05T19:31:39.987Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 48,
       "latestObservedPost": {
@@ -49,9 +49,9 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2129099499910140160",
-      "lastCheckedAt": "2026-12-05T11:44:52.260Z",
-      "lastSuccessAt": "2026-12-05T11:44:52.260Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastCheckedAt": "2026-12-05T19:31:40.470Z",
+      "lastSuccessAt": "2026-12-05T19:31:40.470Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 114,
       "latestObservedPost": {
         "id": "2129099499910140160",
@@ -65,34 +65,34 @@
     "openai": {
       "username": "OpenAI",
       "userId": "4398626122",
-      "sinceId": "2128580034936087028",
-      "lastCheckedAt": "2026-12-05T11:44:52.658Z",
-      "lastSuccessAt": "2026-12-05T11:44:52.658Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 100,
+      "sinceId": "2129265016436334731",
+      "lastCheckedAt": "2026-12-05T19:31:41.194Z",
+      "lastSuccessAt": "2026-12-05T19:31:41.194Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 101,
       "latestObservedPost": {
-        "id": "2128580034936087028",
-        "canonicalId": "2128580034936087028",
-        "text": "The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI to benefit their communities.\n\nNonprofits can choose whichever AI tools best serve their work. OpenAI experts and engineers will work alongside them to support those choices and help turn AI’s potential into tangible benefits for people and communities.",
-        "createdAt": "2026-12-03T20:00:02.000Z",
-        "url": "https://x.com/OpenAI/status/2128580034936087028",
+        "id": "2129265016436334731",
+        "canonicalId": "2129265016436334731",
+        "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography\n\nhttps://t.co/yq9pJFAEkc",
+        "createdAt": "2026-12-05T17:21:54.000Z",
+        "url": "https://x.com/OpenAI/status/2129265016436334731",
         "media": []
       }
     },
     "openaidevs": {
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
-      "sinceId": "2128999718500159818",
-      "lastCheckedAt": "2026-12-05T11:44:53.241Z",
-      "lastSuccessAt": "2026-12-05T11:44:53.241Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 267,
+      "sinceId": "2129283231568535730",
+      "lastCheckedAt": "2026-12-05T19:31:42.047Z",
+      "lastSuccessAt": "2026-12-05T19:31:42.047Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 268,
       "latestObservedPost": {
-        "id": "2128999718500159818",
-        "canonicalId": "2128999718500159818",
-        "text": "@coreyching 🤝",
-        "createdAt": "2026-12-04T23:47:42.000Z",
-        "url": "https://x.com/OpenAIDevs/status/2128999718500159818",
+        "id": "2129283231568535730",
+        "canonicalId": "2129283231568535730",
+        "text": "@KushalVijay_ @OpenAI @paw_lean @rhiannon_io @jerrysagents hi 👋",
+        "createdAt": "2026-12-05T18:34:17.000Z",
+        "url": "https://x.com/OpenAIDevs/status/2129283231568535730",
         "media": []
       }
     },
@@ -110,8 +110,8 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2128973874465571298",
-      "lastCheckedAt": "2026-12-05T11:44:53.848Z",
-      "lastSuccessAt": "2026-12-05T11:44:53.848Z",
+      "lastCheckedAt": "2026-12-05T19:31:42.911Z",
+      "lastSuccessAt": "2026-12-05T19:31:42.911Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 159,
       "latestObservedPost": {
@@ -1752,7 +1752,9 @@
     "2129126998606024901": "07d0324e209b8e3ba1c4c73d861f0361a033037e993457a6963f9df2e301007d",
     "2129127328727101543": "a4bb590ce54c1670c1fba1a6ece79139d4f7011616511c2ac92526b046bc4a99",
     "2129089796882739542": "375e97779d2499eb09d7c5d53826b9479fcf8836f256df7899e0f447ffca9acd",
-    "2129099499910140160": "d4ba7b2033f22dca4af7ce6236fcb6319b5190202aa1494b44e286ee6e8c8882"
+    "2129099499910140160": "d4ba7b2033f22dca4af7ce6236fcb6319b5190202aa1494b44e286ee6e8c8882",
+    "2129265016436334731": "559188a21c4bad81b6aa6fe2358b5843dca3ffcac6f2c72a036a921cf528dd81",
+    "2129283231568535730": "c893ed516cc0052e7e4398bedb637cbeb2c53ba004d876b3ec0d1c030b2efa6b"
   },
   "eventParserVersion": 5
 }
