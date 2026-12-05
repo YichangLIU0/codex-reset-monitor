@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T03:02:29.966Z",
+  "updatedAt": "2026-12-05T11:44:53.855Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-05T03:02:29.954Z",
-    "lastSuccessAt": "2026-12-05T03:02:29.954Z",
+    "lastCheckedAt": "2026-12-05T11:44:53.848Z",
+    "lastSuccessAt": "2026-12-05T11:44:53.848Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2128999718500159818",
-    "text": "@coreyching 🤝",
-    "url": "https://x.com/OpenAIDevs/status/2128999718500159818",
-    "postCreatedAt": "2026-12-04T23:47:42.000Z"
+    "id": "2129127328727101543",
+    "text": "@AnthropicAI @merettm Everyone liked this",
+    "url": "https://x.com/thsottiaux/status/2129127328727101543",
+    "postCreatedAt": "2026-12-05T08:14:47.000Z"
   },
   "latest": {
     "reset": {

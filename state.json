@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2128746424276001085",
-      "lastCheckedAt": "2026-12-05T03:02:23.343Z",
-      "lastSuccessAt": "2026-12-05T03:02:23.343Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 394,
+      "sinceId": "2129127328727101543",
+      "lastCheckedAt": "2026-12-05T11:44:50.353Z",
+      "lastSuccessAt": "2026-12-05T11:44:50.353Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 396,
       "latestObservedPost": {
-        "id": "2128746424276001085",
-        "canonicalId": "2128746424276001085",
-        "text": "@ajambrosino @pwnies @ajambrosino Could you send this to your dot so that it can send it to you to read",
-        "createdAt": "2026-12-04T07:01:12.000Z",
-        "url": "https://x.com/thsottiaux/status/2128746424276001085",
+        "id": "2129127328727101543",
+        "canonicalId": "2129127328727101543",
+        "text": "@AnthropicAI @merettm Everyone liked this",
+        "createdAt": "2026-12-05T08:14:47.000Z",
+        "url": "https://x.com/thsottiaux/status/2129127328727101543",
         "media": []
       }
     },
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2128248766792618217",
-      "lastCheckedAt": "2026-12-05T03:02:24.205Z",
-      "lastSuccessAt": "2026-12-05T03:02:24.205Z",
+      "lastCheckedAt": "2026-12-05T11:44:50.926Z",
+      "lastSuccessAt": "2026-12-05T11:44:50.926Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 48,
       "latestObservedPost": {
@@ -48,17 +48,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2128605632261697772",
-      "lastCheckedAt": "2026-12-05T03:02:25.886Z",
-      "lastSuccessAt": "2026-12-05T03:02:25.886Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 112,
+      "sinceId": "2129099499910140160",
+      "lastCheckedAt": "2026-12-05T11:44:52.260Z",
+      "lastSuccessAt": "2026-12-05T11:44:52.260Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 114,
       "latestObservedPost": {
-        "id": "2128605632261697772",
-        "canonicalId": "2128605632261697772",
-        "text": "seems right!",
-        "createdAt": "2026-12-03T21:41:44.000Z",
-        "url": "https://x.com/gdb/status/2128605632261697772",
+        "id": "2129099499910140160",
+        "canonicalId": "2129099499910140160",
+        "text": "dot helping you show up on time",
+        "createdAt": "2026-12-05T06:24:12.000Z",
+        "url": "https://x.com/gdb/status/2129099499910140160",
         "media": []
       }
     },
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2128580034936087028",
-      "lastCheckedAt": "2026-12-05T03:02:26.410Z",
-      "lastSuccessAt": "2026-12-05T03:02:26.410Z",
+      "lastCheckedAt": "2026-12-05T11:44:52.658Z",
+      "lastSuccessAt": "2026-12-05T11:44:52.658Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 100,
       "latestObservedPost": {
@@ -83,9 +83,9 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2128999718500159818",
-      "lastCheckedAt": "2026-12-05T03:02:27.500Z",
-      "lastSuccessAt": "2026-12-05T03:02:27.500Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastCheckedAt": "2026-12-05T11:44:53.241Z",
+      "lastSuccessAt": "2026-12-05T11:44:53.241Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 267,
       "latestObservedPost": {
         "id": "2128999718500159818",
@@ -110,9 +110,9 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2128973874465571298",
-      "lastCheckedAt": "2026-12-05T03:02:29.954Z",
-      "lastSuccessAt": "2026-12-05T03:02:29.954Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-05T11:44:53.848Z",
+      "lastSuccessAt": "2026-12-05T11:44:53.848Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 159,
       "latestObservedPost": {
         "id": "2128973874465571298",
@@ -1748,7 +1748,11 @@
     "2128925705765605485": "e08a7bdcac9e1c1ef82fff0a3f7d10dbb40c7847615ced12b2f894eda4117070",
     "2128996835369042311": "03ba7343325b9008e76d3e0ee938996bb46dd3922992d9c1548bbbb34635d871",
     "2128999718500159818": "25d8cd61bca995cf15e90419c1647a6f9bf94127d5374befce7eb120df9326e5",
-    "2128973874465571298": "0f88f66a9aad71ba6d55efefb23d76b780c0fca3324f68c95bf57ce51d167e82"
+    "2128973874465571298": "0f88f66a9aad71ba6d55efefb23d76b780c0fca3324f68c95bf57ce51d167e82",
+    "2129126998606024901": "07d0324e209b8e3ba1c4c73d861f0361a033037e993457a6963f9df2e301007d",
+    "2129127328727101543": "a4bb590ce54c1670c1fba1a6ece79139d4f7011616511c2ac92526b046bc4a99",
+    "2129089796882739542": "375e97779d2499eb09d7c5d53826b9479fcf8836f256df7899e0f447ffca9acd",
+    "2129099499910140160": "d4ba7b2033f22dca4af7ce6236fcb6319b5190202aa1494b44e286ee6e8c8882"
   },
   "eventParserVersion": 5
 }
