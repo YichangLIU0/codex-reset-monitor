@@ -15,8 +15,8 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2129127328727101543",
-      "lastCheckedAt": "2026-12-05T19:31:39.410Z",
-      "lastSuccessAt": "2026-12-05T19:31:39.410Z",
+      "lastCheckedAt": "2026-12-06T01:09:13.674Z",
+      "lastSuccessAt": "2026-12-06T01:09:13.674Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 396,
       "latestObservedPost": {
@@ -31,34 +31,42 @@
     "sama": {
       "username": "sama",
       "userId": "1605",
-      "sinceId": "2128248766792618217",
-      "lastCheckedAt": "2026-12-05T19:31:39.987Z",
-      "lastSuccessAt": "2026-12-05T19:31:39.987Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 48,
+      "sinceId": "2129317661616337322",
+      "lastCheckedAt": "2026-12-06T01:09:14.545Z",
+      "lastSuccessAt": "2026-12-06T01:09:14.545Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 51,
       "latestObservedPost": {
-        "id": "2128248766792618217",
-        "canonicalId": "2128248766792618217",
-        "text": "Dots come to Plus today! And the EU.\n\nAlso a redesign of the ChatGPT app I like much better.",
-        "createdAt": "2026-12-02T22:03:41.000Z",
-        "url": "https://x.com/sama/status/2128248766792618217",
-        "media": []
+        "id": "2129317661616337322",
+        "canonicalId": "2129317661616337322",
+        "text": "The little dot that could: https://t.co/7HH3cayq3f",
+        "createdAt": "2026-12-05T20:51:05.000Z",
+        "url": "https://x.com/sama/status/2129317661616337322",
+        "media": [
+          {
+            "mediaKey": "2129317627948630016",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HYzbGdvbAAAZi2q.jpg?name=orig",
+            "previewImageUrl": null,
+            "altText": null
+          }
+        ]
       }
     },
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2129099499910140160",
-      "lastCheckedAt": "2026-12-05T19:31:40.470Z",
-      "lastSuccessAt": "2026-12-05T19:31:40.470Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 114,
+      "sinceId": "2129309238795379179",
+      "lastCheckedAt": "2026-12-06T01:09:15.767Z",
+      "lastSuccessAt": "2026-12-06T01:09:15.767Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 117,
       "latestObservedPost": {
-        "id": "2129099499910140160",
-        "canonicalId": "2129099499910140160",
-        "text": "dot helping you show up on time",
-        "createdAt": "2026-12-05T06:24:12.000Z",
-        "url": "https://x.com/gdb/status/2129099499910140160",
+        "id": "2129309238795379179",
+        "canonicalId": "2129309238795379179",
+        "text": "Dot as a helpful collaborator that produces high quality work: \"I've been encouraging Mira to keep developing taste and independent interests as a mathematician, much as I'd advise a grad student. I can't wait to read Mira's next paper.\"",
+        "createdAt": "2026-12-05T20:17:37.000Z",
+        "url": "https://x.com/gdb/status/2129309238795379179",
         "media": []
       }
     },
@@ -66,9 +74,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2129265016436334731",
-      "lastCheckedAt": "2026-12-05T19:31:41.194Z",
-      "lastSuccessAt": "2026-12-05T19:31:41.194Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-06T01:09:16.253Z",
+      "lastSuccessAt": "2026-12-06T01:09:16.253Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 101,
       "latestObservedPost": {
         "id": "2129265016436334731",
@@ -83,9 +91,9 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2129283231568535730",
-      "lastCheckedAt": "2026-12-05T19:31:42.047Z",
-      "lastSuccessAt": "2026-12-05T19:31:42.047Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-06T01:09:17.041Z",
+      "lastSuccessAt": "2026-12-06T01:09:17.041Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 268,
       "latestObservedPost": {
         "id": "2129283231568535730",
@@ -109,17 +117,17 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2128973874465571298",
-      "lastCheckedAt": "2026-12-05T19:31:42.911Z",
-      "lastSuccessAt": "2026-12-05T19:31:42.911Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 159,
+      "sinceId": "2129316931509662177",
+      "lastCheckedAt": "2026-12-06T01:09:18.055Z",
+      "lastSuccessAt": "2026-12-06T01:09:18.055Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 161,
       "latestObservedPost": {
-        "id": "2128973874465571298",
-        "canonicalId": "2128973874465571298",
-        "text": "Friday ship by @kagigz  and @andyisonline 🙌",
-        "createdAt": "2026-12-04T22:05:00.000Z",
-        "url": "https://x.com/dkundel/status/2128973874465571298",
+        "id": "2129316931509662177",
+        "canonicalId": "2129316931509662177",
+        "text": "@TejasKumar_ Hmm might have been a glitch should be up: https://t.co/e8mwcanb6l\n\nThanks for flagging!",
+        "createdAt": "2026-12-05T20:48:11.000Z",
+        "url": "https://x.com/dkundel/status/2129316931509662177",
         "media": []
       }
     }
@@ -1754,7 +1762,15 @@
     "2129089796882739542": "375e97779d2499eb09d7c5d53826b9479fcf8836f256df7899e0f447ffca9acd",
     "2129099499910140160": "d4ba7b2033f22dca4af7ce6236fcb6319b5190202aa1494b44e286ee6e8c8882",
     "2129265016436334731": "559188a21c4bad81b6aa6fe2358b5843dca3ffcac6f2c72a036a921cf528dd81",
-    "2129283231568535730": "c893ed516cc0052e7e4398bedb637cbeb2c53ba004d876b3ec0d1c030b2efa6b"
+    "2129283231568535730": "c893ed516cc0052e7e4398bedb637cbeb2c53ba004d876b3ec0d1c030b2efa6b",
+    "2129286759980941733": "9afbcfeb0737128cab64a9cebcdf83ef9e4b1f29b3a9f6b7859c1904aa9b6c64",
+    "2129287327281508447": "a631a52ea4fe882a46bc7b48b69ae77c41ae1919c678c23dfb15f6027cb5e63d",
+    "2129317661616337322": "13796164c251e2f6cf160badb9305771b2ede7aae5590705fa1316a91cac1fb7",
+    "2129300662572007763": "982c28cdb27de4b8156374429e72d56c1c055323f6b4d9e46ae59a88ec96dc1d",
+    "2129308371669184764": "db1047450f2f8e5ceaeccaafb8796005c61680dd8f15e9aedc2b0473430a73f3",
+    "2129309238795379179": "67cbfef93bf1f94a75ef0d06dfa10b9989734adc589abe501922647bee0c14da",
+    "2129302796709364174": "6a3680ff239d7292dba3db404a09a8eb6ad19bc6ac38c060f84c3683ca366a7d",
+    "2129316931509662177": "871f0f8feb2095ae371103b84617362ff8b909fa1833fcaf65759624ea455280"
   },
   "eventParserVersion": 5
 }
