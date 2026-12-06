@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2129127328727101543",
-      "lastCheckedAt": "2026-12-06T01:09:13.674Z",
-      "lastSuccessAt": "2026-12-06T01:09:13.674Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 396,
+      "sinceId": "2129481549313970616",
+      "lastCheckedAt": "2026-12-06T08:48:54.491Z",
+      "lastSuccessAt": "2026-12-06T08:48:54.491Z",
+      "lastRunStatus": "checked-4-posts",
+      "postsScanned": 400,
       "latestObservedPost": {
-        "id": "2129127328727101543",
-        "canonicalId": "2129127328727101543",
-        "text": "@AnthropicAI @merettm Everyone liked this",
-        "createdAt": "2026-12-05T08:14:47.000Z",
-        "url": "https://x.com/thsottiaux/status/2129127328727101543",
+        "id": "2129481549313970616",
+        "canonicalId": "2129481549313970616",
+        "text": "@mark_k @OpenAI Hi",
+        "createdAt": "2026-12-06T07:42:19.000Z",
+        "url": "https://x.com/thsottiaux/status/2129481549313970616",
         "media": []
       }
     },
@@ -32,9 +32,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2129317661616337322",
-      "lastCheckedAt": "2026-12-06T01:09:14.545Z",
-      "lastSuccessAt": "2026-12-06T01:09:14.545Z",
-      "lastRunStatus": "checked-3-posts",
+      "lastCheckedAt": "2026-12-06T08:48:54.876Z",
+      "lastSuccessAt": "2026-12-06T08:48:54.876Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 51,
       "latestObservedPost": {
         "id": "2129317661616337322",
@@ -56,17 +56,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2129309238795379179",
-      "lastCheckedAt": "2026-12-06T01:09:15.767Z",
-      "lastSuccessAt": "2026-12-06T01:09:15.767Z",
-      "lastRunStatus": "checked-3-posts",
-      "postsScanned": 117,
+      "sinceId": "2129457635930124301",
+      "lastCheckedAt": "2026-12-06T08:48:55.790Z",
+      "lastSuccessAt": "2026-12-06T08:48:55.790Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 118,
       "latestObservedPost": {
-        "id": "2129309238795379179",
-        "canonicalId": "2129309238795379179",
-        "text": "Dot as a helpful collaborator that produces high quality work: \"I've been encouraging Mira to keep developing taste and independent interests as a mathematician, much as I'd advise a grad student. I can't wait to read Mira's next paper.\"",
-        "createdAt": "2026-12-05T20:17:37.000Z",
-        "url": "https://x.com/gdb/status/2129309238795379179",
+        "id": "2129457635930124301",
+        "canonicalId": "2129457635930124301",
+        "text": "taste, vision, agency, judgement",
+        "createdAt": "2026-12-06T06:07:18.000Z",
+        "url": "https://x.com/gdb/status/2129457635930124301",
         "media": []
       }
     },
@@ -74,8 +74,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2129265016436334731",
-      "lastCheckedAt": "2026-12-06T01:09:16.253Z",
-      "lastSuccessAt": "2026-12-06T01:09:16.253Z",
+      "lastCheckedAt": "2026-12-06T08:48:56.146Z",
+      "lastSuccessAt": "2026-12-06T08:48:56.146Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 101,
       "latestObservedPost": {
@@ -91,8 +91,8 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2129283231568535730",
-      "lastCheckedAt": "2026-12-06T01:09:17.041Z",
-      "lastSuccessAt": "2026-12-06T01:09:17.041Z",
+      "lastCheckedAt": "2026-12-06T08:48:56.538Z",
+      "lastSuccessAt": "2026-12-06T08:48:56.538Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 268,
       "latestObservedPost": {
@@ -118,9 +118,9 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2129316931509662177",
-      "lastCheckedAt": "2026-12-06T01:09:18.055Z",
-      "lastSuccessAt": "2026-12-06T01:09:18.055Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastCheckedAt": "2026-12-06T08:48:56.977Z",
+      "lastSuccessAt": "2026-12-06T08:48:56.977Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 161,
       "latestObservedPost": {
         "id": "2129316931509662177",
@@ -1770,7 +1770,12 @@
     "2129308371669184764": "db1047450f2f8e5ceaeccaafb8796005c61680dd8f15e9aedc2b0473430a73f3",
     "2129309238795379179": "67cbfef93bf1f94a75ef0d06dfa10b9989734adc589abe501922647bee0c14da",
     "2129302796709364174": "6a3680ff239d7292dba3db404a09a8eb6ad19bc6ac38c060f84c3683ca366a7d",
-    "2129316931509662177": "871f0f8feb2095ae371103b84617362ff8b909fa1833fcaf65759624ea455280"
+    "2129316931509662177": "871f0f8feb2095ae371103b84617362ff8b909fa1833fcaf65759624ea455280",
+    "2129471889466957865": "8e0dc1aca561c21a8e4e1acaa6091f32d97090de89e653c12d5994b840eb2c82",
+    "2129471951475544275": "e4d4b64614ddf074a7c49e38aa18935e3e2146e7974a5a0dff63d84122abd14f",
+    "2129475413533655211": "e6c1a3030a93508c6b1842071f134e34e97a50f4a48c140a4179cdfff5022991",
+    "2129481549313970616": "a9635b86adc5f1435181e08277daa153b4a283267d40a1d8476bb34eaaca0437",
+    "2129457635930124301": "f7cea2da2c6c9ef91765735cf798c959349c8ff517cb7a44ac21d9482b163a97"
   },
   "eventParserVersion": 5
 }

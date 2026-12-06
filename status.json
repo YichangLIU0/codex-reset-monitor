@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T01:09:18.125Z",
+  "updatedAt": "2026-12-06T08:48:56.986Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-06T01:09:18.055Z",
-    "lastSuccessAt": "2026-12-06T01:09:18.055Z",
+    "lastCheckedAt": "2026-12-06T08:48:56.977Z",
+    "lastSuccessAt": "2026-12-06T08:48:56.977Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2129317661616337322",
-    "text": "The little dot that could: https://t.co/7HH3cayq3f",
-    "url": "https://x.com/sama/status/2129317661616337322",
-    "postCreatedAt": "2026-12-05T20:51:05.000Z"
+    "id": "2129481549313970616",
+    "text": "@mark_k @OpenAI Hi",
+    "url": "https://x.com/thsottiaux/status/2129481549313970616",
+    "postCreatedAt": "2026-12-06T07:42:19.000Z"
   },
   "latest": {
     "reset": {
