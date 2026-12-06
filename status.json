@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T17:29:09.361Z",
+  "updatedAt": "2026-12-06T23:33:08.403Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-06T17:29:09.348Z",
-    "lastSuccessAt": "2026-12-06T17:29:09.348Z",
+    "lastCheckedAt": "2026-12-06T23:33:08.397Z",
+    "lastSuccessAt": "2026-12-06T23:33:08.397Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2129481549313970616",
-    "text": "@mark_k @OpenAI Hi",
-    "url": "https://x.com/thsottiaux/status/2129481549313970616",
-    "postCreatedAt": "2026-12-06T07:42:19.000Z"
+    "id": "2129711927203098814",
+    "text": "Astra for embeddings",
+    "url": "https://x.com/gdb/status/2129711927203098814",
+    "postCreatedAt": "2026-12-06T22:57:46.000Z"
   },
   "latest": {
     "reset": {
