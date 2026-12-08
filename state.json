@@ -15,8 +15,8 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2129481549313970616",
-      "lastCheckedAt": "2026-12-07T16:03:27.530Z",
-      "lastSuccessAt": "2026-12-07T16:03:27.530Z",
+      "lastCheckedAt": "2026-12-08T04:56:51.630Z",
+      "lastSuccessAt": "2026-12-08T04:56:51.630Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 400,
       "latestObservedPost": {
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2129644484980085159",
-      "lastCheckedAt": "2026-12-07T16:03:28.368Z",
-      "lastSuccessAt": "2026-12-07T16:03:28.368Z",
+      "lastCheckedAt": "2026-12-08T04:56:52.078Z",
+      "lastSuccessAt": "2026-12-08T04:56:52.078Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 52,
       "latestObservedPost": {
@@ -49,8 +49,8 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2129711927203098814",
-      "lastCheckedAt": "2026-12-07T16:03:29.436Z",
-      "lastSuccessAt": "2026-12-07T16:03:29.436Z",
+      "lastCheckedAt": "2026-12-08T04:56:52.626Z",
+      "lastSuccessAt": "2026-12-08T04:56:52.626Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 120,
       "latestObservedPost": {
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2129265016436334731",
-      "lastCheckedAt": "2026-12-07T16:03:30.282Z",
-      "lastSuccessAt": "2026-12-07T16:03:30.282Z",
+      "lastCheckedAt": "2026-12-08T04:56:53.009Z",
+      "lastSuccessAt": "2026-12-08T04:56:53.009Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 101,
       "latestObservedPost": {
@@ -82,17 +82,17 @@
     "openaidevs": {
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
-      "sinceId": "2129283231568535730",
-      "lastCheckedAt": "2026-12-07T16:03:31.634Z",
-      "lastSuccessAt": "2026-12-07T16:03:31.634Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 268,
+      "sinceId": "2130089994920579348",
+      "lastCheckedAt": "2026-12-08T04:56:53.812Z",
+      "lastSuccessAt": "2026-12-08T04:56:53.812Z",
+      "lastRunStatus": "checked-4-posts",
+      "postsScanned": 272,
       "latestObservedPost": {
-        "id": "2129283231568535730",
-        "canonicalId": "2129283231568535730",
-        "text": "@KushalVijay_ @OpenAI @paw_lean @rhiannon_io @jerrysagents hi 👋",
-        "createdAt": "2026-12-05T18:34:17.000Z",
-        "url": "https://x.com/OpenAIDevs/status/2129283231568535730",
+        "id": "2130089994920579348",
+        "canonicalId": "2130089994920579348",
+        "text": "@rlarguesa 🤝",
+        "createdAt": "2026-12-08T00:00:04.000Z",
+        "url": "https://x.com/OpenAIDevs/status/2130089994920579348",
         "media": []
       }
     },
@@ -110,8 +110,8 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2129316931509662177",
-      "lastCheckedAt": "2026-12-07T16:03:32.596Z",
-      "lastSuccessAt": "2026-12-07T16:03:32.596Z",
+      "lastCheckedAt": "2026-12-08T04:56:54.674Z",
+      "lastSuccessAt": "2026-12-08T04:56:54.674Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 161,
       "latestObservedPost": {
@@ -1770,7 +1770,11 @@
     "2129457635930124301": "f7cea2da2c6c9ef91765735cf798c959349c8ff517cb7a44ac21d9482b163a97",
     "2129644484980085159": "648374cca3adcdc0c87d6117947b54efebb59d4794ada6f976f1498b692717b5",
     "2129655829179904381": "f8cc3dc42d18baa84a8cab745321b992686c5849c1b555fcb552062aeb03202e",
-    "2129711927203098814": "025638c747b1a373e83599ead02a2eebbbefb4c3b0791ba96b357b8ff5bdd6b0"
+    "2129711927203098814": "025638c747b1a373e83599ead02a2eebbbefb4c3b0791ba96b357b8ff5bdd6b0",
+    "2130036423755780118": "a65b7c1975029e6ffbd425055d47775ab727a08d3b2efaa4c17678a1abb592fb",
+    "2130036435915096290": "8a8c7961688d7dff11c522ca0837faad9de1ed23ae614a21b96d212ddbfc3bae",
+    "2130036447692689726": "58d4a96edf9490155a695474abfd4953da2fd61c524577b2b086aadd144a5c4f",
+    "2130089994920579348": "0ebfddb9574209681af8063c2ca7beedb913ea227ad36615bcde60c6dbde1735"
   },
   "eventParserVersion": 5
 }
