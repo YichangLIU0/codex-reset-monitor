@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T01:51:17.694Z",
+  "updatedAt": "2026-12-09T13:45:34.072Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-09T01:51:17.674Z",
-    "lastSuccessAt": "2026-12-09T01:51:17.674Z",
+    "lastCheckedAt": "2026-12-09T13:45:34.064Z",
+    "lastSuccessAt": "2026-12-09T13:45:34.064Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2130437180019638711",
-    "text": "@RamaswmySridhar 🩵\n\nmy very first \"whoa this is crazy\" moment with chatgpt was when it found a song from my childhood i could only remember some approximate lyrics and the beat from",
-    "url": "https://x.com/sama/status/2130437180019638711",
-    "postCreatedAt": "2026-12-08T22:59:39.000Z"
+    "id": "2130571560499208300",
+    "text": "excited to work more closely with Millennium!",
+    "url": "https://x.com/gdb/status/2130571560499208300",
+    "postCreatedAt": "2026-12-09T07:53:38.000Z"
   },
   "latest": {
     "reset": {

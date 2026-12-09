@@ -15,8 +15,8 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2130209164953841732",
-      "lastCheckedAt": "2026-12-09T01:51:13.992Z",
-      "lastSuccessAt": "2026-12-09T01:51:13.992Z",
+      "lastCheckedAt": "2026-12-09T13:45:29.519Z",
+      "lastSuccessAt": "2026-12-09T13:45:29.519Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 402,
       "latestObservedPost": {
@@ -32,9 +32,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2130437180019638711",
-      "lastCheckedAt": "2026-12-09T01:51:14.707Z",
-      "lastSuccessAt": "2026-12-09T01:51:14.707Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-09T13:45:30.099Z",
+      "lastSuccessAt": "2026-12-09T13:45:30.099Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 53,
       "latestObservedPost": {
         "id": "2130437180019638711",
@@ -48,17 +48,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2129711927203098814",
-      "lastCheckedAt": "2026-12-09T01:51:15.109Z",
-      "lastSuccessAt": "2026-12-09T01:51:15.109Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 120,
+      "sinceId": "2130571560499208300",
+      "lastCheckedAt": "2026-12-09T13:45:31.319Z",
+      "lastSuccessAt": "2026-12-09T13:45:31.319Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 121,
       "latestObservedPost": {
-        "id": "2129711927203098814",
-        "canonicalId": "2129711927203098814",
-        "text": "Astra for embeddings",
-        "createdAt": "2026-12-06T22:57:46.000Z",
-        "url": "https://x.com/gdb/status/2129711927203098814",
+        "id": "2130571560499208300",
+        "canonicalId": "2130571560499208300",
+        "text": "excited to work more closely with Millennium!",
+        "createdAt": "2026-12-09T07:53:38.000Z",
+        "url": "https://x.com/gdb/status/2130571560499208300",
         "media": []
       }
     },
@@ -66,9 +66,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2130429982266843333",
-      "lastCheckedAt": "2026-12-09T01:51:15.790Z",
-      "lastSuccessAt": "2026-12-09T01:51:15.790Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-09T13:45:31.748Z",
+      "lastSuccessAt": "2026-12-09T13:45:31.748Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 102,
       "latestObservedPost": {
         "id": "2130429982266843333",
@@ -83,9 +83,9 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2130413973585449028",
-      "lastCheckedAt": "2026-12-09T01:51:16.545Z",
-      "lastSuccessAt": "2026-12-09T01:51:16.545Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastCheckedAt": "2026-12-09T13:45:32.865Z",
+      "lastSuccessAt": "2026-12-09T13:45:32.865Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 274,
       "latestObservedPost": {
         "id": "2130413973585449028",
@@ -110,8 +110,8 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2129316931509662177",
-      "lastCheckedAt": "2026-12-09T01:51:17.674Z",
-      "lastSuccessAt": "2026-12-09T01:51:17.674Z",
+      "lastCheckedAt": "2026-12-09T13:45:34.064Z",
+      "lastSuccessAt": "2026-12-09T13:45:34.064Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 161,
       "latestObservedPost": {
@@ -1780,7 +1780,8 @@
     "2130437180019638711": "dd4fd83105a0014e305e024b001f8b1bce30ecd4e8a9b1c6859394c9b9b2f9b0",
     "2130429982266843333": "592b32e8bdd81dc228e59b40fd2013188339af51e61585974bf8f741cd0f7d36",
     "2130391140058689929": "e7cd3103fc949fed046d2484117297c9029870424c316b1d7cd476f6c1bb570e",
-    "2130413973585449028": "ead36fd10495092e8ffe29c0b96418e82f600201f90e9de21cb5deea9f552907"
+    "2130413973585449028": "ead36fd10495092e8ffe29c0b96418e82f600201f90e9de21cb5deea9f552907",
+    "2130571560499208300": "a36ce6899b0f5b1b9be110710a95b18c8982ab50bf3a09e3e9eed52ade7ee1a6"
   },
   "eventParserVersion": 5
 }
