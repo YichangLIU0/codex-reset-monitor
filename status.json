@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T16:12:39.318Z",
+  "updatedAt": "2026-12-09T01:51:17.694Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-08T16:12:39.308Z",
-    "lastSuccessAt": "2026-12-08T16:12:39.308Z",
+    "lastCheckedAt": "2026-12-09T01:51:17.674Z",
+    "lastSuccessAt": "2026-12-09T01:51:17.674Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2130209164953841732",
-    "text": "Someone said \"big\" on slack, and I agree",
-    "url": "https://x.com/thsottiaux/status/2130209164953841732",
-    "postCreatedAt": "2026-12-08T07:53:36.000Z"
+    "id": "2130437180019638711",
+    "text": "@RamaswmySridhar 🩵\n\nmy very first \"whoa this is crazy\" moment with chatgpt was when it found a song from my childhood i could only remember some approximate lyrics and the beat from",
+    "url": "https://x.com/sama/status/2130437180019638711",
+    "postCreatedAt": "2026-12-08T22:59:39.000Z"
   },
   "latest": {
     "reset": {
