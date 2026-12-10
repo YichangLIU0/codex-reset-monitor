@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T13:45:34.072Z",
+  "updatedAt": "2026-12-10T04:39:33.718Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-09T13:45:34.064Z",
-    "lastSuccessAt": "2026-12-09T13:45:34.064Z",
+    "lastCheckedAt": "2026-12-10T04:39:33.712Z",
+    "lastSuccessAt": "2026-12-10T04:39:33.712Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2130571560499208300",
-    "text": "excited to work more closely with Millennium!",
-    "url": "https://x.com/gdb/status/2130571560499208300",
-    "postCreatedAt": "2026-12-09T07:53:38.000Z"
+    "id": "2130769873542205743",
+    "text": "We’ve gotten a lot of questions about how much power and water ChatGPT uses to answer your questions.\n\nSo we studied it—and we’ve published a full technical report on the energy, water, and greenhouse gas emissions used to answer a typical ChatGPT or Codex query: https://t.co/jmkW8X4EaC",
+    "url": "https://x.com/OpenAI/status/2130769873542205743",
+    "postCreatedAt": "2026-12-09T21:01:40.000Z"
   },
   "latest": {
     "reset": {

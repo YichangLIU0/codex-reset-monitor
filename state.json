@@ -15,8 +15,8 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2130209164953841732",
-      "lastCheckedAt": "2026-12-09T13:45:29.519Z",
-      "lastSuccessAt": "2026-12-09T13:45:29.519Z",
+      "lastCheckedAt": "2026-12-10T04:39:28.747Z",
+      "lastSuccessAt": "2026-12-10T04:39:28.747Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 402,
       "latestObservedPost": {
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2130437180019638711",
-      "lastCheckedAt": "2026-12-09T13:45:30.099Z",
-      "lastSuccessAt": "2026-12-09T13:45:30.099Z",
+      "lastCheckedAt": "2026-12-10T04:39:29.274Z",
+      "lastSuccessAt": "2026-12-10T04:39:29.274Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 53,
       "latestObservedPost": {
@@ -48,51 +48,164 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2130571560499208300",
-      "lastCheckedAt": "2026-12-09T13:45:31.319Z",
-      "lastSuccessAt": "2026-12-09T13:45:31.319Z",
+      "sinceId": "2130718761158357054",
+      "lastCheckedAt": "2026-12-10T04:39:30.330Z",
+      "lastSuccessAt": "2026-12-10T04:39:30.330Z",
       "lastRunStatus": "checked-1-posts",
-      "postsScanned": 121,
+      "postsScanned": 122,
       "latestObservedPost": {
-        "id": "2130571560499208300",
-        "canonicalId": "2130571560499208300",
-        "text": "excited to work more closely with Millennium!",
-        "createdAt": "2026-12-09T07:53:38.000Z",
-        "url": "https://x.com/gdb/status/2130571560499208300",
+        "id": "2130718761158357054",
+        "canonicalId": "2130718761158357054",
+        "text": "helping Mazda rethink automotive design with Astra, with intriguing results — e.g. 12.8% lower local pressure deficit than the production panel",
+        "createdAt": "2026-12-09T17:38:34.000Z",
+        "url": "https://x.com/gdb/status/2130718761158357054",
         "media": []
       }
     },
     "openai": {
       "username": "OpenAI",
       "userId": "4398626122",
-      "sinceId": "2130429982266843333",
-      "lastCheckedAt": "2026-12-09T13:45:31.748Z",
-      "lastSuccessAt": "2026-12-09T13:45:31.748Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 102,
+      "sinceId": "2130769873542205743",
+      "lastCheckedAt": "2026-12-10T04:39:31.826Z",
+      "lastSuccessAt": "2026-12-10T04:39:31.826Z",
+      "lastRunStatus": "checked-4-posts",
+      "postsScanned": 106,
       "latestObservedPost": {
-        "id": "2130429982266843333",
-        "canonicalId": "2130429982266843333",
-        "text": "Microsoft just patched a serious vulnerability in .NET Framework on Windows that @SLCyberSec discovered using Codex and our Daybreak models, with OpenAI coordinating the response.\n\nSearchlight brought the finding to us to help determine how far it reached. One of the hardest parts of investigating a flaw in widely used software is figuring out what the same bug lets an attacker do in different products. Together, we used Codex to trace the flaw through Microsoft Exchange and SharePoint, verified its impact in our lab, and reported our findings to Microsoft.\n\nAs our models improve, one of the clearest measures of AI’s progress in cybersecurity will be how much we can shorten the time between finding a flaw and patching the last affected machine.\n\nhttps://t.co/nGJMMvlNWM",
-        "createdAt": "2026-12-08T22:31:03.000Z",
-        "url": "https://x.com/OpenAI/status/2130429982266843333",
-        "media": []
+        "id": "2130769873542205743",
+        "canonicalId": "2130769873542205743",
+        "text": "We’ve gotten a lot of questions about how much power and water ChatGPT uses to answer your questions.\n\nSo we studied it—and we’ve published a full technical report on the energy, water, and greenhouse gas emissions used to answer a typical ChatGPT or Codex query: https://t.co/jmkW8X4EaC",
+        "createdAt": "2026-12-09T21:01:40.000Z",
+        "url": "https://x.com/OpenAI/status/2130769873542205743",
+        "media": [
+          {
+            "mediaKey": "2130768021748695040",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZICOfsXwAAKeAN.png?name=orig",
+            "previewImageUrl": null,
+            "altText": null
+          },
+          {
+            "mediaKey": "2130768022369427456",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZICOiAXYAAI_r4.png?name=orig",
+            "previewImageUrl": null,
+            "altText": null
+          },
+          {
+            "mediaKey": "2130768022419689472",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZICOiMWUAALdSi.png?name=orig",
+            "previewImageUrl": null,
+            "altText": null
+          },
+          {
+            "mediaKey": "2130768022390362112",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZICOiFW0AAuA-2.png?name=orig",
+            "previewImageUrl": null,
+            "altText": null
+          },
+          {
+            "mediaKey": "2130768021819949056",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZICOf9XAAAFiqv.png?name=orig",
+            "previewImageUrl": null,
+            "altText": null
+          },
+          {
+            "mediaKey": "2130768022407139328",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZICOiJW0AAauJ5.png?name=orig",
+            "previewImageUrl": null,
+            "altText": null
+          },
+          {
+            "mediaKey": "2130768021794738176",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZICOf3WUAA4mAQ.png?name=orig",
+            "previewImageUrl": null,
+            "altText": null
+          },
+          {
+            "mediaKey": "2130768021803122688",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZICOf5WQAAky3L.png?name=orig",
+            "previewImageUrl": null,
+            "altText": null
+          },
+          {
+            "mediaKey": "2130768021794729984",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZICOf3WMAA_z9R.png?name=orig",
+            "previewImageUrl": null,
+            "altText": null
+          },
+          {
+            "mediaKey": "2130768021853556737",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZICOgFX0AE-CKd.png?name=orig",
+            "previewImageUrl": null,
+            "altText": null
+          },
+          {
+            "mediaKey": "2130768022495252480",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZICOieXUAA3q7t.png?name=orig",
+            "previewImageUrl": null,
+            "altText": null
+          },
+          {
+            "mediaKey": "2130768022532923392",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZICOinWIAA1UYP.png?name=orig",
+            "previewImageUrl": null,
+            "altText": null
+          },
+          {
+            "mediaKey": "2130768022486802432",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZICOicWYAAoCs9.png?name=orig",
+            "previewImageUrl": null,
+            "altText": null
+          },
+          {
+            "mediaKey": "2130768021824126977",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZICOf-WwAEQcwo.png?name=orig",
+            "previewImageUrl": null,
+            "altText": null
+          },
+          {
+            "mediaKey": "2130768021887008770",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZICOgNWQAII0Aj.png?name=orig",
+            "previewImageUrl": null,
+            "altText": null
+          },
+          {
+            "mediaKey": "2130768022486822912",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZICOicWsAAn0YM.png?name=orig",
+            "previewImageUrl": null,
+            "altText": null
+          }
+        ]
       }
     },
     "openaidevs": {
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
-      "sinceId": "2130413973585449028",
-      "lastCheckedAt": "2026-12-09T13:45:32.865Z",
-      "lastSuccessAt": "2026-12-09T13:45:32.865Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 274,
+      "sinceId": "2130725151797108763",
+      "lastCheckedAt": "2026-12-10T04:39:32.716Z",
+      "lastSuccessAt": "2026-12-10T04:39:32.716Z",
+      "lastRunStatus": "checked-4-posts",
+      "postsScanned": 278,
       "latestObservedPost": {
-        "id": "2130413973585449028",
-        "canonicalId": "2130413973585449028",
-        "text": "@JuanjoSC @OpenAI @idir_ouhab we want to see the recording!",
-        "createdAt": "2026-12-08T21:27:27.000Z",
-        "url": "https://x.com/OpenAIDevs/status/2130413973585449028",
+        "id": "2130725151797108763",
+        "canonicalId": "2130725151797108763",
+        "text": "@TechMDAI @M5Stack @loktar00 we always listen to the community!",
+        "createdAt": "2026-12-09T18:03:57.000Z",
+        "url": "https://x.com/OpenAIDevs/status/2130725151797108763",
         "media": []
       }
     },
@@ -110,8 +223,8 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2129316931509662177",
-      "lastCheckedAt": "2026-12-09T13:45:34.064Z",
-      "lastSuccessAt": "2026-12-09T13:45:34.064Z",
+      "lastCheckedAt": "2026-12-10T04:39:33.712Z",
+      "lastSuccessAt": "2026-12-10T04:39:33.712Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 161,
       "latestObservedPost": {
@@ -1781,7 +1894,16 @@
     "2130429982266843333": "592b32e8bdd81dc228e59b40fd2013188339af51e61585974bf8f741cd0f7d36",
     "2130391140058689929": "e7cd3103fc949fed046d2484117297c9029870424c316b1d7cd476f6c1bb570e",
     "2130413973585449028": "ead36fd10495092e8ffe29c0b96418e82f600201f90e9de21cb5deea9f552907",
-    "2130571560499208300": "a36ce6899b0f5b1b9be110710a95b18c8982ab50bf3a09e3e9eed52ade7ee1a6"
+    "2130571560499208300": "a36ce6899b0f5b1b9be110710a95b18c8982ab50bf3a09e3e9eed52ade7ee1a6",
+    "2130718761158357054": "000b9595da11aeab0b924a9821289b5f8ddcd0abf1c3eaf14a35fbb3a78e6390",
+    "2130698932653363576": "7d840d79419c0738db0bb8d4aeb49420d3b75638780cc98b0ae509788418927c",
+    "2130698938101682525": "9ef1ac16e84fc106b6f2dbe298a2769640086004703fc6161f18e9b2a516887b",
+    "2130698940093956400": "5fbb6bece0804f577f25513f2f1262cb50dee896589189440b118fd93bf06c5c",
+    "2130769873542205743": "f259d942feda5b9a63c500e0bf0e0318e4e20a70ad4a003803e2db0d5d235f96",
+    "2130694538574573800": "b9acdc7bea149db28025dc68c81907dd0c924be06cba6b60777b399d875d9c9e",
+    "2130696328225108137": "cf38d30e7ddfb17eea3de14440916c3e520469d5015423f3b7b52cc8c5ad2f48",
+    "2130719641378984201": "1aa0702d7c2aae98568c6b955eb935914c5dea2104322c8b2bfb49b146136ece",
+    "2130725151797108763": "f5c5096d6615646cdb2a955217b9e51373b1d797d5a4140b6818bbf9a27b6b51"
   },
   "eventParserVersion": 5
 }
