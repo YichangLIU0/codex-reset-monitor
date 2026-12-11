@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2130890565025968208",
-      "lastCheckedAt": "2026-12-10T20:11:31.605Z",
-      "lastSuccessAt": "2026-12-10T20:11:31.605Z",
-      "lastRunStatus": "checked-1-posts",
-      "postsScanned": 403,
+      "sinceId": "2131157105940038072",
+      "lastCheckedAt": "2026-12-11T10:13:24.907Z",
+      "lastSuccessAt": "2026-12-11T10:13:24.907Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 405,
       "latestObservedPost": {
-        "id": "2130890565025968208",
-        "canonicalId": "2130890565025968208",
-        "text": "@utsav_sha @OpenAI Welcome!!",
-        "createdAt": "2026-12-10T05:01:15.000Z",
-        "url": "https://x.com/thsottiaux/status/2130890565025968208",
+        "id": "2131157105940038072",
+        "canonicalId": "2131157105940038072",
+        "text": "What else should we improvel?",
+        "createdAt": "2026-12-10T22:40:23.000Z",
+        "url": "https://x.com/thsottiaux/status/2131157105940038072",
         "media": []
       }
     },
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2130437180019638711",
-      "lastCheckedAt": "2026-12-10T20:11:31.910Z",
-      "lastSuccessAt": "2026-12-10T20:11:31.910Z",
+      "lastCheckedAt": "2026-12-11T10:13:25.452Z",
+      "lastSuccessAt": "2026-12-11T10:13:25.452Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 53,
       "latestObservedPost": {
@@ -49,9 +49,9 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2131110500176113741",
-      "lastCheckedAt": "2026-12-10T20:11:33.415Z",
-      "lastSuccessAt": "2026-12-10T20:11:33.415Z",
-      "lastRunStatus": "checked-3-posts",
+      "lastCheckedAt": "2026-12-11T10:13:26.027Z",
+      "lastSuccessAt": "2026-12-11T10:13:26.027Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 125,
       "latestObservedPost": {
         "id": "2131110500176113741",
@@ -65,23 +65,23 @@
     "openai": {
       "username": "OpenAI",
       "userId": "4398626122",
-      "sinceId": "2131102053875544569",
-      "lastCheckedAt": "2026-12-10T20:11:34.666Z",
-      "lastSuccessAt": "2026-12-10T20:11:34.666Z",
+      "sinceId": "2131129311134650805",
+      "lastCheckedAt": "2026-12-11T10:13:27.103Z",
+      "lastSuccessAt": "2026-12-11T10:13:27.103Z",
       "lastRunStatus": "checked-1-posts",
-      "postsScanned": 107,
+      "postsScanned": 108,
       "latestObservedPost": {
-        "id": "2131102053875544569",
-        "canonicalId": "2131102053875544569",
-        "text": "Meet your dot in ChatGPT— it can help you with just about anything. https://t.co/c0dUcZBnHV",
-        "createdAt": "2026-12-10T19:01:38.000Z",
-        "url": "https://x.com/OpenAI/status/2131102053875544569",
+        "id": "2131129311134650805",
+        "canonicalId": "2131129311134650805",
+        "text": "GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually takes weeks.\n\nIts maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the design of more potent compounds. Accelerating this process could help bring new medicines to patients faster.\n\nWe built CryoAnalysisBench with @ligobiosciences to measure how well AI can help scientists turn microscope data into detailed molecular structures. It covers 100 tasks, from reconstructing 3D maps to building models that show where individual atoms sit.\n\nOver time, faster molecular structure reconstruction could give researchers insights into these dynamic interactions and help our understanding of cellular biological processes to deliver promising drug candidates.\n\nhttps://t.co/A791bPPy8m",
+        "createdAt": "2026-12-10T20:49:56.000Z",
+        "url": "https://x.com/OpenAI/status/2131129311134650805",
         "media": [
           {
-            "mediaKey": "2131093655712944129",
+            "mediaKey": "2131125473426227200",
             "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2131093655712944129/vid/avc1/1920x1080/tjW-3NwbQ3b7rafv.mp4?tag=29",
-            "previewImageUrl": "https://pbs.twimg.com/media/HZMyx1ZasAATbxs.jpg",
+            "url": "https://video.twimg.com/amplify_video/2131125473426227200/vid/avc1/1920x1080/7B5c5EbPUHoKQ7bn.mp4?tag=29",
+            "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2131125473426227200/img/f96VStNoHLXpy9P9.jpg",
             "altText": null
           }
         ]
@@ -90,17 +90,17 @@
     "openaidevs": {
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
-      "sinceId": "2130725151797108763",
-      "lastCheckedAt": "2026-12-10T20:11:35.680Z",
-      "lastSuccessAt": "2026-12-10T20:11:35.680Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 278,
+      "sinceId": "2131126152479875351",
+      "lastCheckedAt": "2026-12-11T10:13:28.144Z",
+      "lastSuccessAt": "2026-12-11T10:13:28.144Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 279,
       "latestObservedPost": {
-        "id": "2130725151797108763",
-        "canonicalId": "2130725151797108763",
-        "text": "@TechMDAI @M5Stack @loktar00 we always listen to the community!",
-        "createdAt": "2026-12-09T18:03:57.000Z",
-        "url": "https://x.com/OpenAIDevs/status/2130725151797108763",
+        "id": "2131126152479875351",
+        "canonicalId": "2131126152479875351",
+        "text": "@Bartonaut55 @maxjendrall @laraavci_ noted",
+        "createdAt": "2026-12-10T20:37:23.000Z",
+        "url": "https://x.com/OpenAIDevs/status/2131126152479875351",
         "media": []
       }
     },
@@ -117,17 +117,17 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2129316931509662177",
-      "lastCheckedAt": "2026-12-10T20:11:37.139Z",
-      "lastSuccessAt": "2026-12-10T20:11:37.139Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 161,
+      "sinceId": "2131180581295886349",
+      "lastCheckedAt": "2026-12-11T10:13:29.193Z",
+      "lastSuccessAt": "2026-12-11T10:13:29.193Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 162,
       "latestObservedPost": {
-        "id": "2129316931509662177",
-        "canonicalId": "2129316931509662177",
-        "text": "@TejasKumar_ Hmm might have been a glitch should be up: https://t.co/e8mwcanb6l\n\nThanks for flagging!",
-        "createdAt": "2026-12-05T20:48:11.000Z",
-        "url": "https://x.com/dkundel/status/2129316931509662177",
+        "id": "2131180581295886349",
+        "canonicalId": "2131180581295886349",
+        "text": "@pubm1x Hey I know the one on that site",
+        "createdAt": "2026-12-11T00:13:40.000Z",
+        "url": "https://x.com/dkundel/status/2131180581295886349",
         "media": []
       }
     }
@@ -1803,7 +1803,12 @@
     "2130834282784636951": "5bd138412107336ce6cbae0fd7f733ec1515b1b2ffca67dadc8709abbe369dcd",
     "2131098252389085307": "ba728b246ed03ffa4e208611d403d803f3a44f2267193dc3f954e08cebf2136a",
     "2131110500176113741": "dd030528f80d0c0640c4c0cd7a1769ee54e1ac1f03f5ebd6f9cfa1089caa54b4",
-    "2131102053875544569": "fa9e478c8116196f8a590b999ee1ee35fa387777168c55e7b5d485e7327738ce"
+    "2131102053875544569": "fa9e478c8116196f8a590b999ee1ee35fa387777168c55e7b5d485e7327738ce",
+    "2131156698006159392": "e19be2ec82b9928a4f94bd7a6de0628cd161734f30ca6473ce94fede6137cdc5",
+    "2131157105940038072": "5520a2d7a464f1221f847645ae50350b6bb563bcb78669ef951aed83075d1f24",
+    "2131129311134650805": "d4d0be92898dc58b2c5521fe4ee09cac9a49f33aea2a03cd695e1b307c11a912",
+    "2131126152479875351": "8e77b05bf6e85566c535bdbd305b5dce4d4dcd2889095d8c7f491bc95e9be0bf",
+    "2131180581295886349": "bee2340114c6ded395135f48a115144aa0980626a1905eae583f5143abcb68c2"
   },
   "eventParserVersion": 5
 }
