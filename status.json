@@ -1,39 +1,50 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T10:13:29.198Z",
+  "updatedAt": "2026-12-12T03:23:21.279Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-11T10:13:29.193Z",
-    "lastSuccessAt": "2026-12-11T10:13:29.193Z",
+    "lastCheckedAt": "2026-12-12T03:23:21.205Z",
+    "lastSuccessAt": "2026-12-12T03:23:21.205Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2131180581295886349",
-    "text": "@pubm1x Hey I know the one on that site",
-    "url": "https://x.com/dkundel/status/2131180581295886349",
-    "postCreatedAt": "2026-12-11T00:13:40.000Z"
+    "id": "2131577990144569588",
+    "text": "@keegabit !!",
+    "url": "https://x.com/thsottiaux/status/2131577990144569588",
+    "postCreatedAt": "2026-12-12T02:32:50.000Z"
   },
   "latest": {
     "reset": {
-      "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
-      "id": "2128395632465576043",
-      "text": "My dot just confirmed that the reset is done",
-      "url": "https://x.com/thsottiaux/status/2128395632465576043",
-      "postCreatedAt": "2026-12-03T07:47:17.000Z",
-      "detectedAt": "2026-12-04T01:14:10.049Z",
+      "version": "daa96528cf68c40a3a04a44668404b7132c3c71b6ff31cdc3e6fe4519d7e8185",
+      "id": "2131494304573215049",
+      "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
+      "url": "https://x.com/thsottiaux/status/2131494304573215049",
+      "postCreatedAt": "2026-12-11T21:00:18.000Z",
+      "detectedAt": "2026-12-12T03:23:16.318Z",
       "events": [
         {
-          "type": "reset",
-          "status": "completed",
-          "evidence": "My dot just confirmed that the reset is done",
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀",
           "time": {
-            "kind": "observed",
-            "start": "2026-12-03T07:47:17.000Z",
+            "kind": "unknown",
+            "start": null,
             "end": null,
-            "evidence": "My dot just confirmed that the reset is done",
-            "note": "使用公告发布时间；不代表账户实际到账时刻"
+            "evidence": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "Reset lands by 8pm PST",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-12T04:00:00.000Z",
+            "end": null,
+            "evidence": "8pm PST"
           }
         }
       ],
@@ -67,6 +78,41 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "daa96528cf68c40a3a04a44668404b7132c3c71b6ff31cdc3e6fe4519d7e8185",
+      "id": "2131494304573215049",
+      "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
+      "url": "https://x.com/thsottiaux/status/2131494304573215049",
+      "postCreatedAt": "2026-12-11T21:00:18.000Z",
+      "detectedAt": "2026-12-12T03:23:16.318Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "Reset lands by 8pm PST",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-12T04:00:00.000Z",
+            "end": null,
+            "evidence": "8pm PST"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     {
       "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
       "id": "2128395632465576043",
@@ -516,30 +562,6 @@
             "start": null,
             "end": null,
             "evidence": "Day 20/ Rest and reset",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "deliveryChannels": [],
-      "origin": "live"
-    },
-    {
-      "version": "84e83973968a4c109d3e23f1603ecf6dbb16af8820693e625bd2006eebeccbfb",
-      "id": "2113492187770175603",
-      "text": "Day 18/ Decisions API is GA, OpenResponses joined the Linux Foundation, we shipped some performance improvements and Uber is going all-in on codex &amp; work. But yes… that’s a reset!",
-      "url": "https://x.com/thsottiaux/status/2113492187770175603",
-      "postCreatedAt": "2026-10-23T04:46:19.000Z",
-      "detectedAt": "2026-10-23T05:35:36.244Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "But yes… that’s a reset!",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "But yes… that’s a reset!",
             "note": "未形成明确的重置承诺或完成确认"
           }
         }

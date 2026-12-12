@@ -14,74 +14,74 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2131157105940038072",
-      "lastCheckedAt": "2026-12-11T10:13:24.907Z",
-      "lastSuccessAt": "2026-12-11T10:13:24.907Z",
-      "lastRunStatus": "checked-2-posts",
-      "postsScanned": 405,
+      "sinceId": "2131577990144569588",
+      "lastCheckedAt": "2026-12-12T03:23:16.319Z",
+      "lastSuccessAt": "2026-12-12T03:23:16.319Z",
+      "lastRunStatus": "checked-17-posts",
+      "postsScanned": 422,
       "latestObservedPost": {
-        "id": "2131157105940038072",
-        "canonicalId": "2131157105940038072",
-        "text": "What else should we improvel?",
-        "createdAt": "2026-12-10T22:40:23.000Z",
-        "url": "https://x.com/thsottiaux/status/2131157105940038072",
+        "id": "2131577990144569588",
+        "canonicalId": "2131577990144569588",
+        "text": "@keegabit !!",
+        "createdAt": "2026-12-12T02:32:50.000Z",
+        "url": "https://x.com/thsottiaux/status/2131577990144569588",
         "media": []
       }
     },
     "sama": {
       "username": "sama",
       "userId": "1605",
-      "sinceId": "2130437180019638711",
-      "lastCheckedAt": "2026-12-11T10:13:25.452Z",
-      "lastSuccessAt": "2026-12-11T10:13:25.452Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 53,
+      "sinceId": "2131570395572842785",
+      "lastCheckedAt": "2026-12-12T03:23:17.142Z",
+      "lastSuccessAt": "2026-12-12T03:23:17.142Z",
+      "lastRunStatus": "checked-13-posts",
+      "postsScanned": 66,
       "latestObservedPost": {
-        "id": "2130437180019638711",
-        "canonicalId": "2130437180019638711",
-        "text": "@RamaswmySridhar 🩵\n\nmy very first \"whoa this is crazy\" moment with chatgpt was when it found a song from my childhood i could only remember some approximate lyrics and the beat from",
-        "createdAt": "2026-12-08T22:59:39.000Z",
-        "url": "https://x.com/sama/status/2130437180019638711",
+        "id": "2131570395572842785",
+        "canonicalId": "2131570395572842785",
+        "text": "check out its wave simulation lol\n\nhttps://t.co/B9xYkTdpug",
+        "createdAt": "2026-12-12T02:02:39.000Z",
+        "url": "https://x.com/sama/status/2131570395572842785",
         "media": []
       }
     },
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2131110500176113741",
-      "lastCheckedAt": "2026-12-11T10:13:26.027Z",
-      "lastSuccessAt": "2026-12-11T10:13:26.027Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 125,
+      "sinceId": "2131577438459383833",
+      "lastCheckedAt": "2026-12-12T03:23:18.091Z",
+      "lastSuccessAt": "2026-12-12T03:23:18.091Z",
+      "lastRunStatus": "checked-5-posts",
+      "postsScanned": 130,
       "latestObservedPost": {
-        "id": "2131110500176113741",
-        "canonicalId": "2131110500176113741",
-        "text": "set up your dot!",
-        "createdAt": "2026-12-10T19:35:12.000Z",
-        "url": "https://x.com/gdb/status/2131110500176113741",
+        "id": "2131577438459383833",
+        "canonicalId": "2131577438459383833",
+        "text": "there are no coincidences",
+        "createdAt": "2026-12-12T02:30:38.000Z",
+        "url": "https://x.com/gdb/status/2131577438459383833",
         "media": []
       }
     },
     "openai": {
       "username": "OpenAI",
       "userId": "4398626122",
-      "sinceId": "2131129311134650805",
-      "lastCheckedAt": "2026-12-11T10:13:27.103Z",
-      "lastSuccessAt": "2026-12-11T10:13:27.103Z",
-      "lastRunStatus": "checked-1-posts",
-      "postsScanned": 108,
+      "sinceId": "2131479599213351401",
+      "lastCheckedAt": "2026-12-12T03:23:19.242Z",
+      "lastSuccessAt": "2026-12-12T03:23:19.242Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 111,
       "latestObservedPost": {
-        "id": "2131129311134650805",
-        "canonicalId": "2131129311134650805",
-        "text": "GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually takes weeks.\n\nIts maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the design of more potent compounds. Accelerating this process could help bring new medicines to patients faster.\n\nWe built CryoAnalysisBench with @ligobiosciences to measure how well AI can help scientists turn microscope data into detailed molecular structures. It covers 100 tasks, from reconstructing 3D maps to building models that show where individual atoms sit.\n\nOver time, faster molecular structure reconstruction could give researchers insights into these dynamic interactions and help our understanding of cellular biological processes to deliver promising drug candidates.\n\nhttps://t.co/A791bPPy8m",
-        "createdAt": "2026-12-10T20:49:56.000Z",
-        "url": "https://x.com/OpenAI/status/2131129311134650805",
+        "id": "2131479599213351401",
+        "canonicalId": "2131479599213351401",
+        "text": "GPT-6.3 Astra starts rolling out today in ChatGPT Work and Codex to Plus, Pro, Business, Enterprise, and Edu users.\n\nIn the API, gpt-6.3-astra is our fastest frontier model to date, with the same standard pricing as GPT-6.2 Astra. https://t.co/SD6ee7Sfmw",
+        "createdAt": "2026-12-11T20:01:52.000Z",
+        "url": "https://x.com/OpenAI/status/2131479599213351401",
         "media": [
           {
-            "mediaKey": "2131125473426227200",
+            "mediaKey": "2131479321923690496",
             "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2131125473426227200/vid/avc1/1920x1080/7B5c5EbPUHoKQ7bn.mp4?tag=29",
-            "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2131125473426227200/img/f96VStNoHLXpy9P9.jpg",
+            "url": "https://video.twimg.com/amplify_video/2131479321923690496/vid/avc1/1920x1080/i6-R4LoY8s6z1yWl.mp4?tag=29",
+            "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2131479321923690496/img/V9qqBonIB1wIO41l.jpg",
             "altText": null
           }
         ]
@@ -90,17 +90,17 @@
     "openaidevs": {
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
-      "sinceId": "2131126152479875351",
-      "lastCheckedAt": "2026-12-11T10:13:28.144Z",
-      "lastSuccessAt": "2026-12-11T10:13:28.144Z",
-      "lastRunStatus": "checked-1-posts",
-      "postsScanned": 279,
+      "sinceId": "2131537032006762719",
+      "lastCheckedAt": "2026-12-12T03:23:20.192Z",
+      "lastSuccessAt": "2026-12-12T03:23:20.192Z",
+      "lastRunStatus": "checked-7-posts",
+      "postsScanned": 286,
       "latestObservedPost": {
-        "id": "2131126152479875351",
-        "canonicalId": "2131126152479875351",
-        "text": "@Bartonaut55 @maxjendrall @laraavci_ noted",
-        "createdAt": "2026-12-10T20:37:23.000Z",
-        "url": "https://x.com/OpenAIDevs/status/2131126152479875351",
+        "id": "2131537032006762719",
+        "canonicalId": "2131537032006762719",
+        "text": "GPT-6.3 Astra built its own launch video (with a little help from @dkundel):",
+        "createdAt": "2026-12-11T23:50:05.000Z",
+        "url": "https://x.com/OpenAIDevs/status/2131537032006762719",
         "media": []
       }
     },
@@ -117,23 +117,70 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2131180581295886349",
-      "lastCheckedAt": "2026-12-11T10:13:29.193Z",
-      "lastSuccessAt": "2026-12-11T10:13:29.193Z",
-      "lastRunStatus": "checked-1-posts",
-      "postsScanned": 162,
+      "sinceId": "2131547256130261230",
+      "lastCheckedAt": "2026-12-12T03:23:21.205Z",
+      "lastSuccessAt": "2026-12-12T03:23:21.205Z",
+      "lastRunStatus": "checked-14-posts",
+      "postsScanned": 176,
       "latestObservedPost": {
-        "id": "2131180581295886349",
-        "canonicalId": "2131180581295886349",
-        "text": "@pubm1x Hey I know the one on that site",
-        "createdAt": "2026-12-11T00:13:40.000Z",
-        "url": "https://x.com/dkundel/status/2131180581295886349",
+        "id": "2131547256130261230",
+        "canonicalId": "2131547256130261230",
+        "text": "@reach_vb Anything from @petergostev",
+        "createdAt": "2026-12-12T00:30:42.000Z",
+        "url": "https://x.com/dkundel/status/2131547256130261230",
         "media": []
       }
     }
   },
   "lastRunStatus": "checked-6-accounts",
   "matches": [
+    {
+      "version": "daa96528cf68c40a3a04a44668404b7132c3c71b6ff31cdc3e6fe4519d7e8185",
+      "id": "2131494304573215049",
+      "canonicalId": "2131494304573215049",
+      "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
+      "createdAt": "2026-12-11T21:00:18.000Z",
+      "url": "https://x.com/thsottiaux/status/2131494304573215049",
+      "media": [
+        {
+          "mediaKey": "2131493575963914240",
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2131493575963914240/vid/avc1/1080x1350/NkBbiS6jXaKNL3E6.mp4?tag=29",
+          "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2131493575963914240/img/gDs3hrRU27I-P7-Z.jpg",
+          "altText": null
+        }
+      ],
+      "detectedAt": "2026-12-12T03:23:16.318Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "Reset lands by 8pm PST",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-12T04:00:00.000Z",
+            "end": null,
+            "evidence": "8pm PST"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-12T03:23:21.216Z"
+    },
     {
       "version": "4371f541e68dd53ec046b50f2d177fcb55196ee8ffc1c08ce96f57048bcc79cf",
       "id": "2128395632465576043",
@@ -643,33 +690,6 @@
         }
       ],
       "notifiedAt": "2026-10-25T06:48:20.702Z",
-      "channels": [
-        "github-actions"
-      ]
-    },
-    {
-      "version": "84e83973968a4c109d3e23f1603ecf6dbb16af8820693e625bd2006eebeccbfb",
-      "id": "2113492187770175603",
-      "text": "Day 18/ Decisions API is GA, OpenResponses joined the Linux Foundation, we shipped some performance improvements and Uber is going all-in on codex &amp; work. But yes… that’s a reset!",
-      "createdAt": "2026-10-23T04:46:19.000Z",
-      "url": "https://x.com/thsottiaux/status/2113492187770175603",
-      "media": [],
-      "detectedAt": "2026-10-23T05:35:36.244Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "But yes… that’s a reset!",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "But yes… that’s a reset!",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "notifiedAt": "2026-10-23T05:35:39.847Z",
       "channels": [
         "github-actions"
       ]
@@ -1808,7 +1828,66 @@
     "2131157105940038072": "5520a2d7a464f1221f847645ae50350b6bb563bcb78669ef951aed83075d1f24",
     "2131129311134650805": "d4d0be92898dc58b2c5521fe4ee09cac9a49f33aea2a03cd695e1b307c11a912",
     "2131126152479875351": "8e77b05bf6e85566c535bdbd305b5dce4d4dcd2889095d8c7f491bc95e9be0bf",
-    "2131180581295886349": "bee2340114c6ded395135f48a115144aa0980626a1905eae583f5143abcb68c2"
+    "2131180581295886349": "bee2340114c6ded395135f48a115144aa0980626a1905eae583f5143abcb68c2",
+    "2131466277340475622": "9bb025b575711e442d85fe9d693b677f37e2a0a4e1a06e14108547aef7ccf4f5",
+    "2131467464085262744": "cf8029f0a6cb843994e0fdcde51de3d54a7286bae768141d376c5bfad214819c",
+    "2131473806346813510": "2b3ea1de2f50c5d96e1713a9bf6ac7d4d1cb92fd98f7cd7c95135333e2127564",
+    "2131474038921089027": "580a1f4d0009a2ec95f7554e3071ef77c1d15699382c9dba08c2c84fb80b4761",
+    "2131476812819837302": "15c1024bd9ab2149f85c4f6cf9561e428e004d651a3e9e31aaac257ad05fbb0d",
+    "2131491465356619941": "6b54faca9ce1482a6fdee160b17ee8b33e5467d44f57dbf4d5ee69ec7be4382d",
+    "2131491903376175315": "638159076019c3627be564cb5169ce7ab4401606823d77a04b925fb45cd3ac3a",
+    "2131492392696250471": "4df3f600c9e735290be062d6bd898b16fd73098d525f0467a33dfecbaf002fb8",
+    "2131494304573215049": "daa96528cf68c40a3a04a44668404b7132c3c71b6ff31cdc3e6fe4519d7e8185",
+    "2131497046062571568": "936e860b969278716fb62f1519ac710ea8e7848ad61dc86a816ca18910b0b1ce",
+    "2131497679494726013": "9c1ded173333e546ab242a553a2f7de0163d9e0cb7d9a5d48eeabb8395618dd9",
+    "2131498097675243777": "e08c30c59277d84efbb1579e43502260a7df4aee042447c3f1fb5cc65ff59c0a",
+    "2131545206873030812": "062453bfbec152b5931795df5fc93b9db17884180abd7d7fbe0817d4357d2b8e",
+    "2131549316649214340": "143b145be42c34c55522b9d6aab4589df65359dff6fbcb820e6ae9d26e8ee9c9",
+    "2131549443787001867": "f2a6b80e2f21d079a2ffca6f483830eff32cab8013fac0cddec11e8fda97081e",
+    "2131575519003165157": "aabe5f688fd1fc0dffcd9faec5cb6eaeb8774e6c00259b1fb70893934df9fc38",
+    "2131577990144569588": "556bf8d7cb623f5fd246dacdff32514001bc7ac14294ef4226c1c60fb3004ca3",
+    "2131470192236515461": "b0d30957ecd91fe84a100ebd6bcb743969e8580bfaa7708deb827036149fe304",
+    "2131470545187221862": "950667a00414d6e7d47c0982045cb903e0df9f5c29c8841d0cb6b9d6e6efdad4",
+    "2131471538729955377": "c01c2d1f6d2506615ab9c309ca443c9b0d8e490fedffe5f9f627dd1a463b2186",
+    "2131471874437841004": "c13144225a9a434441b548b7c119fe02190c3aa01ff58fa720aa447efb86d9b3",
+    "2131507140171030579": "2e6c0c6c70a3b69baf1614d7fe6821ab06e1defd5ece8bcabfaa0090a1e179f0",
+    "2131507496208748773": "a9b2a19aab76f17adbeafff92521603370bd501a76800419b2fddc528f5ead73",
+    "2131546209353634026": "eeaf60faeef38bde2761e1da0f020270622287ba99cb8059a4e1fbe337407dcd",
+    "2131547167768846578": "2708025de386aa58bc7e22e4b7bcc09681b3af2c1dcaec7c438bce74016e85f8",
+    "2131547253709873288": "c70557085d0f6b3df9eab1a0151a98a9435f186646cf94d5d1b94e862168815c",
+    "2131552311147208746": "210d2d8699896c04b58edea5380f40597bb067d0f5daaae1335c0d143563de2a",
+    "2131559038760767817": "d41e3fd1f973c3bc9b391e675f261234f48fd8eb93e53bfc9ba46738c6736fe3",
+    "2131569901655429287": "38b01d5a19d6cacd9c2ab7193043114ef0480df7c72ad25bc1dd9dc82368b3ac",
+    "2131570395572842785": "f4ee7b25fd319e835b00bf1416e3d6f1a8bfd3d81542304884335d3de40c8bb0",
+    "2131455337228313051": "37d69ffd6d170a9538110168a9596708ea1550a1cddc740092007278ac523938",
+    "2131476130180010003": "d6cde9a6bac78dc9110048b0ec54e7a7e08e8c49975dd3fb97fe7db063230c04",
+    "2131480477508977085": "5f15a21a982ce3ca7be3449bd44d726ced83ebe330bd913721e3262d01b89dc7",
+    "2131545961357005059": "f600dfa45ae000b9b1299ef821f0c1b8926821d35d2580da1bf6c95d1c1bd315",
+    "2131577438459383833": "3c8e36d920ed4478466c33d723fa04f3cadc1ae83d891cbe2b802b755dcfb99a",
+    "2131466959531442389": "fc92e564acebd3e74995c1164a24dc8cf3786f2694d980165a43bb729588b494",
+    "2131479151567843480": "a40f5f7de417b23affa4f2bde2fefbf612e140383b0ffe51ce881afcde396cbb",
+    "2131479599213351401": "3f5d70db6159b1414377f435707136972faeabfa52ddf5516b3502df946496bc",
+    "2131467777986945381": "5d88085620d34a56ad140b43f6ef3ea52a18731b857ee5cacdd1f738dd73ba86",
+    "2131467944186233146": "945fc7181070acf7517b0f23f86cb6105e6d6a9579b34a5502099ca383a8685b",
+    "2131467956077142476": "227cac282ec039fe277726cfc73b62340263b7c077b8d99eafd6fe0e1ae2b06d",
+    "2131497013447729453": "a607c308ee9b9adbb670a25a20434481ddaee5cfd183472ca4f04d73448caed2",
+    "2131497015427342416": "55899e08891cfb9ef591687d78d03be93142a5d5aad533baae97950c2a75da2c",
+    "2131497492093288662": "62fd8ad197da2edd94952a1caea586e1f4021af181167acb528504d96f0e6ce2",
+    "2131537032006762719": "ec610e267e009580293388fee3b6e11ce46af91ad76bd33c9587015d9e2584bd",
+    "2131470698023703008": "fafd1565da250f9b1632b07ef519798158800c49666cf284197082c10ebd7c44",
+    "2131474290876813491": "ea69a5e3ea6d76b0bdac07998537388084964657c594be25e29284d5060fae11",
+    "2131476802946150834": "88cf9b89bb151f07a39d1ebf3bb812f2dc1bf692efe0845900d65b365f12b998",
+    "2131477092785438950": "ae7f6ea7cbb4cf3eabeb86579dea29657793b07f216db00dea5cd7195ffcac35",
+    "2131522632688291959": "961e7abfbec72963b60e7b586325583e5faffdefe8ab435e0b5f14aa2c690add",
+    "2131528252066005019": "eaf62ff9e030cc2a6b0d12ed6c18de142d974636e5478b3aaf8d1a1d4da34c2a",
+    "2131529979389509730": "992fd5432cd56a3f7281b718bf08e0d0b09ebfb8f89298b711f0ac0a28d13bf5",
+    "2131532658236678281": "9824bc7ec7292d079fa1dcf66abb37cd436b5aabdffd2af203b2c7bab5790f1c",
+    "2131533526961111196": "b80051bbd6c81e8bcb2611246abbcd960d1bc8c1f7368dc7875cfac80ddb883d",
+    "2131537806073684464": "629033a2e4497c85e0e102720e369cb767ec2e50f696d73aa63ff314acb1c893",
+    "2131539566373064938": "b9063deb1baa7808137e1ff6e316edce9b668d789af2e91d64d1c9b112735bf9",
+    "2131542940052787482": "eeccfe7470b1395de497f61fd8576714d954a1358a9d57a7271220c5f8f5a364",
+    "2131544717083160959": "5e8462204039819735c6f57d2f7bd4dd6cfdbe41e8c282f14beb28cdfcae9b74",
+    "2131547256130261230": "9426e6d927aafe775b58f37fcaabc2ce4872e9bd6be9aad970926342f77a1cfe"
   },
   "eventParserVersion": 5
 }
