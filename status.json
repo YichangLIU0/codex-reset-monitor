@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T18:38:26.375Z",
+  "updatedAt": "2026-12-13T07:44:04.660Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-12T18:38:26.363Z",
-    "lastSuccessAt": "2026-12-12T18:38:26.363Z",
+    "lastCheckedAt": "2026-12-13T07:44:04.650Z",
+    "lastSuccessAt": "2026-12-13T07:44:04.650Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2131820210252587052",
-    "text": "@ritu_twts Which reasoning effort are you using? Really recommend low or medium regardless.",
-    "url": "https://x.com/thsottiaux/status/2131820210252587052",
-    "postCreatedAt": "2026-12-12T18:35:20.000Z"
+    "id": "2131982894872789205",
+    "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+    "url": "https://x.com/thsottiaux/status/2131982894872789205",
+    "postCreatedAt": "2026-12-13T05:21:47.000Z"
   },
   "latest": {
     "reset": {
