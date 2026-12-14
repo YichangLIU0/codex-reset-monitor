@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2132242249937494486",
-      "lastCheckedAt": "2026-12-13T23:10:44.830Z",
-      "lastSuccessAt": "2026-12-13T23:10:44.830Z",
-      "lastRunStatus": "checked-9-posts",
-      "postsScanned": 462,
+      "sinceId": "2132383076655477167",
+      "lastCheckedAt": "2026-12-14T10:42:27.080Z",
+      "lastSuccessAt": "2026-12-14T10:42:27.080Z",
+      "lastRunStatus": "checked-8-posts",
+      "postsScanned": 470,
       "latestObservedPost": {
-        "id": "2132242249937494486",
-        "canonicalId": "2132242249937494486",
-        "text": "@vxbe_dev Thanks!",
-        "createdAt": "2026-12-13T22:32:22.000Z",
-        "url": "https://x.com/thsottiaux/status/2132242249937494486",
+        "id": "2132383076655477167",
+        "canonicalId": "2132383076655477167",
+        "text": "@follistatindev @xQc @AnthropicAI @claudeai That was Thariq lol",
+        "createdAt": "2026-12-14T07:51:57.000Z",
+        "url": "https://x.com/thsottiaux/status/2132383076655477167",
         "media": []
       }
     },
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2131881304958660754",
-      "lastCheckedAt": "2026-12-13T23:10:45.445Z",
-      "lastSuccessAt": "2026-12-13T23:10:45.445Z",
+      "lastCheckedAt": "2026-12-14T10:42:28.283Z",
+      "lastSuccessAt": "2026-12-14T10:42:28.283Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 70,
       "latestObservedPost": {
@@ -49,9 +49,9 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2132251851122942268",
-      "lastCheckedAt": "2026-12-13T23:10:46.392Z",
-      "lastSuccessAt": "2026-12-13T23:10:46.392Z",
-      "lastRunStatus": "checked-4-posts",
+      "lastCheckedAt": "2026-12-14T10:42:28.956Z",
+      "lastSuccessAt": "2026-12-14T10:42:28.956Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 142,
       "latestObservedPost": {
         "id": "2132251851122942268",
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2131479599213351401",
-      "lastCheckedAt": "2026-12-13T23:10:47.005Z",
-      "lastSuccessAt": "2026-12-13T23:10:47.005Z",
+      "lastCheckedAt": "2026-12-14T10:42:30.081Z",
+      "lastSuccessAt": "2026-12-14T10:42:30.081Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 111,
       "latestObservedPost": {
@@ -91,8 +91,8 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2131537032006762719",
-      "lastCheckedAt": "2026-12-13T23:10:48.413Z",
-      "lastSuccessAt": "2026-12-13T23:10:48.413Z",
+      "lastCheckedAt": "2026-12-14T10:42:32.141Z",
+      "lastSuccessAt": "2026-12-14T10:42:32.141Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 286,
       "latestObservedPost": {
@@ -117,17 +117,17 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2132241068372451733",
-      "lastCheckedAt": "2026-12-13T23:10:49.279Z",
-      "lastSuccessAt": "2026-12-13T23:10:49.279Z",
-      "lastRunStatus": "checked-2-posts",
-      "postsScanned": 189,
+      "sinceId": "2132349918446829809",
+      "lastCheckedAt": "2026-12-14T10:42:33.412Z",
+      "lastSuccessAt": "2026-12-14T10:42:33.412Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 190,
       "latestObservedPost": {
-        "id": "2132241068372451733",
-        "canonicalId": "2132241068372451733",
-        "text": "@swyx Thank you 🙏",
-        "createdAt": "2026-12-13T22:27:40.000Z",
-        "url": "https://x.com/dkundel/status/2132241068372451733",
+        "id": "2132349918446829809",
+        "canonicalId": "2132349918446829809",
+        "text": "Great use of video understanding in GPT-6.3 Astra",
+        "createdAt": "2026-12-14T05:40:12.000Z",
+        "url": "https://x.com/dkundel/status/2132349918446829809",
         "media": []
       }
     }
@@ -1963,7 +1963,16 @@
     "2132189145804198219": "e9cf239309d725af08a7610c1c8418e21939c9fba3884c683db32466f957d1a2",
     "2132251851122942268": "2492db50ec1b718e55bce9ab807a3b5ab82a80c7e683c0a66dd8e84ce82df7e3",
     "2132081875741204736": "8b4a1502fe9bb86e5ecb8886bd6a395a434cfb5afdd019b4d1e05cd7a0480b00",
-    "2132241068372451733": "28a55b84b23a65c7d1aebac294e2d10c4f0180b8491e1d2ccfbc9a59cfe3b0cc"
+    "2132241068372451733": "28a55b84b23a65c7d1aebac294e2d10c4f0180b8491e1d2ccfbc9a59cfe3b0cc",
+    "2132270030339580035": "d10fd4d6fa14d1dae2fad4297a1f266e8fa5e444e02804e3576784fcc043005f",
+    "2132327938427425201": "f968e9cb245317038f307e208a66335a442295399b18a337a3bb3d88c1d29cae",
+    "2132328102026199477": "1028d3bd4d5e10b53f5e728902c5eb7efebfc56aca4871416cfde7d8de523631",
+    "2132338270067716576": "33c4b05812e0860742437941a53161ef89aa65ce68f9e49bfcce621e719aaf0e",
+    "2132339476580172101": "93fed491c4d635df9f4bfe438ea1d7e0094790af8b5e15832ac22e1b72a6315b",
+    "2132339597275463889": "0162e8c710817767abe9954349248f61c6623fee84894d6e979af16110cac6a9",
+    "2132375249044042232": "85f7af2c7f34152e09b68bb750286018e1be56cc566901f884090ce13fd7bd82",
+    "2132383076655477167": "bf5d0ff60c3d158c14af1fa6924ef239dd2690ee9bd4f43865cf91498ca0e719",
+    "2132349918446829809": "ef6d4c6ae0957fd0eb1b5a7eedd9cfaa2d790a337b8364766cd97d22d11636a6"
   },
   "eventParserVersion": 5
 }
