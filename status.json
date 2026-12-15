@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T10:42:33.420Z",
+  "updatedAt": "2026-12-15T07:58:21.818Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-14T10:42:33.412Z",
-    "lastSuccessAt": "2026-12-14T10:42:33.412Z",
+    "lastCheckedAt": "2026-12-15T07:58:21.809Z",
+    "lastSuccessAt": "2026-12-15T07:58:21.809Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2132383076655477167",
-    "text": "@follistatindev @xQc @AnthropicAI @claudeai That was Thariq lol",
-    "url": "https://x.com/thsottiaux/status/2132383076655477167",
-    "postCreatedAt": "2026-12-14T07:51:57.000Z"
+    "id": "2132670615970824583",
+    "text": "free yourself from your keyboard and mouse",
+    "url": "https://x.com/gdb/status/2132670615970824583",
+    "postCreatedAt": "2026-12-15T02:54:32.000Z"
   },
   "latest": {
     "reset": {
