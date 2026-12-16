@@ -15,9 +15,9 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2133034930909409477",
-      "lastCheckedAt": "2026-12-16T14:46:25.726Z",
-      "lastSuccessAt": "2026-12-16T14:46:25.726Z",
-      "lastRunStatus": "checked-4-posts",
+      "lastCheckedAt": "2026-12-16T22:23:58.567Z",
+      "lastSuccessAt": "2026-12-16T22:23:58.567Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 494,
       "latestObservedPost": {
         "id": "2133034930909409477",
@@ -32,9 +32,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2133009933968740546",
-      "lastCheckedAt": "2026-12-16T14:46:26.907Z",
-      "lastSuccessAt": "2026-12-16T14:46:26.907Z",
-      "lastRunStatus": "checked-3-posts",
+      "lastCheckedAt": "2026-12-16T22:23:59.308Z",
+      "lastSuccessAt": "2026-12-16T22:23:59.308Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 78,
       "latestObservedPost": {
         "id": "2133009933968740546",
@@ -48,17 +48,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2132670615970824583",
-      "lastCheckedAt": "2026-12-15T07:58:13.125Z",
-      "lastSuccessAt": "2026-12-15T07:58:13.125Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 147,
+      "sinceId": "2133327061813186900",
+      "lastCheckedAt": "2026-12-16T22:24:01.582Z",
+      "lastSuccessAt": "2026-12-16T22:24:01.582Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 149,
       "latestObservedPost": {
-        "id": "2132670615970824583",
-        "canonicalId": "2132670615970824583",
-        "text": "free yourself from your keyboard and mouse",
-        "createdAt": "2026-12-15T02:54:32.000Z",
-        "url": "https://x.com/gdb/status/2132670615970824583",
+        "id": "2133327061813186900",
+        "canonicalId": "2133327061813186900",
+        "text": "gpt-6.3 astra is incredibly good at economically useful tasks",
+        "createdAt": "2026-12-16T22:23:01.000Z",
+        "url": "https://x.com/gdb/status/2133327061813186900",
         "media": []
       }
     },
@@ -66,9 +66,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2132963443158511930",
-      "lastCheckedAt": "2026-12-16T14:46:29.745Z",
-      "lastSuccessAt": "2026-12-16T14:46:29.745Z",
-      "lastRunStatus": "checked-4-posts",
+      "lastCheckedAt": "2026-12-16T22:24:02.771Z",
+      "lastSuccessAt": "2026-12-16T22:24:02.771Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 122,
       "latestObservedPost": {
         "id": "2132963443158511930",
@@ -90,17 +90,17 @@
     "openaidevs": {
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
-      "sinceId": "2132935820952903710",
-      "lastCheckedAt": "2026-12-16T14:46:31.136Z",
-      "lastSuccessAt": "2026-12-16T14:46:31.136Z",
+      "sinceId": "2133268244849184933",
+      "lastCheckedAt": "2026-12-16T22:24:05.230Z",
+      "lastSuccessAt": "2026-12-16T22:24:05.230Z",
       "lastRunStatus": "checked-3-posts",
-      "postsScanned": 295,
+      "postsScanned": 298,
       "latestObservedPost": {
-        "id": "2132935820952903710",
-        "canonicalId": "2132935820952903710",
-        "text": "When you submit a plugin, we automatically validate your plugin’s metadata and skills and retain previous review decisions across submissions.\n\nYou can also stage changes to OAuth settings and MCP server URLs while your existing plugin stays live.\n\nBuilding your first plugin? Get started with our updated developer docs:\n\nhttps://t.co/58nDWh0EG8\n\nAlready published one? Learn how to track adoption, retention, and performance: \n\nhttps://t.co/PLP3tJ3673",
-        "createdAt": "2026-12-15T20:28:22.000Z",
-        "url": "https://x.com/OpenAIDevs/status/2132935820952903710",
+        "id": "2133268244849184933",
+        "canonicalId": "2133268244849184933",
+        "text": "A separate AI reviewer checks eligible actions against your request and workspace policies.\n\nIf approved, Codex keeps working. If declined, Codex can try a safer approach or pause for input.\n\nPrefer to review actions yourself? Select “Ask for approval” below the composer.\n\nhttps://t.co/mtGxMIjsfG",
+        "createdAt": "2026-12-16T18:29:18.000Z",
+        "url": "https://x.com/OpenAIDevs/status/2133268244849184933",
         "media": []
       }
     },
@@ -118,9 +118,9 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2133175031236538538",
-      "lastCheckedAt": "2026-12-16T14:46:32.457Z",
-      "lastSuccessAt": "2026-12-16T14:46:32.457Z",
-      "lastRunStatus": "checked-4-posts",
+      "lastCheckedAt": "2026-12-16T22:24:06.763Z",
+      "lastSuccessAt": "2026-12-16T22:24:06.763Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 197,
       "latestObservedPost": {
         "id": "2133175031236538538",
@@ -132,7 +132,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-5-of-6-accounts",
+  "lastRunStatus": "checked-6-accounts",
   "matches": [
     {
       "version": "0a6e9f1553f7f36eb205b87d52fac9eb253b8cea2404254e48b9de6ce7d7c28c",
@@ -2036,7 +2036,12 @@
     "2132796836737896908": "e6aea138833b11453d8400e887eaecd1409f70ad4d841e605a0304bac7442567",
     "2132877938924372227": "09ad66bebd357ee829b2b1bf664e8d816bdd05f25dea6a36af575e6c17ed2e3c",
     "2132938327355797523": "5fbc40bc7407d53c9c9c252447d32511374217ce4d7b3f740ecd8fc9c4fffc76",
-    "2133175031236538538": "428e20c3d30e344bd598f0cca98df6e570698ae442703502ffe6fea73351de6b"
+    "2133175031236538538": "428e20c3d30e344bd598f0cca98df6e570698ae442703502ffe6fea73351de6b",
+    "2132974166089359449": "5cf36f8d8a58ab3a2283bdb03fa1334efb85439ad618ffa7cae431e79cb5cdf1",
+    "2133327061813186900": "af6c171de054ea33bd0869f0496718d36f7473aaa8f861f94ec86b64b42ec8d5",
+    "2133265786143658143": "b013e579855cdca3d52ae860040f2c317aeeeee9ccd4cbf65e0bf56f2d501224",
+    "2133268232807358505": "a1558d5a63717238f17c19b6aa9458468a732f5b7601f63823ab8f7e034dd3f6",
+    "2133268244849184933": "bd800504cf44776921436a4737281a0b57b6c218c91333227d327be94fce2b26"
   },
   "eventParserVersion": 5
 }

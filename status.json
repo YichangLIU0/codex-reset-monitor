@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T14:46:32.464Z",
+  "updatedAt": "2026-12-16T22:24:06.775Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-16T14:46:32.457Z",
-    "lastSuccessAt": "2026-12-16T14:46:32.457Z",
-    "lastRunStatus": "degraded-5-of-6-accounts"
+    "lastCheckedAt": "2026-12-16T22:24:06.763Z",
+    "lastSuccessAt": "2026-12-16T22:24:06.763Z",
+    "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2133175031236538538",
-    "text": "Wondering how @Dimillian is doing all these killer scenes? He's sharing a wealth of knowledge and prompts here: https://t.co/sVknD9FDSq",
-    "url": "https://x.com/dkundel/status/2133175031236538538",
-    "postCreatedAt": "2026-12-16T12:18:54.000Z"
+    "id": "2133327061813186900",
+    "text": "gpt-6.3 astra is incredibly good at economically useful tasks",
+    "url": "https://x.com/gdb/status/2133327061813186900",
+    "postCreatedAt": "2026-12-16T22:23:01.000Z"
   },
   "latest": {
     "reset": {
