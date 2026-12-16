@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T03:30:15.357Z",
+  "updatedAt": "2026-12-16T14:46:32.464Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-15T07:58:21.809Z",
-    "lastSuccessAt": "2026-12-15T07:58:21.809Z",
-    "lastRunStatus": "degraded-0-of-6-accounts"
+    "lastCheckedAt": "2026-12-16T14:46:32.457Z",
+    "lastSuccessAt": "2026-12-16T14:46:32.457Z",
+    "lastRunStatus": "degraded-5-of-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2132670615970824583",
-    "text": "free yourself from your keyboard and mouse",
-    "url": "https://x.com/gdb/status/2132670615970824583",
-    "postCreatedAt": "2026-12-15T02:54:32.000Z"
+    "id": "2133175031236538538",
+    "text": "Wondering how @Dimillian is doing all these killer scenes? He's sharing a wealth of knowledge and prompts here: https://t.co/sVknD9FDSq",
+    "url": "https://x.com/dkundel/status/2133175031236538538",
+    "postCreatedAt": "2026-12-16T12:18:54.000Z"
   },
   "latest": {
     "reset": {

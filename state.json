@@ -14,34 +14,34 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2132596901283504283",
-      "lastCheckedAt": "2026-12-15T07:58:08.644Z",
-      "lastSuccessAt": "2026-12-15T07:58:08.644Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 490,
+      "sinceId": "2133034930909409477",
+      "lastCheckedAt": "2026-12-16T14:46:25.726Z",
+      "lastSuccessAt": "2026-12-16T14:46:25.726Z",
+      "lastRunStatus": "checked-4-posts",
+      "postsScanned": 494,
       "latestObservedPost": {
-        "id": "2132596901283504283",
-        "canonicalId": "2132596901283504283",
-        "text": "@signulll Fixed today with chat &amp; work merging",
-        "createdAt": "2026-12-14T22:01:37.000Z",
-        "url": "https://x.com/thsottiaux/status/2132596901283504283",
+        "id": "2133034930909409477",
+        "canonicalId": "2133034930909409477",
+        "text": "@Nonsolay Plot twist would be that top left is also a model",
+        "createdAt": "2026-12-16T03:02:12.000Z",
+        "url": "https://x.com/thsottiaux/status/2133034930909409477",
         "media": []
       }
     },
     "sama": {
       "username": "sama",
       "userId": "1605",
-      "sinceId": "2132570430586376613",
-      "lastCheckedAt": "2026-12-15T07:58:11.141Z",
-      "lastSuccessAt": "2026-12-15T07:58:11.141Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 75,
+      "sinceId": "2133009933968740546",
+      "lastCheckedAt": "2026-12-16T14:46:26.907Z",
+      "lastSuccessAt": "2026-12-16T14:46:26.907Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 78,
       "latestObservedPost": {
-        "id": "2132570430586376613",
-        "canonicalId": "2132570430586376613",
-        "text": "Skydive is very fast and when it works well you feel like a superhero.\n\nIt is a small reminder of how much better technology can get.",
-        "createdAt": "2026-12-14T20:16:26.000Z",
-        "url": "https://x.com/sama/status/2132570430586376613",
+        "id": "2133009933968740546",
+        "canonicalId": "2133009933968740546",
+        "text": "@saltyAom on a more serious note, i very much agree this is what technology should be, and i am confident we will also find a way to use AI to make lots of cheap ram!",
+        "createdAt": "2026-12-16T01:22:52.000Z",
+        "url": "https://x.com/sama/status/2133009933968740546",
         "media": []
       }
     },
@@ -65,34 +65,42 @@
     "openai": {
       "username": "OpenAI",
       "userId": "4398626122",
-      "sinceId": "2132612939320553826",
-      "lastCheckedAt": "2026-12-15T07:58:15.296Z",
-      "lastSuccessAt": "2026-12-15T07:58:15.296Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 118,
+      "sinceId": "2132963443158511930",
+      "lastCheckedAt": "2026-12-16T14:46:29.745Z",
+      "lastSuccessAt": "2026-12-16T14:46:29.745Z",
+      "lastRunStatus": "checked-4-posts",
+      "postsScanned": 122,
       "latestObservedPost": {
-        "id": "2132612939320553826",
-        "canonicalId": "2132612939320553826",
-        "text": "Preserving human understanding is essential to keeping people in control of technology. It’s also a goal in its own right.\n\nWe’re sharing our current thinking on the limits human understanding should place on AI capabilities. This includes the steps we’re taking to make models’ work easier to understand and evaluate, maintain human accountability, and keep research under human direction.\n\nImportant questions remain, including how to measure gaps in our understanding and when those gaps warrant slowing or pausing development. We welcome broader discussion as we work through them and will continue to share how our thinking evolves.\n\nhttps://t.co/k7du0cqdyh",
-        "createdAt": "2026-12-14T23:05:21.000Z",
-        "url": "https://x.com/OpenAI/status/2132612939320553826",
-        "media": []
+        "id": "2132963443158511930",
+        "canonicalId": "2132963443158511930",
+        "text": "GPT-6 Cyber reliably achieved code execution on an NGINX test server under heavy load by adapting the exploit as it ran. The original script failed under the same conditions.\n\nWe describe a new exploitation technique called dynamic weird machine programming, where a model customizes an exploit for a live target as it assesses its runtime state. This means an attacker may no longer need to create a single exploit that works across every configuration.\n\nKnowing how reliably a bug can be exploited across real deployments helps defenders decide what to patch first. We use a rough equation to estimate impact: how reliably the exploit works × how many systems are exposed × how important those systems are.\n\nIf AI makes exploits faster to adapt, attackers may be able to reach more systems sooner. Defenders can use the same capabilities to test which of their systems are exposed and prioritize fixes.\n\nWe outline what the NGINX test taught us about assessing real-world risk and how we helped address the vulnerability: https://t.co/wkwXckNGVt",
+        "createdAt": "2026-12-15T22:18:08.000Z",
+        "url": "https://x.com/OpenAI/status/2132963443158511930",
+        "media": [
+          {
+            "mediaKey": "2132960471305113600",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HZnMP2wXUAA4cVe.jpg?name=orig",
+            "previewImageUrl": null,
+            "altText": null
+          }
+        ]
       }
     },
     "openaidevs": {
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
-      "sinceId": "2132644775132020982",
-      "lastCheckedAt": "2026-12-15T07:58:19.465Z",
-      "lastSuccessAt": "2026-12-15T07:58:19.465Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 292,
+      "sinceId": "2132935820952903710",
+      "lastCheckedAt": "2026-12-16T14:46:31.136Z",
+      "lastSuccessAt": "2026-12-16T14:46:31.136Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 295,
       "latestObservedPost": {
-        "id": "2132644775132020982",
-        "canonicalId": "2132644775132020982",
-        "text": "https://t.co/EAWiCmFdsN",
-        "createdAt": "2026-12-15T01:11:51.000Z",
-        "url": "https://x.com/OpenAIDevs/status/2132644775132020982",
+        "id": "2132935820952903710",
+        "canonicalId": "2132935820952903710",
+        "text": "When you submit a plugin, we automatically validate your plugin’s metadata and skills and retain previous review decisions across submissions.\n\nYou can also stage changes to OAuth settings and MCP server URLs while your existing plugin stays live.\n\nBuilding your first plugin? Get started with our updated developer docs:\n\nhttps://t.co/58nDWh0EG8\n\nAlready published one? Learn how to track adoption, retention, and performance: \n\nhttps://t.co/PLP3tJ3673",
+        "createdAt": "2026-12-15T20:28:22.000Z",
+        "url": "https://x.com/OpenAIDevs/status/2132935820952903710",
         "media": []
       }
     },
@@ -109,22 +117,22 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2132587881042731348",
-      "lastCheckedAt": "2026-12-15T07:58:21.809Z",
-      "lastSuccessAt": "2026-12-15T07:58:21.809Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 193,
+      "sinceId": "2133175031236538538",
+      "lastCheckedAt": "2026-12-16T14:46:32.457Z",
+      "lastSuccessAt": "2026-12-16T14:46:32.457Z",
+      "lastRunStatus": "checked-4-posts",
+      "postsScanned": 197,
       "latestObservedPost": {
-        "id": "2132587881042731348",
-        "canonicalId": "2132587881042731348",
-        "text": "I think Photo Booth is about to get way more usage 😄 \n\nseriously though a great tip is to ask Skydive to pull up Photo Booth if you want it to see what you are doing. It unlocks a whole range of use cases",
-        "createdAt": "2026-12-14T21:25:47.000Z",
-        "url": "https://x.com/dkundel/status/2132587881042731348",
+        "id": "2133175031236538538",
+        "canonicalId": "2133175031236538538",
+        "text": "Wondering how @Dimillian is doing all these killer scenes? He's sharing a wealth of knowledge and prompts here: https://t.co/sVknD9FDSq",
+        "createdAt": "2026-12-16T12:18:54.000Z",
+        "url": "https://x.com/dkundel/status/2133175031236538538",
         "media": []
       }
     }
   },
-  "lastRunStatus": "degraded-0-of-6-accounts",
+  "lastRunStatus": "degraded-5-of-6-accounts",
   "matches": [
     {
       "version": "0a6e9f1553f7f36eb205b87d52fac9eb253b8cea2404254e48b9de6ce7d7c28c",
@@ -2010,7 +2018,25 @@
     "2132644775132020982": "6ae2ca641125dae29daf4846d742b7bbe2681636412f314e0716a554ba41dc26",
     "2132515065702318097": "c10e7e75a1b5019a3a88151cb06c037428b3926da442dac05f89905ca81eff6f",
     "2132566507607711839": "6fd23c97fe1de88dc25f4817e271f88ca9d55fc8c34851f085cd736900e406e6",
-    "2132587881042731348": "6150df9dd312e4247b59472b5184fd97b3e9f669ea1f8d0118cfc4c7e3e301c5"
+    "2132587881042731348": "6150df9dd312e4247b59472b5184fd97b3e9f669ea1f8d0118cfc4c7e3e301c5",
+    "2132860519732462030": "09abb45402cc911a6dc85c6915c046a533802941343b2f550b1293316d90f458",
+    "2132943121143239029": "3276530bc4560b8bef45cb2cfa59e0e0703b208946c11ba020d1a015af5af789",
+    "2132943667291984182": "ae7c1823abe315c35f9e3a8ac8b63080800c44cb04f8ef8e55e036752c482ba2",
+    "2133034930909409477": "8e68c713054843a7065f339fdf7469747bbf4bcad0ac13bf0e7186b610b34b92",
+    "2132863679729144211": "d72f8de585862a6f021dc17e249507d527f63227c28210762c9b88efb5b1b0cf",
+    "2133009566463848936": "ffaa89c7a533cc9b42d541d3742f8271700bcbd6c1a90b54009f4b32c142056b",
+    "2133009933968740546": "16ffd29d27964239ef8d95d436f1ef443738553c2564c47c895aa272cdf66620",
+    "2132901997800239446": "11bf74c41691f07995d8764befdb71b36ea758aee0921e220bbd943424723c33",
+    "2132901999847035082": "547a26ab73a54b42de0d7bbf7153bc599faf8e4c4824848b03dd09be21ef6485",
+    "2132902001805758867": "493c14a84ba657626e7646cc08ed11693c7bc6b01f159d0b2cbb325527e7612c",
+    "2132963443158511930": "62b24218a778a5e50ef912269e8e6c7852327b8af8f791e882825b747c770d4d",
+    "2132935810953728406": "1cd13899859b4bee78861999dbf7765022daf159187934021de862c155949e5a",
+    "2132935818641809690": "d4ad3ff5e9df078b34e0c3cf601c90b182edd3c7929ec0e6cc26a37428a4dfa1",
+    "2132935820952903710": "1baefbf67e75b5b7c25e241718fe877449c8f744fff11d5304734b6ea90c17e0",
+    "2132796836737896908": "e6aea138833b11453d8400e887eaecd1409f70ad4d841e605a0304bac7442567",
+    "2132877938924372227": "09ad66bebd357ee829b2b1bf664e8d816bdd05f25dea6a36af575e6c17ed2e3c",
+    "2132938327355797523": "5fbc40bc7407d53c9c9c252447d32511374217ce4d7b3f740ecd8fc9c4fffc76",
+    "2133175031236538538": "428e20c3d30e344bd598f0cca98df6e570698ae442703502ffe6fea73351de6b"
   },
   "eventParserVersion": 5
 }
