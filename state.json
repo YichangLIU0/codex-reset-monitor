@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2133473420990136781",
-      "lastCheckedAt": "2026-12-17T15:25:50.207Z",
-      "lastSuccessAt": "2026-12-17T15:25:50.207Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 500,
+      "sinceId": "2133642033437065443",
+      "lastCheckedAt": "2026-12-17T23:10:21.706Z",
+      "lastSuccessAt": "2026-12-17T23:10:21.706Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 501,
       "latestObservedPost": {
-        "id": "2133473420990136781",
-        "canonicalId": "2133473420990136781",
-        "text": "@bcherny Maybe we should all take 2 months off",
-        "createdAt": "2026-12-17T08:04:36.000Z",
-        "url": "https://x.com/thsottiaux/status/2133473420990136781",
+        "id": "2133642033437065443",
+        "canonicalId": "2133642033437065443",
+        "text": "Send this to your admin",
+        "createdAt": "2026-12-17T19:14:36.000Z",
+        "url": "https://x.com/thsottiaux/status/2133642033437065443",
         "media": []
       }
     },
@@ -32,9 +32,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2133344816138510499",
-      "lastCheckedAt": "2026-12-17T15:25:50.731Z",
-      "lastSuccessAt": "2026-12-17T15:25:50.731Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-17T23:10:24.046Z",
+      "lastSuccessAt": "2026-12-17T23:10:24.046Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 82,
       "latestObservedPost": {
         "id": "2133344816138510499",
@@ -49,8 +49,8 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2133388226903843134",
-      "lastCheckedAt": "2026-12-17T19:52:03.104Z",
-      "lastSuccessAt": "2026-12-17T19:52:03.104Z",
+      "lastCheckedAt": "2026-12-17T23:10:25.166Z",
+      "lastSuccessAt": "2026-12-17T23:10:25.166Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 150,
       "latestObservedPost": {
@@ -65,43 +65,43 @@
     "openai": {
       "username": "OpenAI",
       "userId": "4398626122",
-      "sinceId": "2132963443158511930",
-      "lastCheckedAt": "2026-12-17T15:25:52.740Z",
-      "lastSuccessAt": "2026-12-17T15:25:52.740Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 122,
+      "sinceId": "2133672576673026071",
+      "lastCheckedAt": "2026-12-17T23:10:26.629Z",
+      "lastSuccessAt": "2026-12-17T23:10:26.629Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 123,
       "latestObservedPost": {
-        "id": "2132963443158511930",
-        "canonicalId": "2132963443158511930",
-        "text": "GPT-6 Cyber reliably achieved code execution on an NGINX test server under heavy load by adapting the exploit as it ran. The original script failed under the same conditions.\n\nWe describe a new exploitation technique called dynamic weird machine programming, where a model customizes an exploit for a live target as it assesses its runtime state. This means an attacker may no longer need to create a single exploit that works across every configuration.\n\nKnowing how reliably a bug can be exploited across real deployments helps defenders decide what to patch first. We use a rough equation to estimate impact: how reliably the exploit works × how many systems are exposed × how important those systems are.\n\nIf AI makes exploits faster to adapt, attackers may be able to reach more systems sooner. Defenders can use the same capabilities to test which of their systems are exposed and prioritize fixes.\n\nWe outline what the NGINX test taught us about assessing real-world risk and how we helped address the vulnerability: https://t.co/wkwXckNGVt",
-        "createdAt": "2026-12-15T22:18:08.000Z",
-        "url": "https://x.com/OpenAI/status/2132963443158511930",
-        "media": [
-          {
-            "mediaKey": "2132960471305113600",
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HZnMP2wXUAA4cVe.jpg?name=orig",
-            "previewImageUrl": null,
-            "altText": null
-          }
-        ]
+        "id": "2133672576673026071",
+        "canonicalId": "2133672576673026071",
+        "text": "We’re publishing our first Public Benefit Impact Report that shows how we’re working toward our mission of ensuring AGI benefits all of humanity. \n\nIt describes progress against four objectives:\n- Advance the AI frontier for humanity\n- Broadly distribute AI’s benefits\n- Protect people and preserve human control\n- Grow responsibly\n\nWe’re releasing this report annually and continuing to evolve how we measure and communicate our impact.\n\nhttps://t.co/hTpwB1qdQy",
+        "createdAt": "2026-12-17T21:15:58.000Z",
+        "url": "https://x.com/OpenAI/status/2133672576673026071",
+        "media": []
       }
     },
     "openaidevs": {
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
-      "sinceId": "2133268244849184933",
-      "lastCheckedAt": "2026-12-17T15:25:54.195Z",
-      "lastSuccessAt": "2026-12-17T15:25:54.195Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 298,
+      "sinceId": "2133690825628688765",
+      "lastCheckedAt": "2026-12-17T23:10:28.345Z",
+      "lastSuccessAt": "2026-12-17T23:10:28.345Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 299,
       "latestObservedPost": {
-        "id": "2133268244849184933",
-        "canonicalId": "2133268244849184933",
-        "text": "A separate AI reviewer checks eligible actions against your request and workspace policies.\n\nIf approved, Codex keeps working. If declined, Codex can try a safer approach or pause for input.\n\nPrefer to review actions yourself? Select “Ask for approval” below the composer.\n\nhttps://t.co/mtGxMIjsfG",
-        "createdAt": "2026-12-16T18:29:18.000Z",
-        "url": "https://x.com/OpenAIDevs/status/2133268244849184933",
-        "media": []
+        "id": "2133690825628688765",
+        "canonicalId": "2133690825628688765",
+        "text": "The @ExaAILabs plugin brings agentic web search to ChatGPT and Codex.\n\n@jeeyoungk’s team used OpenAI models to build ATLAS, a benchmark for how well agents find answers on the web. https://t.co/LCw1WMBPGw",
+        "createdAt": "2026-12-17T22:28:29.000Z",
+        "url": "https://x.com/OpenAIDevs/status/2133690825628688765",
+        "media": [
+          {
+            "mediaKey": "2133690705034059776",
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2133690705034059776/vid/avc1/1920x1080/x7FKOqlZFcz_X9nO.mp4?tag=16",
+            "previewImageUrl": "https://pbs.twimg.com/media/HZxknmEboAAekE4.jpg",
+            "altText": null
+          }
+        ]
       }
     },
     "codex": {
@@ -118,9 +118,9 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2133475644382355720",
-      "lastCheckedAt": "2026-12-17T15:25:54.984Z",
-      "lastSuccessAt": "2026-12-17T15:25:54.984Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-17T23:10:30.216Z",
+      "lastSuccessAt": "2026-12-17T23:10:30.216Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 198,
       "latestObservedPost": {
         "id": "2133475644382355720",
@@ -132,7 +132,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-1-of-6-accounts",
+  "lastRunStatus": "checked-6-accounts",
   "matches": [
     {
       "version": "0a6e9f1553f7f36eb205b87d52fac9eb253b8cea2404254e48b9de6ce7d7c28c",
@@ -2053,7 +2053,10 @@
     "2133468075425227139": "45d9de6431b1d54ddc44dc1f5f4d167fb2c002f51a5fa70f44b44ceadd436027",
     "2133468245072163001": "c1ca6d22adc2c9098903719a31bbe50e1e47360f471dfbad9156d327fefc47fc",
     "2133473420990136781": "334c365505385f4406e49e3e2c5f842ea93488e2ae9b9f7fb0d010db4056840c",
-    "2133475644382355720": "4339b2ca1137316890bdf5273d5a5eb8c76f46954bf561068aa5d226f5ae5217"
+    "2133475644382355720": "4339b2ca1137316890bdf5273d5a5eb8c76f46954bf561068aa5d226f5ae5217",
+    "2133642033437065443": "bf5d9f6999f547ada66b3e5cb4196f627a769acee71c6878bacd6a9727b7ef92",
+    "2133672576673026071": "e6f4647dd5af0e671fa42e380a07ce8758bcedfb916b81ce8ce06ea5a0ef9133",
+    "2133690825628688765": "241b274303cdff24222bd80189605f5aa11bd50e963b102a3e9e8dd3101b83a4"
   },
   "eventParserVersion": 5
 }
