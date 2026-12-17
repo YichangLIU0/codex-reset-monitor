@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T22:24:06.775Z",
+  "updatedAt": "2026-12-17T02:36:55.018Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-16T22:24:06.763Z",
-    "lastSuccessAt": "2026-12-16T22:24:06.763Z",
+    "lastCheckedAt": "2026-12-17T02:36:55.010Z",
+    "lastSuccessAt": "2026-12-17T02:36:55.010Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2133327061813186900",
-    "text": "gpt-6.3 astra is incredibly good at economically useful tasks",
-    "url": "https://x.com/gdb/status/2133327061813186900",
-    "postCreatedAt": "2026-12-16T22:23:01.000Z"
+    "id": "2133388226903843134",
+    "text": "there was a time where we typed the code by hand, imagining every character and using our actual fingers",
+    "url": "https://x.com/gdb/status/2133388226903843134",
+    "postCreatedAt": "2026-12-17T02:26:04.000Z"
   },
   "latest": {
     "reset": {
