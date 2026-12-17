@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2133345435494523380",
-      "lastCheckedAt": "2026-12-17T02:36:46.341Z",
-      "lastSuccessAt": "2026-12-17T02:36:46.341Z",
-      "lastRunStatus": "checked-1-posts",
-      "postsScanned": 495,
+      "sinceId": "2133473420990136781",
+      "lastCheckedAt": "2026-12-17T08:49:49.658Z",
+      "lastSuccessAt": "2026-12-17T08:49:49.658Z",
+      "lastRunStatus": "checked-5-posts",
+      "postsScanned": 500,
       "latestObservedPost": {
-        "id": "2133345435494523380",
-        "canonicalId": "2133345435494523380",
-        "text": "@amorriscode Welcome back",
-        "createdAt": "2026-12-16T23:36:02.000Z",
-        "url": "https://x.com/thsottiaux/status/2133345435494523380",
+        "id": "2133473420990136781",
+        "canonicalId": "2133473420990136781",
+        "text": "@bcherny Maybe we should all take 2 months off",
+        "createdAt": "2026-12-17T08:04:36.000Z",
+        "url": "https://x.com/thsottiaux/status/2133473420990136781",
         "media": []
       }
     },
@@ -32,9 +32,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2133344816138510499",
-      "lastCheckedAt": "2026-12-17T02:36:47.630Z",
-      "lastSuccessAt": "2026-12-17T02:36:47.630Z",
-      "lastRunStatus": "checked-4-posts",
+      "lastCheckedAt": "2026-12-17T08:49:51.148Z",
+      "lastSuccessAt": "2026-12-17T08:49:51.148Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 82,
       "latestObservedPost": {
         "id": "2133344816138510499",
@@ -49,9 +49,9 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2133388226903843134",
-      "lastCheckedAt": "2026-12-17T02:36:50.091Z",
-      "lastSuccessAt": "2026-12-17T02:36:50.091Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-17T08:49:52.757Z",
+      "lastSuccessAt": "2026-12-17T08:49:52.757Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 150,
       "latestObservedPost": {
         "id": "2133388226903843134",
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2132963443158511930",
-      "lastCheckedAt": "2026-12-17T02:36:51.175Z",
-      "lastSuccessAt": "2026-12-17T02:36:51.175Z",
+      "lastCheckedAt": "2026-12-17T08:49:54.206Z",
+      "lastSuccessAt": "2026-12-17T08:49:54.206Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 122,
       "latestObservedPost": {
@@ -91,8 +91,8 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2133268244849184933",
-      "lastCheckedAt": "2026-12-17T02:36:53.271Z",
-      "lastSuccessAt": "2026-12-17T02:36:53.271Z",
+      "lastCheckedAt": "2026-12-17T08:49:57.179Z",
+      "lastSuccessAt": "2026-12-17T08:49:57.179Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 298,
       "latestObservedPost": {
@@ -117,17 +117,17 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2133175031236538538",
-      "lastCheckedAt": "2026-12-17T02:36:55.010Z",
-      "lastSuccessAt": "2026-12-17T02:36:55.010Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 197,
+      "sinceId": "2133475644382355720",
+      "lastCheckedAt": "2026-12-17T08:50:00.580Z",
+      "lastSuccessAt": "2026-12-17T08:50:00.580Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 198,
       "latestObservedPost": {
-        "id": "2133175031236538538",
-        "canonicalId": "2133175031236538538",
-        "text": "Wondering how @Dimillian is doing all these killer scenes? He's sharing a wealth of knowledge and prompts here: https://t.co/sVknD9FDSq",
-        "createdAt": "2026-12-16T12:18:54.000Z",
-        "url": "https://x.com/dkundel/status/2133175031236538538",
+        "id": "2133475644382355720",
+        "canonicalId": "2133475644382355720",
+        "text": "I love this educational use case ❤️",
+        "createdAt": "2026-12-17T08:13:26.000Z",
+        "url": "https://x.com/dkundel/status/2133475644382355720",
         "media": []
       }
     }
@@ -2047,7 +2047,13 @@
     "2133338112294302061": "c6b16e3c88f16657f40381f77d2874bbb7408781b19dabdea7aba9018e635430",
     "2133338224638742597": "0f93b48087f6756710ca17e4c9558c9a2f8aaff8e03a36fbf812e0a7bef74b52",
     "2133344816138510499": "99f535cf96fa18f919970732f32cf58eecee744dfa6d029eb6d79d8ccc962827",
-    "2133388226903843134": "f68360ab74adf3559094978db4c07766b3cec713530d17c865846f74171eea6f"
+    "2133388226903843134": "f68360ab74adf3559094978db4c07766b3cec713530d17c865846f74171eea6f",
+    "2133466801183076782": "d362f2e5fa9b4a413bd909d76f84d6a1bf1ef2e2e50228f3bfb4cd2ba128925a",
+    "2133467480266011127": "e19e70418b0a8f55baa54b1392a965e9a343121d09366b93b4e2eb1f0b7d5beb",
+    "2133468075425227139": "45d9de6431b1d54ddc44dc1f5f4d167fb2c002f51a5fa70f44b44ceadd436027",
+    "2133468245072163001": "c1ca6d22adc2c9098903719a31bbe50e1e47360f471dfbad9156d327fefc47fc",
+    "2133473420990136781": "334c365505385f4406e49e3e2c5f842ea93488e2ae9b9f7fb0d010db4056840c",
+    "2133475644382355720": "4339b2ca1137316890bdf5273d5a5eb8c76f46954bf561068aa5d226f5ae5217"
   },
   "eventParserVersion": 5
 }

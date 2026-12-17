@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T02:36:55.018Z",
+  "updatedAt": "2026-12-17T08:50:00.590Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-17T02:36:55.010Z",
-    "lastSuccessAt": "2026-12-17T02:36:55.010Z",
+    "lastCheckedAt": "2026-12-17T08:50:00.580Z",
+    "lastSuccessAt": "2026-12-17T08:50:00.580Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2133388226903843134",
-    "text": "there was a time where we typed the code by hand, imagining every character and using our actual fingers",
-    "url": "https://x.com/gdb/status/2133388226903843134",
-    "postCreatedAt": "2026-12-17T02:26:04.000Z"
+    "id": "2133475644382355720",
+    "text": "I love this educational use case ❤️",
+    "url": "https://x.com/dkundel/status/2133475644382355720",
+    "postCreatedAt": "2026-12-17T08:13:26.000Z"
   },
   "latest": {
     "reset": {
