@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2133735828254077216",
-      "lastCheckedAt": "2026-12-18T15:08:22.088Z",
-      "lastSuccessAt": "2026-12-18T15:08:22.088Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 502,
+      "sinceId": "2134010976093561292",
+      "lastCheckedAt": "2026-12-18T19:43:25.226Z",
+      "lastSuccessAt": "2026-12-18T19:43:25.226Z",
+      "lastRunStatus": "checked-4-posts",
+      "postsScanned": 506,
       "latestObservedPost": {
-        "id": "2133735828254077216",
-        "canonicalId": "2133735828254077216",
-        "text": "So many tokens, such little time",
-        "createdAt": "2026-12-18T01:27:19.000Z",
-        "url": "https://x.com/thsottiaux/status/2133735828254077216",
+        "id": "2134010976093561292",
+        "canonicalId": "2134010976093561292",
+        "text": "@Xentrilo Welcome",
+        "createdAt": "2026-12-18T19:40:39.000Z",
+        "url": "https://x.com/thsottiaux/status/2134010976093561292",
         "media": []
       }
     },
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2133734715400016060",
-      "lastCheckedAt": "2026-12-18T15:08:22.684Z",
-      "lastSuccessAt": "2026-12-18T15:08:22.684Z",
+      "lastCheckedAt": "2026-12-18T19:43:26.351Z",
+      "lastSuccessAt": "2026-12-18T19:43:26.351Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 83,
       "latestObservedPost": {
@@ -48,60 +48,52 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2133388226903843134",
-      "lastCheckedAt": "2026-12-18T15:08:23.193Z",
-      "lastSuccessAt": "2026-12-18T15:08:23.193Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 150,
+      "sinceId": "2133993424911282209",
+      "lastCheckedAt": "2026-12-18T19:43:28.425Z",
+      "lastSuccessAt": "2026-12-18T19:43:28.425Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 151,
       "latestObservedPost": {
-        "id": "2133388226903843134",
-        "canonicalId": "2133388226903843134",
-        "text": "there was a time where we typed the code by hand, imagining every character and using our actual fingers",
-        "createdAt": "2026-12-17T02:26:04.000Z",
-        "url": "https://x.com/gdb/status/2133388226903843134",
+        "id": "2133993424911282209",
+        "canonicalId": "2133993424911282209",
+        "text": "it's really magical being able to talk with your AI over realtime video, try it in chatgpt:",
+        "createdAt": "2026-12-18T18:30:54.000Z",
+        "url": "https://x.com/gdb/status/2133993424911282209",
         "media": []
       }
     },
     "openai": {
       "username": "OpenAI",
       "userId": "4398626122",
-      "sinceId": "2133672576673026071",
-      "lastCheckedAt": "2026-12-18T15:08:23.573Z",
-      "lastSuccessAt": "2026-12-18T15:08:23.573Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 123,
+      "sinceId": "2133960987606991335",
+      "lastCheckedAt": "2026-12-18T19:43:31.139Z",
+      "lastSuccessAt": "2026-12-18T19:43:31.139Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 126,
       "latestObservedPost": {
-        "id": "2133672576673026071",
-        "canonicalId": "2133672576673026071",
-        "text": "We’re publishing our first Public Benefit Impact Report that shows how we’re working toward our mission of ensuring AGI benefits all of humanity. \n\nIt describes progress against four objectives:\n- Advance the AI frontier for humanity\n- Broadly distribute AI’s benefits\n- Protect people and preserve human control\n- Grow responsibly\n\nWe’re releasing this report annually and continuing to evolve how we measure and communicate our impact.\n\nhttps://t.co/hTpwB1qdQy",
-        "createdAt": "2026-12-17T21:15:58.000Z",
-        "url": "https://x.com/OpenAI/status/2133672576673026071",
+        "id": "2133960987606991335",
+        "canonicalId": "2133960987606991335",
+        "text": "For Plus, Pro, Business, and Enterprise users, GPT-Live-1.2 is now the default model for voice conversations in ChatGPT and Codex, and powers voice calls with your dot. Free and Go users get GPT-Live-1.2 Quip in ChatGPT.\n\nLive video and screen sharing are available to Plus, Pro, Business, and Enterprise users in the ChatGPT app for iOS and Android.\n\nDevelopers can build with GPT-Live-1.2, including full-duplex video, in the OpenAI API.\n\nhttps://t.co/yxeFEKZcGW",
+        "createdAt": "2026-12-18T16:22:01.000Z",
+        "url": "https://x.com/OpenAI/status/2133960987606991335",
         "media": []
       }
     },
     "openaidevs": {
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
-      "sinceId": "2133690825628688765",
-      "lastCheckedAt": "2026-12-18T15:08:24.233Z",
-      "lastSuccessAt": "2026-12-18T15:08:24.233Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 299,
+      "sinceId": "2133972242383986873",
+      "lastCheckedAt": "2026-12-18T19:43:32.644Z",
+      "lastSuccessAt": "2026-12-18T19:43:32.644Z",
+      "lastRunStatus": "checked-7-posts",
+      "postsScanned": 306,
       "latestObservedPost": {
-        "id": "2133690825628688765",
-        "canonicalId": "2133690825628688765",
-        "text": "The @ExaAILabs plugin brings agentic web search to ChatGPT and Codex.\n\n@jeeyoungk’s team used OpenAI models to build ATLAS, a benchmark for how well agents find answers on the web. https://t.co/LCw1WMBPGw",
-        "createdAt": "2026-12-17T22:28:29.000Z",
-        "url": "https://x.com/OpenAIDevs/status/2133690825628688765",
-        "media": [
-          {
-            "mediaKey": "2133690705034059776",
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2133690705034059776/vid/avc1/1920x1080/x7FKOqlZFcz_X9nO.mp4?tag=16",
-            "previewImageUrl": "https://pbs.twimg.com/media/HZxknmEboAAekE4.jpg",
-            "altText": null
-          }
-        ]
+        "id": "2133972242383986873",
+        "canonicalId": "2133972242383986873",
+        "text": "Adding the compiler, runtime, and renderer to the critical path of every ChatGPT request more than doubled server CPU usage across every workload in early load tests.\n\nCodex agents profiled different parts of the stack in parallel. Our engineers landed dozens of optimizations in a few days.\n\nBy launch, we’d reduced the incremental CPU cost to a low single-digit percentage.\n\nhttps://t.co/xaXhvRn1G2",
+        "createdAt": "2026-12-18T17:06:44.000Z",
+        "url": "https://x.com/OpenAIDevs/status/2133972242383986873",
+        "media": []
       }
     },
     "codex": {
@@ -118,9 +110,9 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2133860048413806668",
-      "lastCheckedAt": "2026-12-18T15:08:26.212Z",
-      "lastSuccessAt": "2026-12-18T15:08:26.212Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-18T19:43:33.587Z",
+      "lastSuccessAt": "2026-12-18T19:43:33.587Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 199,
       "latestObservedPost": {
         "id": "2133860048413806668",
@@ -2059,7 +2051,22 @@
     "2133690825628688765": "241b274303cdff24222bd80189605f5aa11bd50e963b102a3e9e8dd3101b83a4",
     "2133735828254077216": "2122248eb8f56d25878ef1619738b3540aee7d72e5195cc45d4516976569aa51",
     "2133734715400016060": "ce8288f029c8760bd01825d28e26e3035dda01da8a3f88b4d954ac9a34351091",
-    "2133860048413806668": "83cb5141ec7b4f9c6c1d7e1feea930c81660914de69f39f2764d5ed78f6d92fd"
+    "2133860048413806668": "83cb5141ec7b4f9c6c1d7e1feea930c81660914de69f39f2764d5ed78f6d92fd",
+    "2134008577266188647": "23416aaa4655738d9f0da7d1373623f3dd4ff91e830df43e9c8f8cec7b6985d5",
+    "2134009075126161575": "60da76f90edabc0a7bdb28a4ad1acd53c98e339b12f007f1f857d75c292f6517",
+    "2134009320413020164": "3ba30f17bbf10dc5bf01cdd0d97888f36d35a4f9e258e5140792d9d0802c958f",
+    "2134010976093561292": "44987700a299571d888fa806913b4ce44fc1d787d9be36fd158f884d4c3b6b54",
+    "2133993424911282209": "586a25d287abb393bf9f505cffc21bc024318b3686f6c94ecfd40d23ab24cf56",
+    "2133960979360985268": "90d2b922b086173520669f210ac66bfbcc4e79352c4c7608783c430ac2fb585e",
+    "2133960985832759588": "d52131538d5c392a84362b0c603d4405b83c3aa10a260e1a60647b3043501bca",
+    "2133960987606991335": "bdd5efe2d8a7e8ef15a81b612dc148d5fcd8958286ac0c5ce6e8ce6b4928de73",
+    "2133961310098583746": "6056abb506f9ff2d3e439b07a23762b6a848f7caf5b7e3e4cbb2dc355c23ce78",
+    "2133961427245506743": "cf29a81248bda955c1dfaacf996a0e6cfa9212bc246ca7c4e6ae3eabaec25ed8",
+    "2133961438960185593": "34bbacb1e7b4d2c7696f3349b0addb3ab802da16ed2f83403d3d314836923616",
+    "2133961773380493795": "737bcfd86da4a47ce3e658adf603bd407d35e0a5f478c2f5af6269043984ac09",
+    "2133972228052074998": "8697131d6f77c4c789b65859c3098ef9d01cf5d6d91aa18a485a146da1337213",
+    "2133972239900897707": "d6e335b029e95866231ca483b73e7e5e43b758dad556547c2f00d8f21a042715",
+    "2133972242383986873": "b2ef77610eda2f55ec67630903ad4b950fbb0c727e30c388a327a30ef33414df"
   },
   "eventParserVersion": 5
 }

@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T15:08:26.222Z",
+  "updatedAt": "2026-12-18T19:43:33.596Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-18T15:08:26.212Z",
-    "lastSuccessAt": "2026-12-18T15:08:26.212Z",
+    "lastCheckedAt": "2026-12-18T19:43:33.587Z",
+    "lastSuccessAt": "2026-12-18T19:43:33.587Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2133860048413806668",
-    "text": "@ajambrosino @romainhuet Still trying to have @romainhuet do a demo while skydiving 🤣",
-    "url": "https://x.com/dkundel/status/2133860048413806668",
-    "postCreatedAt": "2026-12-18T09:40:55.000Z"
+    "id": "2134010976093561292",
+    "text": "@Xentrilo Welcome",
+    "url": "https://x.com/thsottiaux/status/2134010976093561292",
+    "postCreatedAt": "2026-12-18T19:40:39.000Z"
   },
   "latest": {
     "reset": {
