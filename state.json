@@ -17,7 +17,7 @@
       "sinceId": "2133642033437065443",
       "lastCheckedAt": "2026-12-17T23:10:21.706Z",
       "lastSuccessAt": "2026-12-17T23:10:21.706Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 501,
       "latestObservedPost": {
         "id": "2133642033437065443",
@@ -34,7 +34,7 @@
       "sinceId": "2133344816138510499",
       "lastCheckedAt": "2026-12-17T23:10:24.046Z",
       "lastSuccessAt": "2026-12-17T23:10:24.046Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 82,
       "latestObservedPost": {
         "id": "2133344816138510499",
@@ -51,7 +51,7 @@
       "sinceId": "2133388226903843134",
       "lastCheckedAt": "2026-12-17T23:10:25.166Z",
       "lastSuccessAt": "2026-12-17T23:10:25.166Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 150,
       "latestObservedPost": {
         "id": "2133388226903843134",
@@ -68,7 +68,7 @@
       "sinceId": "2133672576673026071",
       "lastCheckedAt": "2026-12-17T23:10:26.629Z",
       "lastSuccessAt": "2026-12-17T23:10:26.629Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 123,
       "latestObservedPost": {
         "id": "2133672576673026071",
@@ -83,9 +83,9 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2133690825628688765",
-      "lastCheckedAt": "2026-12-17T23:10:28.345Z",
-      "lastSuccessAt": "2026-12-17T23:10:28.345Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-18T02:15:28.898Z",
+      "lastSuccessAt": "2026-12-18T02:15:28.898Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 299,
       "latestObservedPost": {
         "id": "2133690825628688765",
@@ -120,7 +120,7 @@
       "sinceId": "2133475644382355720",
       "lastCheckedAt": "2026-12-17T23:10:30.216Z",
       "lastSuccessAt": "2026-12-17T23:10:30.216Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 198,
       "latestObservedPost": {
         "id": "2133475644382355720",
@@ -132,7 +132,7 @@
       }
     }
   },
-  "lastRunStatus": "checked-6-accounts",
+  "lastRunStatus": "degraded-1-of-6-accounts",
   "matches": [
     {
       "version": "0a6e9f1553f7f36eb205b87d52fac9eb253b8cea2404254e48b9de6ce7d7c28c",
