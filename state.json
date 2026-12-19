@@ -15,9 +15,9 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2134015428137558171",
-      "lastCheckedAt": "2026-12-18T23:06:36.947Z",
-      "lastSuccessAt": "2026-12-18T23:06:36.947Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastCheckedAt": "2026-12-19T02:00:13.791Z",
+      "lastSuccessAt": "2026-12-19T02:00:13.791Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 508,
       "latestObservedPost": {
         "id": "2134015428137558171",
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2133734715400016060",
-      "lastCheckedAt": "2026-12-18T23:06:38.212Z",
-      "lastSuccessAt": "2026-12-18T23:06:38.212Z",
+      "lastCheckedAt": "2026-12-19T02:00:15.215Z",
+      "lastSuccessAt": "2026-12-19T02:00:15.215Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 83,
       "latestObservedPost": {
@@ -48,17 +48,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2134028025931223136",
-      "lastCheckedAt": "2026-12-18T23:06:40.634Z",
-      "lastSuccessAt": "2026-12-18T23:06:40.634Z",
+      "sinceId": "2134104062589333829",
+      "lastCheckedAt": "2026-12-19T02:00:18.591Z",
+      "lastSuccessAt": "2026-12-19T02:00:18.591Z",
       "lastRunStatus": "checked-1-posts",
-      "postsScanned": 152,
+      "postsScanned": 153,
       "latestObservedPost": {
-        "id": "2134028025931223136",
-        "canonicalId": "2134028025931223136",
-        "text": "yes!",
-        "createdAt": "2026-12-18T20:48:24.000Z",
-        "url": "https://x.com/gdb/status/2134028025931223136",
+        "id": "2134104062589333829",
+        "canonicalId": "2134104062589333829",
+        "text": "hearing from many customers that they're seeing some individuals become \"20-30x engineers\". the models are granting real superpowers to those who maximally explore them and put them to full use.",
+        "createdAt": "2026-12-19T01:50:32.000Z",
+        "url": "https://x.com/gdb/status/2134104062589333829",
         "media": []
       }
     },
@@ -66,9 +66,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2134053666172940345",
-      "lastCheckedAt": "2026-12-18T23:06:42.835Z",
-      "lastSuccessAt": "2026-12-18T23:06:42.835Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastCheckedAt": "2026-12-19T02:00:19.908Z",
+      "lastSuccessAt": "2026-12-19T02:00:19.908Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 128,
       "latestObservedPost": {
         "id": "2134053666172940345",
@@ -85,7 +85,7 @@
       "sinceId": "2134048809529614495",
       "lastCheckedAt": "2026-12-18T23:06:44.623Z",
       "lastSuccessAt": "2026-12-18T23:06:44.623Z",
-      "lastRunStatus": "checked-4-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 310,
       "latestObservedPost": {
         "id": "2134048809529614495",
@@ -112,7 +112,7 @@
       "sinceId": "2133860048413806668",
       "lastCheckedAt": "2026-12-18T23:06:47.153Z",
       "lastSuccessAt": "2026-12-18T23:06:47.153Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 199,
       "latestObservedPost": {
         "id": "2133860048413806668",
@@ -124,7 +124,7 @@
       }
     }
   },
-  "lastRunStatus": "checked-6-accounts",
+  "lastRunStatus": "degraded-4-of-6-accounts",
   "matches": [
     {
       "version": "0a6e9f1553f7f36eb205b87d52fac9eb253b8cea2404254e48b9de6ce7d7c28c",
@@ -2075,7 +2075,8 @@
     "2134018484606509530": "a08496fca2ad7b39843a8197f4a7be5287de26aff480d4bf1fceedc006436ab5",
     "2134018486599102683": "a5b8efb6e356fb1b75da037682420bb68d4344c6021bb408e0c8021062051489",
     "2134039628982423836": "867da1e2c74aa832bcda3c6c0aa26245b4d5475425ba012357e2791c0d46eb49",
-    "2134048809529614495": "93a3035624f3f4bbb288cdc410ac3765905ee03206d5395be48fe6d87b26db0c"
+    "2134048809529614495": "93a3035624f3f4bbb288cdc410ac3765905ee03206d5395be48fe6d87b26db0c",
+    "2134104062589333829": "1214bccec5fe760da9c6656a342081174e9053cd0aae53b51150026f15a3770b"
   },
   "eventParserVersion": 5
 }

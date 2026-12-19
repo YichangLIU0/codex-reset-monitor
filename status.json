@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T23:06:47.167Z",
+  "updatedAt": "2026-12-19T02:00:25.039Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-18T23:06:47.153Z",
-    "lastSuccessAt": "2026-12-18T23:06:47.153Z",
-    "lastRunStatus": "checked-6-accounts"
+    "lastCheckedAt": "2026-12-19T02:00:19.908Z",
+    "lastSuccessAt": "2026-12-19T02:00:19.908Z",
+    "lastRunStatus": "degraded-4-of-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2134053666172940345",
-    "text": "Working with @Etched, our models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling in 28 hours, on their custom chip architecture, which was outside our training data.\n\nThese early results demonstrate how AI can accelerate development for new hardware and help improve the performance of the infrastructure used to run AI itself.\n\nhttps://t.co/ExPKZ017wQ",
-    "url": "https://x.com/OpenAI/status/2134053666172940345",
-    "postCreatedAt": "2026-12-18T22:30:17.000Z"
+    "id": "2134104062589333829",
+    "text": "hearing from many customers that they're seeing some individuals become \"20-30x engineers\". the models are granting real superpowers to those who maximally explore them and put them to full use.",
+    "url": "https://x.com/gdb/status/2134104062589333829",
+    "postCreatedAt": "2026-12-19T01:50:32.000Z"
   },
   "latest": {
     "reset": {
