@@ -15,9 +15,9 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2134177924639232227",
-      "lastCheckedAt": "2026-12-19T07:39:55.384Z",
-      "lastSuccessAt": "2026-12-19T07:39:55.384Z",
-      "lastRunStatus": "checked-5-posts",
+      "lastCheckedAt": "2026-12-19T13:35:10.314Z",
+      "lastSuccessAt": "2026-12-19T13:35:10.314Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 513,
       "latestObservedPost": {
         "id": "2134177924639232227",
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2133734715400016060",
-      "lastCheckedAt": "2026-12-19T07:39:55.675Z",
-      "lastSuccessAt": "2026-12-19T07:39:55.675Z",
+      "lastCheckedAt": "2026-12-19T13:35:10.919Z",
+      "lastSuccessAt": "2026-12-19T13:35:10.919Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 83,
       "latestObservedPost": {
@@ -48,17 +48,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2134189154892198156",
-      "lastCheckedAt": "2026-12-19T07:39:57.173Z",
-      "lastSuccessAt": "2026-12-19T07:39:57.173Z",
-      "lastRunStatus": "checked-3-posts",
-      "postsScanned": 156,
+      "sinceId": "2134202384939368791",
+      "lastCheckedAt": "2026-12-19T13:35:12.800Z",
+      "lastSuccessAt": "2026-12-19T13:35:12.800Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 157,
       "latestObservedPost": {
-        "id": "2134189154892198156",
-        "canonicalId": "2134189154892198156",
-        "text": "ChatGPT for Marketing marketing:",
-        "createdAt": "2026-12-19T07:28:40.000Z",
-        "url": "https://x.com/gdb/status/2134189154892198156",
+        "id": "2134202384939368791",
+        "canonicalId": "2134202384939368791",
+        "text": "very much looking forward to the future of dynamic AI-powered presentations and meetings",
+        "createdAt": "2026-12-19T08:21:14.000Z",
+        "url": "https://x.com/gdb/status/2134202384939368791",
         "media": []
       }
     },
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2134053666172940345",
-      "lastCheckedAt": "2026-12-19T07:39:57.707Z",
-      "lastSuccessAt": "2026-12-19T07:39:57.707Z",
+      "lastCheckedAt": "2026-12-19T13:35:13.851Z",
+      "lastSuccessAt": "2026-12-19T13:35:13.851Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 128,
       "latestObservedPost": {
@@ -83,9 +83,9 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2134088590619791627",
-      "lastCheckedAt": "2026-12-19T07:39:58.795Z",
-      "lastSuccessAt": "2026-12-19T07:39:58.795Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastCheckedAt": "2026-12-19T13:35:15.505Z",
+      "lastSuccessAt": "2026-12-19T13:35:15.505Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 312,
       "latestObservedPost": {
         "id": "2134088590619791627",
@@ -109,17 +109,17 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2134185456262893805",
-      "lastCheckedAt": "2026-12-19T07:40:00.655Z",
-      "lastSuccessAt": "2026-12-19T07:40:00.655Z",
-      "lastRunStatus": "checked-4-posts",
-      "postsScanned": 203,
+      "sinceId": "2134234216183603213",
+      "lastCheckedAt": "2026-12-19T13:35:16.820Z",
+      "lastSuccessAt": "2026-12-19T13:35:16.820Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 204,
       "latestObservedPost": {
-        "id": "2134185456262893805",
-        "canonicalId": "2134185456262893805",
-        "text": "@ptruiz_dev @thsottiaux No worries you can use GPT-6.3 Astra already on GCP 😉\nhttps://t.co/a9GcAe9h85",
-        "createdAt": "2026-12-19T07:13:58.000Z",
-        "url": "https://x.com/dkundel/status/2134185456262893805",
+        "id": "2134234216183603213",
+        "canonicalId": "2134234216183603213",
+        "text": "@chefbrent Wild to think less than a year ago we were excited that Codex added markers in Premiere",
+        "createdAt": "2026-12-19T10:27:43.000Z",
+        "url": "https://x.com/dkundel/status/2134234216183603213",
         "media": []
       }
     }
@@ -129,7 +129,6 @@
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
       "id": "2134162240869916889",
-      "canonicalId": "2134162240869916889",
       "text": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
       "createdAt": "2026-12-19T05:41:43.000Z",
       "url": "https://x.com/thsottiaux/status/2134162240869916889",
@@ -149,10 +148,10 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-19T07:40:00.658Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-19T07:40:00.658Z"
+      ]
     },
     {
       "version": "0a6e9f1553f7f36eb205b87d52fac9eb253b8cea2404254e48b9de6ce7d7c28c",
@@ -2091,7 +2090,9 @@
     "2134182773468680692": "8b5cebf0ca9308f96c2431fdabb46c4f3ca691307703c82fff719692b5fa4a00",
     "2134183887677075566": "90113c7a3daa2c11c8f5f57a4f8b17d24cf44c6f63550917a16056bde3e4d0ca",
     "2134184470957953255": "7529790f10869d11eecbd07c8061a3786383e87f66f5c524299e626293d16e63",
-    "2134185456262893805": "ceca43e4339cf91991a14c01f45a362e01bfe87a14130b6a4d7b7d5759e550b5"
+    "2134185456262893805": "ceca43e4339cf91991a14c01f45a362e01bfe87a14130b6a4d7b7d5759e550b5",
+    "2134202384939368791": "0673363beaffb500430dc126d70442debd1375eb1b6b740379ab4a3a23fabfae",
+    "2134234216183603213": "24f6dc6376c4a384cda4d9e642c2c2960b00c320688d41dfba6fdde2fb6e7de0"
   },
   "eventParserVersion": 5
 }

@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T07:40:00.670Z",
+  "updatedAt": "2026-12-19T13:35:16.831Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-19T07:40:00.655Z",
-    "lastSuccessAt": "2026-12-19T07:40:00.655Z",
+    "lastCheckedAt": "2026-12-19T13:35:16.820Z",
+    "lastSuccessAt": "2026-12-19T13:35:16.820Z",
     "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2134189154892198156",
-    "text": "ChatGPT for Marketing marketing:",
-    "url": "https://x.com/gdb/status/2134189154892198156",
-    "postCreatedAt": "2026-12-19T07:28:40.000Z"
+    "id": "2134234216183603213",
+    "text": "@chefbrent Wild to think less than a year ago we were excited that Codex added markers in Premiere",
+    "url": "https://x.com/dkundel/status/2134234216183603213",
+    "postCreatedAt": "2026-12-19T10:27:43.000Z"
   },
   "latest": {
     "reset": {
