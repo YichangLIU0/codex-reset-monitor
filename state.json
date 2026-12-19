@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2134177924639232227",
-      "lastCheckedAt": "2026-12-19T17:51:12.128Z",
-      "lastSuccessAt": "2026-12-19T17:51:12.128Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 513,
+      "sinceId": "2134354170841055365",
+      "lastCheckedAt": "2026-12-19T20:37:21.333Z",
+      "lastSuccessAt": "2026-12-19T20:37:21.333Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 514,
       "latestObservedPost": {
-        "id": "2134177924639232227",
-        "canonicalId": "2134177924639232227",
-        "text": "@_samirism Fav update",
-        "createdAt": "2026-12-19T06:44:02.000Z",
-        "url": "https://x.com/thsottiaux/status/2134177924639232227",
+        "id": "2134354170841055365",
+        "canonicalId": "2134354170841055365",
+        "text": "@AdamHoltererer Didn't expect it to be #1",
+        "createdAt": "2026-12-19T18:24:23.000Z",
+        "url": "https://x.com/thsottiaux/status/2134354170841055365",
         "media": []
       }
     },
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2133734715400016060",
-      "lastCheckedAt": "2026-12-19T17:51:12.756Z",
-      "lastSuccessAt": "2026-12-19T17:51:12.756Z",
+      "lastCheckedAt": "2026-12-19T20:37:22.196Z",
+      "lastSuccessAt": "2026-12-19T20:37:22.196Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 83,
       "latestObservedPost": {
@@ -49,8 +49,8 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2134202384939368791",
-      "lastCheckedAt": "2026-12-19T17:51:13.865Z",
-      "lastSuccessAt": "2026-12-19T17:51:13.865Z",
+      "lastCheckedAt": "2026-12-19T20:37:23.057Z",
+      "lastSuccessAt": "2026-12-19T20:37:23.057Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 157,
       "latestObservedPost": {
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2134053666172940345",
-      "lastCheckedAt": "2026-12-19T17:51:15.272Z",
-      "lastSuccessAt": "2026-12-19T17:51:15.272Z",
+      "lastCheckedAt": "2026-12-19T20:37:23.749Z",
+      "lastSuccessAt": "2026-12-19T20:37:23.749Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 128,
       "latestObservedPost": {
@@ -83,8 +83,8 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2134088590619791627",
-      "lastCheckedAt": "2026-12-19T17:51:17.421Z",
-      "lastSuccessAt": "2026-12-19T17:51:17.421Z",
+      "lastCheckedAt": "2026-12-19T20:37:25.317Z",
+      "lastSuccessAt": "2026-12-19T20:37:25.317Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 312,
       "latestObservedPost": {
@@ -110,8 +110,8 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2134234216183603213",
-      "lastCheckedAt": "2026-12-19T17:51:18.451Z",
-      "lastSuccessAt": "2026-12-19T17:51:18.451Z",
+      "lastCheckedAt": "2026-12-19T20:37:26.190Z",
+      "lastSuccessAt": "2026-12-19T20:37:26.190Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 204,
       "latestObservedPost": {
@@ -2092,7 +2092,8 @@
     "2134184470957953255": "7529790f10869d11eecbd07c8061a3786383e87f66f5c524299e626293d16e63",
     "2134185456262893805": "ceca43e4339cf91991a14c01f45a362e01bfe87a14130b6a4d7b7d5759e550b5",
     "2134202384939368791": "0673363beaffb500430dc126d70442debd1375eb1b6b740379ab4a3a23fabfae",
-    "2134234216183603213": "24f6dc6376c4a384cda4d9e642c2c2960b00c320688d41dfba6fdde2fb6e7de0"
+    "2134234216183603213": "24f6dc6376c4a384cda4d9e642c2c2960b00c320688d41dfba6fdde2fb6e7de0",
+    "2134354170841055365": "b4d4a2d3e3cc4ea275d91e887d4dd1f2643d50eebf2e2fca71ec0ffa415f3793"
   },
   "eventParserVersion": 5
 }
