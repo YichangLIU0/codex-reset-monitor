@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T20:37:26.196Z",
+  "updatedAt": "2026-12-19T23:28:43.040Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-19T20:37:26.190Z",
-    "lastSuccessAt": "2026-12-19T20:37:26.190Z",
-    "lastRunStatus": "checked-6-accounts"
+    "lastCheckedAt": "2026-12-19T23:28:43.030Z",
+    "lastSuccessAt": "2026-12-19T23:28:43.030Z",
+    "lastRunStatus": "degraded-5-of-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2134354170841055365",
-    "text": "@AdamHoltererer Didn't expect it to be #1",
-    "url": "https://x.com/thsottiaux/status/2134354170841055365",
-    "postCreatedAt": "2026-12-19T18:24:23.000Z"
+    "id": "2134404866571399541",
+    "text": "Skydive for Windows.\n\nAnd some access for Plus users over the holidays!",
+    "url": "https://x.com/sama/status/2134404866571399541",
+    "postCreatedAt": "2026-12-19T21:45:50.000Z"
   },
   "latest": {
     "reset": {
