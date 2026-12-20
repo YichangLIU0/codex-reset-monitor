@@ -17,7 +17,7 @@
       "sinceId": "2134458442261926340",
       "lastCheckedAt": "2026-12-20T02:10:09.177Z",
       "lastSuccessAt": "2026-12-20T02:10:09.177Z",
-      "lastRunStatus": "checked-7-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 521,
       "latestObservedPost": {
         "id": "2134458442261926340",
@@ -32,9 +32,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2134461318984094151",
-      "lastCheckedAt": "2026-12-20T02:10:10.458Z",
-      "lastSuccessAt": "2026-12-20T02:10:10.458Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastCheckedAt": "2026-12-20T08:01:11.955Z",
+      "lastSuccessAt": "2026-12-20T08:01:11.955Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 86,
       "latestObservedPost": {
         "id": "2134461318984094151",
@@ -49,9 +49,9 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2134439210824421458",
-      "lastCheckedAt": "2026-12-20T02:10:11.603Z",
-      "lastSuccessAt": "2026-12-20T02:10:11.603Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-20T08:01:13.873Z",
+      "lastSuccessAt": "2026-12-20T08:01:13.873Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 158,
       "latestObservedPost": {
         "id": "2134439210824421458",
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2134053666172940345",
-      "lastCheckedAt": "2026-12-20T02:10:11.637Z",
-      "lastSuccessAt": "2026-12-20T02:10:11.637Z",
+      "lastCheckedAt": "2026-12-20T08:01:15.569Z",
+      "lastSuccessAt": "2026-12-20T08:01:15.569Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 128,
       "latestObservedPost": {
@@ -85,7 +85,7 @@
       "sinceId": "2134088590619791627",
       "lastCheckedAt": "2026-12-20T02:10:12.900Z",
       "lastSuccessAt": "2026-12-20T02:10:12.900Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 312,
       "latestObservedPost": {
         "id": "2134088590619791627",
@@ -109,22 +109,22 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2134234216183603213",
-      "lastCheckedAt": "2026-12-20T02:10:13.568Z",
-      "lastSuccessAt": "2026-12-20T02:10:13.568Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 204,
+      "sinceId": "2134547802000965656",
+      "lastCheckedAt": "2026-12-20T08:01:20.607Z",
+      "lastSuccessAt": "2026-12-20T08:01:20.607Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 205,
       "latestObservedPost": {
-        "id": "2134234216183603213",
-        "canonicalId": "2134234216183603213",
-        "text": "@chefbrent Wild to think less than a year ago we were excited that Codex added markers in Premiere",
-        "createdAt": "2026-12-19T10:27:43.000Z",
-        "url": "https://x.com/dkundel/status/2134234216183603213",
+        "id": "2134547802000965656",
+        "canonicalId": "2134547802000965656",
+        "text": "@DekwanTech @chefbrent Once you have your headless machine connected to Codex Cloud they should also show up as an option for your dot to connect to on that same computer where you created the Codex Cloud connection first",
+        "createdAt": "2026-12-20T07:13:48.000Z",
+        "url": "https://x.com/dkundel/status/2134547802000965656",
         "media": []
       }
     }
   },
-  "lastRunStatus": "checked-6-accounts",
+  "lastRunStatus": "degraded-4-of-6-accounts",
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
@@ -2104,7 +2104,8 @@
     "2134458442261926340": "a9dad3e08f55ff1445f27d87a1e463432a12e9264e33aadb21cdfae300c3f821",
     "2134459705598894566": "fe764b097165c935c117cae32cec46fff9b1238b18ede93f17cc1047977f24a5",
     "2134461318984094151": "b4525b3c33dd7d8e4a57d9d855be98c9317b165ebefc4be2f50026e81394ff51",
-    "2134439210824421458": "9bdaf0df1662d5ed42e61dab1bd9094a3c41943a3301e0ae3a11800bab54ea9a"
+    "2134439210824421458": "9bdaf0df1662d5ed42e61dab1bd9094a3c41943a3301e0ae3a11800bab54ea9a",
+    "2134547802000965656": "f3354c975c2cc2bb6d11b1299ba84912847c91e699b3f687daa687df76924b6f"
   },
   "eventParserVersion": 5
 }

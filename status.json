@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T02:10:13.574Z",
+  "updatedAt": "2026-12-20T08:01:20.616Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-20T02:10:13.568Z",
-    "lastSuccessAt": "2026-12-20T02:10:13.568Z",
-    "lastRunStatus": "checked-6-accounts"
+    "lastCheckedAt": "2026-12-20T08:01:20.607Z",
+    "lastSuccessAt": "2026-12-20T08:01:20.607Z",
+    "lastRunStatus": "degraded-4-of-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2134461318984094151",
-    "text": "@danintheory Millennials FTW\n\nMassive generation, classy and complex",
-    "url": "https://x.com/sama/status/2134461318984094151",
-    "postCreatedAt": "2026-12-20T01:30:09.000Z"
+    "id": "2134547802000965656",
+    "text": "@DekwanTech @chefbrent Once you have your headless machine connected to Codex Cloud they should also show up as an option for your dot to connect to on that same computer where you created the Codex Cloud connection first",
+    "url": "https://x.com/dkundel/status/2134547802000965656",
+    "postCreatedAt": "2026-12-20T07:13:48.000Z"
   },
   "latest": {
     "reset": {
