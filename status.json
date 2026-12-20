@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T18:37:11.744Z",
+  "updatedAt": "2026-12-20T21:54:29.121Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-20T18:37:08.480Z",
-    "lastSuccessAt": "2026-12-20T18:37:08.480Z",
-    "lastRunStatus": "degraded-1-of-6-accounts"
+    "lastCheckedAt": "2026-12-20T21:54:29.108Z",
+    "lastSuccessAt": "2026-12-20T21:54:29.108Z",
+    "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2134599510777364765",
+    "id": "2134700180142424413",
     "text": "♥️",
-    "url": "https://x.com/gdb/status/2134599510777364765",
-    "postCreatedAt": "2026-12-20T10:39:16.000Z"
+    "url": "https://x.com/gdb/status/2134700180142424413",
+    "postCreatedAt": "2026-12-20T17:19:18.000Z"
   },
   "latest": {
     "reset": {
