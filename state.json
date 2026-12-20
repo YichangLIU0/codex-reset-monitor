@@ -14,51 +14,51 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2134354170841055365",
-      "lastCheckedAt": "2026-12-19T20:37:21.333Z",
-      "lastSuccessAt": "2026-12-19T20:37:21.333Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 514,
+      "sinceId": "2134458442261926340",
+      "lastCheckedAt": "2026-12-20T02:10:09.177Z",
+      "lastSuccessAt": "2026-12-20T02:10:09.177Z",
+      "lastRunStatus": "checked-7-posts",
+      "postsScanned": 521,
       "latestObservedPost": {
-        "id": "2134354170841055365",
-        "canonicalId": "2134354170841055365",
-        "text": "@AdamHoltererer Didn't expect it to be #1",
-        "createdAt": "2026-12-19T18:24:23.000Z",
-        "url": "https://x.com/thsottiaux/status/2134354170841055365",
+        "id": "2134458442261926340",
+        "canonicalId": "2134458442261926340",
+        "text": "@chrisalbon 🤐",
+        "createdAt": "2026-12-20T01:18:43.000Z",
+        "url": "https://x.com/thsottiaux/status/2134458442261926340",
         "media": []
       }
     },
     "sama": {
       "username": "sama",
       "userId": "1605",
-      "sinceId": "2134404866571399541",
-      "lastCheckedAt": "2026-12-19T23:28:38.686Z",
-      "lastSuccessAt": "2026-12-19T23:28:38.686Z",
-      "lastRunStatus": "checked-1-posts",
-      "postsScanned": 84,
+      "sinceId": "2134461318984094151",
+      "lastCheckedAt": "2026-12-20T02:10:10.458Z",
+      "lastSuccessAt": "2026-12-20T02:10:10.458Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 86,
       "latestObservedPost": {
-        "id": "2134404866571399541",
-        "canonicalId": "2134404866571399541",
-        "text": "Skydive for Windows.\n\nAnd some access for Plus users over the holidays!",
-        "createdAt": "2026-12-19T21:45:50.000Z",
-        "url": "https://x.com/sama/status/2134404866571399541",
+        "id": "2134461318984094151",
+        "canonicalId": "2134461318984094151",
+        "text": "@danintheory Millennials FTW\n\nMassive generation, classy and complex",
+        "createdAt": "2026-12-20T01:30:09.000Z",
+        "url": "https://x.com/sama/status/2134461318984094151",
         "media": []
       }
     },
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2134202384939368791",
-      "lastCheckedAt": "2026-12-19T23:28:39.535Z",
-      "lastSuccessAt": "2026-12-19T23:28:39.535Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 157,
+      "sinceId": "2134439210824421458",
+      "lastCheckedAt": "2026-12-20T02:10:11.603Z",
+      "lastSuccessAt": "2026-12-20T02:10:11.603Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 158,
       "latestObservedPost": {
-        "id": "2134202384939368791",
-        "canonicalId": "2134202384939368791",
-        "text": "very much looking forward to the future of dynamic AI-powered presentations and meetings",
-        "createdAt": "2026-12-19T08:21:14.000Z",
-        "url": "https://x.com/gdb/status/2134202384939368791",
+        "id": "2134439210824421458",
+        "canonicalId": "2134439210824421458",
+        "text": "Astra for determining the optimal coffee cup for your walk to your desk:",
+        "createdAt": "2026-12-20T00:02:18.000Z",
+        "url": "https://x.com/gdb/status/2134439210824421458",
         "media": []
       }
     },
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2134053666172940345",
-      "lastCheckedAt": "2026-12-19T23:28:40.377Z",
-      "lastSuccessAt": "2026-12-19T23:28:40.377Z",
+      "lastCheckedAt": "2026-12-20T02:10:11.637Z",
+      "lastSuccessAt": "2026-12-20T02:10:11.637Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 128,
       "latestObservedPost": {
@@ -83,8 +83,8 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2134088590619791627",
-      "lastCheckedAt": "2026-12-19T23:28:42.197Z",
-      "lastSuccessAt": "2026-12-19T23:28:42.197Z",
+      "lastCheckedAt": "2026-12-20T02:10:12.900Z",
+      "lastSuccessAt": "2026-12-20T02:10:12.900Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 312,
       "latestObservedPost": {
@@ -110,8 +110,8 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2134234216183603213",
-      "lastCheckedAt": "2026-12-19T23:28:43.030Z",
-      "lastSuccessAt": "2026-12-19T23:28:43.030Z",
+      "lastCheckedAt": "2026-12-20T02:10:13.568Z",
+      "lastSuccessAt": "2026-12-20T02:10:13.568Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 204,
       "latestObservedPost": {
@@ -124,7 +124,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-5-of-6-accounts",
+  "lastRunStatus": "checked-6-accounts",
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
@@ -2094,7 +2094,17 @@
     "2134202384939368791": "0673363beaffb500430dc126d70442debd1375eb1b6b740379ab4a3a23fabfae",
     "2134234216183603213": "24f6dc6376c4a384cda4d9e642c2c2960b00c320688d41dfba6fdde2fb6e7de0",
     "2134354170841055365": "b4d4a2d3e3cc4ea275d91e887d4dd1f2643d50eebf2e2fca71ec0ffa415f3793",
-    "2134404866571399541": "390473bc6087fbdae532afaae648bd878be713563fc3f331c3210232e35a23c5"
+    "2134404866571399541": "390473bc6087fbdae532afaae648bd878be713563fc3f331c3210232e35a23c5",
+    "2134402533372358992": "fe1cebe5b25998a3f0df71fdd0612c7a5d26f475690d3cb9c25a8f297c7cf55e",
+    "2134403812685468082": "edb796e0b543483359cb132c1a16d2b836084367d298da6470a3a9baea86a90c",
+    "2134413765903069224": "49ced4523a0aeb4cab58e822c78596f308bc974e60275d607e6339d6ee80ab61",
+    "2134450547923259663": "3e0884cf6bb9b5abf3fd79f3b7a17c595837cc04cd92a949db2d4abba2232e68",
+    "2134450744753549321": "0bee28021dcd32e3f708624494ac1d71c9501f02a01143214e25e2917536829a",
+    "2134451829195063562": "04553165f3fd0509ce93c3a2e45b2e38887b727ad79d55895153fef9d8928eb3",
+    "2134458442261926340": "a9dad3e08f55ff1445f27d87a1e463432a12e9264e33aadb21cdfae300c3f821",
+    "2134459705598894566": "fe764b097165c935c117cae32cec46fff9b1238b18ede93f17cc1047977f24a5",
+    "2134461318984094151": "b4525b3c33dd7d8e4a57d9d855be98c9317b165ebefc4be2f50026e81394ff51",
+    "2134439210824421458": "9bdaf0df1662d5ed42e61dab1bd9094a3c41943a3301e0ae3a11800bab54ea9a"
   },
   "eventParserVersion": 5
 }

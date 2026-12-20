@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T23:28:43.040Z",
+  "updatedAt": "2026-12-20T02:10:13.574Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-19T23:28:43.030Z",
-    "lastSuccessAt": "2026-12-19T23:28:43.030Z",
-    "lastRunStatus": "degraded-5-of-6-accounts"
+    "lastCheckedAt": "2026-12-20T02:10:13.568Z",
+    "lastSuccessAt": "2026-12-20T02:10:13.568Z",
+    "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2134404866571399541",
-    "text": "Skydive for Windows.\n\nAnd some access for Plus users over the holidays!",
-    "url": "https://x.com/sama/status/2134404866571399541",
-    "postCreatedAt": "2026-12-19T21:45:50.000Z"
+    "id": "2134461318984094151",
+    "text": "@danintheory Millennials FTW\n\nMassive generation, classy and complex",
+    "url": "https://x.com/sama/status/2134461318984094151",
+    "postCreatedAt": "2026-12-20T01:30:09.000Z"
   },
   "latest": {
     "reset": {
