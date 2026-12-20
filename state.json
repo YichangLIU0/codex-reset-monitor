@@ -15,9 +15,9 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2134458442261926340",
-      "lastCheckedAt": "2026-12-20T02:10:09.177Z",
-      "lastSuccessAt": "2026-12-20T02:10:09.177Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-20T14:20:01.225Z",
+      "lastSuccessAt": "2026-12-20T14:20:01.225Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 521,
       "latestObservedPost": {
         "id": "2134458442261926340",
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2134461318984094151",
-      "lastCheckedAt": "2026-12-20T08:01:11.955Z",
-      "lastSuccessAt": "2026-12-20T08:01:11.955Z",
+      "lastCheckedAt": "2026-12-20T14:20:01.929Z",
+      "lastSuccessAt": "2026-12-20T14:20:01.929Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 86,
       "latestObservedPost": {
@@ -48,17 +48,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2134439210824421458",
-      "lastCheckedAt": "2026-12-20T08:01:13.873Z",
-      "lastSuccessAt": "2026-12-20T08:01:13.873Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 158,
+      "sinceId": "2134599510777364765",
+      "lastCheckedAt": "2026-12-20T14:20:03.230Z",
+      "lastSuccessAt": "2026-12-20T14:20:03.230Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 159,
       "latestObservedPost": {
-        "id": "2134439210824421458",
-        "canonicalId": "2134439210824421458",
-        "text": "Astra for determining the optimal coffee cup for your walk to your desk:",
-        "createdAt": "2026-12-20T00:02:18.000Z",
-        "url": "https://x.com/gdb/status/2134439210824421458",
+        "id": "2134599510777364765",
+        "canonicalId": "2134599510777364765",
+        "text": "♥️",
+        "createdAt": "2026-12-20T10:39:16.000Z",
+        "url": "https://x.com/gdb/status/2134599510777364765",
         "media": []
       }
     },
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2134053666172940345",
-      "lastCheckedAt": "2026-12-20T08:01:15.569Z",
-      "lastSuccessAt": "2026-12-20T08:01:15.569Z",
+      "lastCheckedAt": "2026-12-20T14:20:03.698Z",
+      "lastSuccessAt": "2026-12-20T14:20:03.698Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 128,
       "latestObservedPost": {
@@ -83,9 +83,9 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2134088590619791627",
-      "lastCheckedAt": "2026-12-20T02:10:12.900Z",
-      "lastSuccessAt": "2026-12-20T02:10:12.900Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-20T14:20:04.325Z",
+      "lastSuccessAt": "2026-12-20T14:20:04.325Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 312,
       "latestObservedPost": {
         "id": "2134088590619791627",
@@ -110,9 +110,9 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2134547802000965656",
-      "lastCheckedAt": "2026-12-20T08:01:20.607Z",
-      "lastSuccessAt": "2026-12-20T08:01:20.607Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-20T14:20:05.019Z",
+      "lastSuccessAt": "2026-12-20T14:20:05.019Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 205,
       "latestObservedPost": {
         "id": "2134547802000965656",
@@ -124,7 +124,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-4-of-6-accounts",
+  "lastRunStatus": "checked-6-accounts",
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
@@ -2105,7 +2105,8 @@
     "2134459705598894566": "fe764b097165c935c117cae32cec46fff9b1238b18ede93f17cc1047977f24a5",
     "2134461318984094151": "b4525b3c33dd7d8e4a57d9d855be98c9317b165ebefc4be2f50026e81394ff51",
     "2134439210824421458": "9bdaf0df1662d5ed42e61dab1bd9094a3c41943a3301e0ae3a11800bab54ea9a",
-    "2134547802000965656": "f3354c975c2cc2bb6d11b1299ba84912847c91e699b3f687daa687df76924b6f"
+    "2134547802000965656": "f3354c975c2cc2bb6d11b1299ba84912847c91e699b3f687daa687df76924b6f",
+    "2134599510777364765": "1d7ca50b18f286d7c5aa0391b02034867d268911f4f8c56ef4b47d143f0b3ea3"
   },
   "eventParserVersion": 5
 }
