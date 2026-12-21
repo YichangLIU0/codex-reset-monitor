@@ -17,7 +17,7 @@
       "sinceId": "2134458442261926340",
       "lastCheckedAt": "2026-12-21T00:50:55.041Z",
       "lastSuccessAt": "2026-12-21T00:50:55.041Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 521,
       "latestObservedPost": {
         "id": "2134458442261926340",
@@ -34,7 +34,7 @@
       "sinceId": "2134669383285055912",
       "lastCheckedAt": "2026-12-21T00:50:55.928Z",
       "lastSuccessAt": "2026-12-21T00:50:55.928Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 87,
       "latestObservedPost": {
         "id": "2134669383285055912",
@@ -51,7 +51,7 @@
       "sinceId": "2134700180142424413",
       "lastCheckedAt": "2026-12-21T00:50:56.648Z",
       "lastSuccessAt": "2026-12-21T00:50:56.648Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 160,
       "latestObservedPost": {
         "id": "2134700180142424413",
@@ -68,7 +68,7 @@
       "sinceId": "2134053666172940345",
       "lastCheckedAt": "2026-12-21T00:50:57.352Z",
       "lastSuccessAt": "2026-12-21T00:50:57.352Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 128,
       "latestObservedPost": {
         "id": "2134053666172940345",
@@ -83,8 +83,8 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2134088590619791627",
-      "lastCheckedAt": "2026-12-21T00:50:59.102Z",
-      "lastSuccessAt": "2026-12-21T00:50:59.102Z",
+      "lastCheckedAt": "2026-12-21T06:30:05.300Z",
+      "lastSuccessAt": "2026-12-21T06:30:05.300Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 312,
       "latestObservedPost": {
@@ -112,7 +112,7 @@
       "sinceId": "2134547802000965656",
       "lastCheckedAt": "2026-12-21T00:50:59.854Z",
       "lastSuccessAt": "2026-12-21T00:50:59.854Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 205,
       "latestObservedPost": {
         "id": "2134547802000965656",
@@ -124,7 +124,7 @@
       }
     }
   },
-  "lastRunStatus": "checked-6-accounts",
+  "lastRunStatus": "degraded-1-of-6-accounts",
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
