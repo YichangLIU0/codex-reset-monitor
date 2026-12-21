@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T06:30:06.756Z",
+  "updatedAt": "2026-12-21T15:59:26.777Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-21T06:30:05.300Z",
-    "lastSuccessAt": "2026-12-21T06:30:05.300Z",
-    "lastRunStatus": "degraded-1-of-6-accounts"
+    "lastCheckedAt": "2026-12-21T15:59:26.763Z",
+    "lastSuccessAt": "2026-12-21T15:59:26.763Z",
+    "lastRunStatus": "degraded-4-of-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2134700180142424413",
-    "text": "♥️",
-    "url": "https://x.com/gdb/status/2134700180142424413",
-    "postCreatedAt": "2026-12-20T17:19:18.000Z"
+    "id": "2135039666764259504",
+    "text": "GPT-Ada and other internal models represent a leap in AI capability.\n\nAI is unlocking scientific discovery and new kinds of invention. We want to work with companies and researchers across diverse industries to explore the possibilities and solve their most important problems.\n\nWe will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can.",
+    "url": "https://x.com/gdb/status/2135039666764259504",
+    "postCreatedAt": "2026-12-21T15:48:18.000Z"
   },
   "latest": {
     "reset": {

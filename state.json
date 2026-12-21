@@ -31,34 +31,34 @@
     "sama": {
       "username": "sama",
       "userId": "1605",
-      "sinceId": "2134669383285055912",
-      "lastCheckedAt": "2026-12-21T00:50:55.928Z",
-      "lastSuccessAt": "2026-12-21T00:50:55.928Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 87,
+      "sinceId": "2135018874408239401",
+      "lastCheckedAt": "2026-12-21T15:59:17.232Z",
+      "lastSuccessAt": "2026-12-21T15:59:17.232Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 89,
       "latestObservedPost": {
-        "id": "2134669383285055912",
-        "canonicalId": "2134669383285055912",
-        "text": "@Deniz_Genlik i don't think i could do a very good job of that",
-        "createdAt": "2026-12-20T15:16:55.000Z",
-        "url": "https://x.com/sama/status/2134669383285055912",
+        "id": "2135018874408239401",
+        "canonicalId": "2135018874408239401",
+        "text": "A very, very capable new model.\n\nWe want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention.\n\nWe will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can.\n\nThe future should be awesome, and broadly distributed.",
+        "createdAt": "2026-12-21T14:25:41.000Z",
+        "url": "https://x.com/sama/status/2135018874408239401",
         "media": []
       }
     },
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2134700180142424413",
-      "lastCheckedAt": "2026-12-21T00:50:56.648Z",
-      "lastSuccessAt": "2026-12-21T00:50:56.648Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 160,
+      "sinceId": "2135039666764259504",
+      "lastCheckedAt": "2026-12-21T15:59:20.091Z",
+      "lastSuccessAt": "2026-12-21T15:59:20.091Z",
+      "lastRunStatus": "checked-5-posts",
+      "postsScanned": 165,
       "latestObservedPost": {
-        "id": "2134700180142424413",
-        "canonicalId": "2134700180142424413",
-        "text": "♥️",
-        "createdAt": "2026-12-20T17:19:18.000Z",
-        "url": "https://x.com/gdb/status/2134700180142424413",
+        "id": "2135039666764259504",
+        "canonicalId": "2135039666764259504",
+        "text": "GPT-Ada and other internal models represent a leap in AI capability.\n\nAI is unlocking scientific discovery and new kinds of invention. We want to work with companies and researchers across diverse industries to explore the possibilities and solve their most important problems.\n\nWe will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can.",
+        "createdAt": "2026-12-21T15:48:18.000Z",
+        "url": "https://x.com/gdb/status/2135039666764259504",
         "media": []
       }
     },
@@ -83,8 +83,8 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2134088590619791627",
-      "lastCheckedAt": "2026-12-21T06:30:05.300Z",
-      "lastSuccessAt": "2026-12-21T06:30:05.300Z",
+      "lastCheckedAt": "2026-12-21T15:59:24.147Z",
+      "lastSuccessAt": "2026-12-21T15:59:24.147Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 312,
       "latestObservedPost": {
@@ -109,22 +109,22 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2134547802000965656",
-      "lastCheckedAt": "2026-12-21T00:50:59.854Z",
-      "lastSuccessAt": "2026-12-21T00:50:59.854Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 205,
+      "sinceId": "2134982941071601977",
+      "lastCheckedAt": "2026-12-21T15:59:26.763Z",
+      "lastSuccessAt": "2026-12-21T15:59:26.763Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 206,
       "latestObservedPost": {
-        "id": "2134547802000965656",
-        "canonicalId": "2134547802000965656",
-        "text": "@DekwanTech @chefbrent Once you have your headless machine connected to Codex Cloud they should also show up as an option for your dot to connect to on that same computer where you created the Codex Cloud connection first",
-        "createdAt": "2026-12-20T07:13:48.000Z",
-        "url": "https://x.com/dkundel/status/2134547802000965656",
+        "id": "2134982941071601977",
+        "canonicalId": "2134982941071601977",
+        "text": "@techwithhannahm Wow much better than my current hack of having a wallpaper of my LinkedIn code 😄",
+        "createdAt": "2026-12-21T12:02:53.000Z",
+        "url": "https://x.com/dkundel/status/2134982941071601977",
         "media": []
       }
     }
   },
-  "lastRunStatus": "degraded-1-of-6-accounts",
+  "lastRunStatus": "degraded-4-of-6-accounts",
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
@@ -2108,7 +2108,15 @@
     "2134547802000965656": "f3354c975c2cc2bb6d11b1299ba84912847c91e699b3f687daa687df76924b6f",
     "2134599510777364765": "1d7ca50b18f286d7c5aa0391b02034867d268911f4f8c56ef4b47d143f0b3ea3",
     "2134669383285055912": "fe30213b3ed1e71ab7eb1806b9f2fe89964f2ddea11a3b5e9d49044abfee86f6",
-    "2134700180142424413": "e9b4ef31a8336b082bc575d68765d254e2acac7abb58bbd8ac04b0ca4d2336ac"
+    "2134700180142424413": "e9b4ef31a8336b082bc575d68765d254e2acac7abb58bbd8ac04b0ca4d2336ac",
+    "2134874877882703913": "4ffb321fc3c13c740c717a1c1ed5f38669242adcaec43b8b5153ebd43064eabe",
+    "2135018874408239401": "c9ad03c0b17c8c852770f3d1f7af1b9825a4704727e5f1dac9b963d9a5a1f067",
+    "2134862377690743031": "7c6459e49dc9830e1ae7b0cf6f9198f489b256d91e327d4d05a052ed24546e84",
+    "2134876213780885931": "1d598d4879cf582785463e3f175cd7887a7d0d27fcbdcac761d7686286260b20",
+    "2134914460645228552": "1eeed2ead87b9acc9f255866a6bbf3e441b34c662e6c51ad81b7cbc64d9ed88a",
+    "2134914688219857226": "9203d1c9c0f5fc044413c2ba3386f3eca4c35add8b06168b5f54af8ab06350c5",
+    "2135039666764259504": "faab81c6fbb892575fc35f3155a2e1ce042116bfb20debb6bf1f9f16165663df",
+    "2134982941071601977": "150ffa40b49aab089e13fc999196e031e8434ecd62524b2a3c51948285a866db"
   },
   "eventParserVersion": 5
 }
