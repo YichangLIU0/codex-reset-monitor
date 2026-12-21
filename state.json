@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2134458442261926340",
-      "lastCheckedAt": "2026-12-21T00:50:55.041Z",
-      "lastSuccessAt": "2026-12-21T00:50:55.041Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 521,
+      "sinceId": "2135116346262430156",
+      "lastCheckedAt": "2026-12-21T22:52:45.849Z",
+      "lastSuccessAt": "2026-12-21T22:52:45.849Z",
+      "lastRunStatus": "checked-5-posts",
+      "postsScanned": 526,
       "latestObservedPost": {
-        "id": "2134458442261926340",
-        "canonicalId": "2134458442261926340",
-        "text": "@chrisalbon 🤐",
-        "createdAt": "2026-12-20T01:18:43.000Z",
-        "url": "https://x.com/thsottiaux/status/2134458442261926340",
+        "id": "2135116346262430156",
+        "canonicalId": "2135116346262430156",
+        "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue &amp; Red.",
+        "createdAt": "2026-12-21T20:53:00.000Z",
+        "url": "https://x.com/thsottiaux/status/2135116346262430156",
         "media": []
       }
     },
@@ -32,9 +32,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2135018874408239401",
-      "lastCheckedAt": "2026-12-21T15:59:17.232Z",
-      "lastSuccessAt": "2026-12-21T15:59:17.232Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastCheckedAt": "2026-12-21T22:52:47.313Z",
+      "lastSuccessAt": "2026-12-21T22:52:47.313Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 89,
       "latestObservedPost": {
         "id": "2135018874408239401",
@@ -48,51 +48,67 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2135039666764259504",
-      "lastCheckedAt": "2026-12-21T15:59:20.091Z",
-      "lastSuccessAt": "2026-12-21T15:59:20.091Z",
-      "lastRunStatus": "checked-5-posts",
-      "postsScanned": 165,
+      "sinceId": "2135121554786975876",
+      "lastCheckedAt": "2026-12-21T22:52:50.798Z",
+      "lastSuccessAt": "2026-12-21T22:52:50.798Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 168,
       "latestObservedPost": {
-        "id": "2135039666764259504",
-        "canonicalId": "2135039666764259504",
-        "text": "GPT-Ada and other internal models represent a leap in AI capability.\n\nAI is unlocking scientific discovery and new kinds of invention. We want to work with companies and researchers across diverse industries to explore the possibilities and solve their most important problems.\n\nWe will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can.",
-        "createdAt": "2026-12-21T15:48:18.000Z",
-        "url": "https://x.com/gdb/status/2135039666764259504",
-        "media": []
+        "id": "2135121554786975876",
+        "canonicalId": "2135121554786975876",
+        "text": "we're working to create the best cyber models for not just finding bugs but for fixing them too.\n\ngpt-6.2 cyber (available in daybreak red) sets a new state-of-the-art for bug finding, including being a step function better at binary analysis (critical for analyzing and securing physical world devices).\n\nwe're also bringing new models to daybreak blue, including gpt-6 astra.",
+        "createdAt": "2026-12-21T21:13:41.000Z",
+        "url": "https://x.com/gdb/status/2135121554786975876",
+        "media": [
+          {
+            "mediaKey": "2135120558069288960",
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2135120558069288960/vid/avc1/3840x2160/-OX7DNlexu0i7CUD.mp4?tag=29",
+            "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2135120558069288960/img/kWWbSGMXTtz9EVHW.jpg",
+            "altText": null
+          }
+        ]
       }
     },
     "openai": {
       "username": "OpenAI",
       "userId": "4398626122",
-      "sinceId": "2134053666172940345",
-      "lastCheckedAt": "2026-12-21T00:50:57.352Z",
-      "lastSuccessAt": "2026-12-21T00:50:57.352Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 128,
+      "sinceId": "2135114767421653372",
+      "lastCheckedAt": "2026-12-21T22:52:52.902Z",
+      "lastSuccessAt": "2026-12-21T22:52:52.902Z",
+      "lastRunStatus": "checked-6-posts",
+      "postsScanned": 134,
       "latestObservedPost": {
-        "id": "2134053666172940345",
-        "canonicalId": "2134053666172940345",
-        "text": "Working with @Etched, our models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling in 28 hours, on their custom chip architecture, which was outside our training data.\n\nThese early results demonstrate how AI can accelerate development for new hardware and help improve the performance of the infrastructure used to run AI itself.\n\nhttps://t.co/ExPKZ017wQ",
-        "createdAt": "2026-12-18T22:30:17.000Z",
-        "url": "https://x.com/OpenAI/status/2134053666172940345",
-        "media": []
+        "id": "2135114767421653372",
+        "canonicalId": "2135114767421653372",
+        "text": "Scan → Patch → Test → Ship\n\nAttackers can analyze a firmware update the moment it goes live. Security teams can use GPT-6.2 Cyber through Daybreak Red and other models through Daybreak Blue to stay ahead of potential vulnerabilities before they’re released. https://t.co/FuM3QFwJVw",
+        "createdAt": "2026-12-21T20:46:43.000Z",
+        "url": "https://x.com/OpenAI/status/2135114767421653372",
+        "media": [
+          {
+            "mediaKey": "2135114646021644288",
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2135114646021644288/vid/avc1/3840x2160/LmGfUVJOpDPefy59.mp4?tag=29",
+            "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2135114646021644288/img/YVTzw-sAhbBBCp-E.jpg",
+            "altText": null
+          }
+        ]
       }
     },
     "openaidevs": {
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
-      "sinceId": "2134088590619791627",
-      "lastCheckedAt": "2026-12-21T15:59:24.147Z",
-      "lastSuccessAt": "2026-12-21T15:59:24.147Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 312,
+      "sinceId": "2135097340235219289",
+      "lastCheckedAt": "2026-12-21T22:52:55.442Z",
+      "lastSuccessAt": "2026-12-21T22:52:55.442Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 315,
       "latestObservedPost": {
-        "id": "2134088590619791627",
-        "canonicalId": "2134088590619791627",
-        "text": "@baseten @OpenAI 🤝",
-        "createdAt": "2026-12-19T00:49:04.000Z",
-        "url": "https://x.com/OpenAIDevs/status/2134088590619791627",
+        "id": "2135097340235219289",
+        "canonicalId": "2135097340235219289",
+        "text": "With GPT-6.3 Astra in Codex, @romainhuet shows how to improve software quality and performance, build interactive 3D scenes with persistent mode, and design polished UIs. \n\nHe also puts Astra’s native audio and video understanding to the test:",
+        "createdAt": "2026-12-21T19:37:28.000Z",
+        "url": "https://x.com/OpenAIDevs/status/2135097340235219289",
         "media": []
       }
     },
@@ -112,7 +128,7 @@
       "sinceId": "2134982941071601977",
       "lastCheckedAt": "2026-12-21T15:59:26.763Z",
       "lastSuccessAt": "2026-12-21T15:59:26.763Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 206,
       "latestObservedPost": {
         "id": "2134982941071601977",
@@ -124,7 +140,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-4-of-6-accounts",
+  "lastRunStatus": "degraded-5-of-6-accounts",
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
@@ -2116,7 +2132,24 @@
     "2134914460645228552": "1eeed2ead87b9acc9f255866a6bbf3e441b34c662e6c51ad81b7cbc64d9ed88a",
     "2134914688219857226": "9203d1c9c0f5fc044413c2ba3386f3eca4c35add8b06168b5f54af8ab06350c5",
     "2135039666764259504": "faab81c6fbb892575fc35f3155a2e1ce042116bfb20debb6bf1f9f16165663df",
-    "2134982941071601977": "150ffa40b49aab089e13fc999196e031e8434ecd62524b2a3c51948285a866db"
+    "2134982941071601977": "150ffa40b49aab089e13fc999196e031e8434ecd62524b2a3c51948285a866db",
+    "2134916389551132815": "784e05548d1d4d753119ca327095f3453231e39deb7c8fd003b45812ec753c4b",
+    "2134922280706945312": "e8dea19735ad659104d0d03f1d42e19f4c853bdce5e8d3ac3cf5f6bde465f4f8",
+    "2135089029066699053": "ff2c3c45cfc16268eeb96fde87069b9ddf061f015ed58563fa6d00543f520378",
+    "2135089206490013913": "2d40a358b59dbddd0b84c5c001a0598bb08ff767ef4c1b3494d30a37dc5c86db",
+    "2135116346262430156": "453f576a2d71ea6637b667023031e60da3d8c75ed35d234e4116d491467b35b0",
+    "2135078885977133080": "929f0c0fa884eb825d76230ed0da5a98221c72310b55897efdc8734f6104b4f3",
+    "2135084753930068110": "a838e3dc54c806eb20e0a8c10689a1cf50821caaed7d7eb75af32cd67c94746d",
+    "2135121554786975876": "58706392ab6b506ae529e32d4412687c38506fe85c4a8a81d615c843804b6cc4",
+    "2135014448427565210": "386f36fd40fc0c940dba1d28c74d043705ee3a3b9f24156418c76dd15bd8f5df",
+    "2135014462595944703": "bf9c43debe3c8889035403b88811d18f7facbb300763ee42301481e60ce5e174",
+    "2135014464370151864": "d86635ca2ba4b1594cd3208d978c9048085024d2b0b9e8034e0a12dbceacec7d",
+    "2135114759423078503": "02899a09ec81dbe4cde789c35755312e6fa30fbf5d2dec6c23a3d7be163a2945",
+    "2135114765362180551": "e41d4d3c1929d7d35219bb80dfeb362185d238b2683733bc211ed90fbb55e1e0",
+    "2135114767421653372": "6ea5f7e34407784251821465c22712905192f7a80f47966ac6ab5c923a3f9800",
+    "2135080508904329337": "969f1383da1284dee2cc2730162b69b6f82d8f5caddb30f624d79e4ff3ece2cb",
+    "2135080520795164912": "701b4d9a3248e3c8c853b6b7a58154f35ae8358c52199e55bf672da96406bce9",
+    "2135097340235219289": "6c14b23ac037ef78f98b61cc74be17faaa38afa245ec6185e31e3724ea33cb83"
   },
   "eventParserVersion": 5
 }

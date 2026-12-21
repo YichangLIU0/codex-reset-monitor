@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T15:59:26.777Z",
+  "updatedAt": "2026-12-21T22:52:57.965Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-21T15:59:26.763Z",
-    "lastSuccessAt": "2026-12-21T15:59:26.763Z",
-    "lastRunStatus": "degraded-4-of-6-accounts"
+    "lastCheckedAt": "2026-12-21T22:52:55.442Z",
+    "lastSuccessAt": "2026-12-21T22:52:55.442Z",
+    "lastRunStatus": "degraded-5-of-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2135039666764259504",
-    "text": "GPT-Ada and other internal models represent a leap in AI capability.\n\nAI is unlocking scientific discovery and new kinds of invention. We want to work with companies and researchers across diverse industries to explore the possibilities and solve their most important problems.\n\nWe will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can.",
-    "url": "https://x.com/gdb/status/2135039666764259504",
-    "postCreatedAt": "2026-12-21T15:48:18.000Z"
+    "id": "2135121554786975876",
+    "text": "we're working to create the best cyber models for not just finding bugs but for fixing them too.\n\ngpt-6.2 cyber (available in daybreak red) sets a new state-of-the-art for bug finding, including being a step function better at binary analysis (critical for analyzing and securing physical world devices).\n\nwe're also bringing new models to daybreak blue, including gpt-6 astra.",
+    "url": "https://x.com/gdb/status/2135121554786975876",
+    "postCreatedAt": "2026-12-21T21:13:41.000Z"
   },
   "latest": {
     "reset": {
