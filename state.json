@@ -14,26 +14,18 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2135188013458305415",
-      "lastCheckedAt": "2026-12-22T03:35:22.108Z",
-      "lastSuccessAt": "2026-12-22T03:35:22.108Z",
-      "lastRunStatus": "checked-3-posts",
-      "postsScanned": 529,
+      "sinceId": "2135269557887451298",
+      "lastCheckedAt": "2026-12-22T10:43:17.981Z",
+      "lastSuccessAt": "2026-12-22T10:43:17.981Z",
+      "lastRunStatus": "checked-11-posts",
+      "postsScanned": 540,
       "latestObservedPost": {
-        "id": "2135188013458305415",
-        "canonicalId": "2135188013458305415",
-        "text": "@DaxiaZ92304 @threejs @OpenAI @claudeai This guy is driving the second car https://t.co/jk3MPMkq0a",
-        "createdAt": "2026-12-22T01:37:46.000Z",
-        "url": "https://x.com/thsottiaux/status/2135188013458305415",
-        "media": [
-          {
-            "mediaKey": "2135187964691177472",
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HaG2JCQbYAAlH9Q.jpg?name=orig",
-            "previewImageUrl": null,
-            "altText": null
-          }
-        ]
+        "id": "2135269557887451298",
+        "canonicalId": "2135269557887451298",
+        "text": "@niodev_ Just you, you're special",
+        "createdAt": "2026-12-22T07:01:48.000Z",
+        "url": "https://x.com/thsottiaux/status/2135269557887451298",
+        "media": []
       }
     },
     "sama": {
@@ -59,7 +51,7 @@
       "sinceId": "2135164718453260372",
       "lastCheckedAt": "2026-12-22T03:35:25.827Z",
       "lastSuccessAt": "2026-12-22T03:35:25.827Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 169,
       "latestObservedPost": {
         "id": "2135164718453260372",
@@ -74,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135114767421653372",
-      "lastCheckedAt": "2026-12-22T03:35:26.517Z",
-      "lastSuccessAt": "2026-12-22T03:35:26.517Z",
+      "lastCheckedAt": "2026-12-22T10:43:24.056Z",
+      "lastSuccessAt": "2026-12-22T10:43:24.056Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 134,
       "latestObservedPost": {
@@ -101,7 +93,7 @@
       "sinceId": "2135097340235219289",
       "lastCheckedAt": "2026-12-22T03:35:28.430Z",
       "lastSuccessAt": "2026-12-22T03:35:28.430Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 315,
       "latestObservedPost": {
         "id": "2135097340235219289",
@@ -128,7 +120,7 @@
       "sinceId": "2135121631089758715",
       "lastCheckedAt": "2026-12-22T03:35:30.404Z",
       "lastSuccessAt": "2026-12-22T03:35:30.404Z",
-      "lastRunStatus": "checked-4-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 210,
       "latestObservedPost": {
         "id": "2135121631089758715",
@@ -140,7 +132,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-5-of-6-accounts",
+  "lastRunStatus": "degraded-2-of-6-accounts",
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
@@ -2157,7 +2149,18 @@
     "2135063419946754159": "61f024d64b252829a6b372eddcbef8600134729f3232974e6436bc1c58b18cc3",
     "2135097831035994235": "46ee234f3c45577737f9a468dc5700d8bcdef86e1531a00269c0039ea4eedea7",
     "2135112692432355467": "8695cf0fe049c3159b8f747db6adc59eb256f92b9a7b3507703e16cd4ebd15ee",
-    "2135121631089758715": "4eea360aabe252f4ebb79ece0780880a8d9de512b8bf2e52d2edce533171ffa4"
+    "2135121631089758715": "4eea360aabe252f4ebb79ece0780880a8d9de512b8bf2e52d2edce533171ffa4",
+    "2135243369303728155": "1f37c0a366a339eb389d11521505c17c2763ad842a818320aab4c6a163b95b0d",
+    "2135243751832363451": "2c7364c6a728be46853e5caffad57c5e695a38e2000bb6e7346a0450055f9010",
+    "2135243967897931967": "239ce5e8008bec62d125947ba4df56b2f61630b2889a2ca76ff8590860ba6fec",
+    "2135244121535287785": "7c5ce0b1a3702d82706461e9f39072d1bdb4df4665b1dacc12ed63e8b2a67f08",
+    "2135244540336316427": "653d00b75234c8803b2d792c2f6e159506887730640452edb9855a6e8002459e",
+    "2135262027052355874": "fff76683722936fc3749fc60e43f6ca04fb50b18511f03456a2e84a25bc9ad12",
+    "2135264206672781354": "a87041d10ebf5bd840e4d729d368be23572d0eb93e3243e7bef4c44ef56999f3",
+    "2135265881873690766": "6b7c8a13916ba843d051bf19ace7ac35d943c720c399d9e24d9f7bba18ad83c0",
+    "2135266551179694191": "0b69ee5e8194c3fffc34e0199b7e51cb88e739fca9bccd17d559775fd952c826",
+    "2135267190563590246": "e3c32ed56853b5ca376db4d7762e9b347b9d34d6f65079bded45798968b5e1aa",
+    "2135269557887451298": "c83fd1a1bbaed88f33f35a4f15d7a3be535e30850d2fb061f9e3e539f2d0f2bc"
   },
   "eventParserVersion": 5
 }
