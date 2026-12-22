@@ -17,7 +17,7 @@
       "sinceId": "2135269557887451298",
       "lastCheckedAt": "2026-12-22T17:41:50.922Z",
       "lastSuccessAt": "2026-12-22T17:41:50.922Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 540,
       "latestObservedPost": {
         "id": "2135269557887451298",
@@ -34,7 +34,7 @@
       "sinceId": "2135179055028662577",
       "lastCheckedAt": "2026-12-22T17:41:52.757Z",
       "lastSuccessAt": "2026-12-22T17:41:52.757Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 90,
       "latestObservedPost": {
         "id": "2135179055028662577",
@@ -48,17 +48,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2135277548028547262",
-      "lastCheckedAt": "2026-12-22T17:41:54.650Z",
-      "lastSuccessAt": "2026-12-22T17:41:54.650Z",
+      "sinceId": "2135442804109418978",
+      "lastCheckedAt": "2026-12-22T22:27:59.404Z",
+      "lastSuccessAt": "2026-12-22T22:27:59.404Z",
       "lastRunStatus": "checked-1-posts",
-      "postsScanned": 170,
+      "postsScanned": 171,
       "latestObservedPost": {
-        "id": "2135277548028547262",
-        "canonicalId": "2135277548028547262",
-        "text": "the tokens must flow",
-        "createdAt": "2026-12-22T07:33:33.000Z",
-        "url": "https://x.com/gdb/status/2135277548028547262",
+        "id": "2135442804109418978",
+        "canonicalId": "2135442804109418978",
+        "text": "gpt-6.2 cyber is very strong:",
+        "createdAt": "2026-12-22T18:30:13.000Z",
+        "url": "https://x.com/gdb/status/2135442804109418978",
         "media": []
       }
     },
@@ -68,7 +68,7 @@
       "sinceId": "2135114767421653372",
       "lastCheckedAt": "2026-12-22T17:41:55.217Z",
       "lastSuccessAt": "2026-12-22T17:41:55.217Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 134,
       "latestObservedPost": {
         "id": "2135114767421653372",
@@ -90,17 +90,17 @@
     "openaidevs": {
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
-      "sinceId": "2135097340235219289",
-      "lastCheckedAt": "2026-12-22T03:35:28.430Z",
-      "lastSuccessAt": "2026-12-22T03:35:28.430Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 315,
+      "sinceId": "2135458763918180446",
+      "lastCheckedAt": "2026-12-22T22:28:04.210Z",
+      "lastSuccessAt": "2026-12-22T22:28:04.210Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 317,
       "latestObservedPost": {
-        "id": "2135097340235219289",
-        "canonicalId": "2135097340235219289",
-        "text": "With GPT-6.3 Astra in Codex, @romainhuet shows how to improve software quality and performance, build interactive 3D scenes with persistent mode, and design polished UIs. \n\nHe also puts Astra’s native audio and video understanding to the test:",
-        "createdAt": "2026-12-21T19:37:28.000Z",
-        "url": "https://x.com/OpenAIDevs/status/2135097340235219289",
+        "id": "2135458763918180446",
+        "canonicalId": "2135458763918180446",
+        "text": "@OdinLovis @montakaoh @TokenGremlin @_willdecker @alexyz @simonxxoo @ring_hyacinth @gofelixpy @pallavmac @talkaboutdesign @Maticated @mansfieldrv6 Explore all the community submissions:\n\nhttps://t.co/Y6FUui5pEc",
+        "createdAt": "2026-12-22T19:33:38.000Z",
+        "url": "https://x.com/OpenAIDevs/status/2135458763918180446",
         "media": []
       }
     },
@@ -117,22 +117,22 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2135423234308735164",
-      "lastCheckedAt": "2026-12-22T17:41:58.996Z",
-      "lastSuccessAt": "2026-12-22T17:41:58.996Z",
-      "lastRunStatus": "checked-3-posts",
-      "postsScanned": 213,
+      "sinceId": "2135450179859800395",
+      "lastCheckedAt": "2026-12-22T22:28:07.785Z",
+      "lastSuccessAt": "2026-12-22T22:28:07.785Z",
+      "lastRunStatus": "checked-4-posts",
+      "postsScanned": 217,
       "latestObservedPost": {
-        "id": "2135423234308735164",
-        "canonicalId": "2135423234308735164",
-        "text": "@techwithhannahm If you say so 🫡",
-        "createdAt": "2026-12-22T17:12:27.000Z",
-        "url": "https://x.com/dkundel/status/2135423234308735164",
+        "id": "2135450179859800395",
+        "canonicalId": "2135450179859800395",
+        "text": "@simpsoka Definitely some growth PM work here 🤣",
+        "createdAt": "2026-12-22T18:59:32.000Z",
+        "url": "https://x.com/dkundel/status/2135450179859800395",
         "media": []
       }
     }
   },
-  "lastRunStatus": "degraded-5-of-6-accounts",
+  "lastRunStatus": "degraded-3-of-6-accounts",
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
@@ -2165,7 +2165,14 @@
     "2135277548028547262": "d91c178a39c7f70f48ef5810be3d704c06b88d8956a1df32b96b96019b063f80",
     "2135272726667649513": "0abf3b83cf63ee8a6ba35c61354d600a67744ca819bff78127d995e90db270f5",
     "2135413034801570043": "ec7c5c4ca63c578550e8dcb162589152c32c5c7a5547c256ac4d9076fa2f4e39",
-    "2135423234308735164": "80071b204582c977ddc7296b3a031d39dc663f628c45df89406768c26ac98acf"
+    "2135423234308735164": "80071b204582c977ddc7296b3a031d39dc663f628c45df89406768c26ac98acf",
+    "2135442804109418978": "d9832a83134f858cfb0a4d10dbdc2c9d4ec9c426309be09ff2b68f9ff7841286",
+    "2135458705038876916": "046bebd332e2dd4453d73040c29f37f03ac32d97031f76fd6cf4a3e1e6a3c495",
+    "2135458763918180446": "ce15a01fe145baa48a747728fcfcd29c018ac0850e95514e036bd258d17495dd",
+    "2135432788740354262": "e1530dccefa679f1c59eff5d4faf6ca5dacd9d4fcd02cd35b961d313be51f214",
+    "2135436235849994550": "ca020c359fc87eb1d914ff8e45c08e20852c5c3e1cff574f481d36df2111d85d",
+    "2135439763167388082": "9da14267013cb5e41094a18ad1c54111e01aa00bfffdeb0f4e8f3a98a4a55cdb",
+    "2135450179859800395": "3fffa42743956edcd585ae5bc93c66787f500ed72c8f93b7bcdece7ca7748568"
   },
   "eventParserVersion": 5
 }
