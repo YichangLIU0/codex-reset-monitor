@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T22:52:57.965Z",
+  "updatedAt": "2026-12-22T03:35:30.413Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-21T22:52:55.442Z",
-    "lastSuccessAt": "2026-12-21T22:52:55.442Z",
+    "lastCheckedAt": "2026-12-22T03:35:30.404Z",
+    "lastSuccessAt": "2026-12-22T03:35:30.404Z",
     "lastRunStatus": "degraded-5-of-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2135121554786975876",
-    "text": "we're working to create the best cyber models for not just finding bugs but for fixing them too.\n\ngpt-6.2 cyber (available in daybreak red) sets a new state-of-the-art for bug finding, including being a step function better at binary analysis (critical for analyzing and securing physical world devices).\n\nwe're also bringing new models to daybreak blue, including gpt-6 astra.",
-    "url": "https://x.com/gdb/status/2135121554786975876",
-    "postCreatedAt": "2026-12-21T21:13:41.000Z"
+    "id": "2135188013458305415",
+    "text": "@DaxiaZ92304 @threejs @OpenAI @claudeai This guy is driving the second car https://t.co/jk3MPMkq0a",
+    "url": "https://x.com/thsottiaux/status/2135188013458305415",
+    "postCreatedAt": "2026-12-22T01:37:46.000Z"
   },
   "latest": {
     "reset": {

@@ -14,18 +14,26 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2135116346262430156",
-      "lastCheckedAt": "2026-12-21T22:52:45.849Z",
-      "lastSuccessAt": "2026-12-21T22:52:45.849Z",
-      "lastRunStatus": "checked-5-posts",
-      "postsScanned": 526,
+      "sinceId": "2135188013458305415",
+      "lastCheckedAt": "2026-12-22T03:35:22.108Z",
+      "lastSuccessAt": "2026-12-22T03:35:22.108Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 529,
       "latestObservedPost": {
-        "id": "2135116346262430156",
-        "canonicalId": "2135116346262430156",
-        "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue &amp; Red.",
-        "createdAt": "2026-12-21T20:53:00.000Z",
-        "url": "https://x.com/thsottiaux/status/2135116346262430156",
-        "media": []
+        "id": "2135188013458305415",
+        "canonicalId": "2135188013458305415",
+        "text": "@DaxiaZ92304 @threejs @OpenAI @claudeai This guy is driving the second car https://t.co/jk3MPMkq0a",
+        "createdAt": "2026-12-22T01:37:46.000Z",
+        "url": "https://x.com/thsottiaux/status/2135188013458305415",
+        "media": [
+          {
+            "mediaKey": "2135187964691177472",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaG2JCQbYAAlH9Q.jpg?name=orig",
+            "previewImageUrl": null,
+            "altText": null
+          }
+        ]
       }
     },
     "sama": {
@@ -34,7 +42,7 @@
       "sinceId": "2135018874408239401",
       "lastCheckedAt": "2026-12-21T22:52:47.313Z",
       "lastSuccessAt": "2026-12-21T22:52:47.313Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 89,
       "latestObservedPost": {
         "id": "2135018874408239401",
@@ -48,35 +56,27 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2135121554786975876",
-      "lastCheckedAt": "2026-12-21T22:52:50.798Z",
-      "lastSuccessAt": "2026-12-21T22:52:50.798Z",
-      "lastRunStatus": "checked-3-posts",
-      "postsScanned": 168,
+      "sinceId": "2135164718453260372",
+      "lastCheckedAt": "2026-12-22T03:35:25.827Z",
+      "lastSuccessAt": "2026-12-22T03:35:25.827Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 169,
       "latestObservedPost": {
-        "id": "2135121554786975876",
-        "canonicalId": "2135121554786975876",
-        "text": "we're working to create the best cyber models for not just finding bugs but for fixing them too.\n\ngpt-6.2 cyber (available in daybreak red) sets a new state-of-the-art for bug finding, including being a step function better at binary analysis (critical for analyzing and securing physical world devices).\n\nwe're also bringing new models to daybreak blue, including gpt-6 astra.",
-        "createdAt": "2026-12-21T21:13:41.000Z",
-        "url": "https://x.com/gdb/status/2135121554786975876",
-        "media": [
-          {
-            "mediaKey": "2135120558069288960",
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2135120558069288960/vid/avc1/3840x2160/-OX7DNlexu0i7CUD.mp4?tag=29",
-            "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2135120558069288960/img/kWWbSGMXTtz9EVHW.jpg",
-            "altText": null
-          }
-        ]
+        "id": "2135164718453260372",
+        "canonicalId": "2135164718453260372",
+        "text": "ai empowers you",
+        "createdAt": "2026-12-22T00:05:12.000Z",
+        "url": "https://x.com/gdb/status/2135164718453260372",
+        "media": []
       }
     },
     "openai": {
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135114767421653372",
-      "lastCheckedAt": "2026-12-21T22:52:52.902Z",
-      "lastSuccessAt": "2026-12-21T22:52:52.902Z",
-      "lastRunStatus": "checked-6-posts",
+      "lastCheckedAt": "2026-12-22T03:35:26.517Z",
+      "lastSuccessAt": "2026-12-22T03:35:26.517Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 134,
       "latestObservedPost": {
         "id": "2135114767421653372",
@@ -99,9 +99,9 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2135097340235219289",
-      "lastCheckedAt": "2026-12-21T22:52:55.442Z",
-      "lastSuccessAt": "2026-12-21T22:52:55.442Z",
-      "lastRunStatus": "checked-3-posts",
+      "lastCheckedAt": "2026-12-22T03:35:28.430Z",
+      "lastSuccessAt": "2026-12-22T03:35:28.430Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 315,
       "latestObservedPost": {
         "id": "2135097340235219289",
@@ -125,17 +125,17 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2134982941071601977",
-      "lastCheckedAt": "2026-12-21T15:59:26.763Z",
-      "lastSuccessAt": "2026-12-21T15:59:26.763Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 206,
+      "sinceId": "2135121631089758715",
+      "lastCheckedAt": "2026-12-22T03:35:30.404Z",
+      "lastSuccessAt": "2026-12-22T03:35:30.404Z",
+      "lastRunStatus": "checked-4-posts",
+      "postsScanned": 210,
       "latestObservedPost": {
-        "id": "2134982941071601977",
-        "canonicalId": "2134982941071601977",
-        "text": "@techwithhannahm Wow much better than my current hack of having a wallpaper of my LinkedIn code 😄",
-        "createdAt": "2026-12-21T12:02:53.000Z",
-        "url": "https://x.com/dkundel/status/2134982941071601977",
+        "id": "2135121631089758715",
+        "canonicalId": "2135121631089758715",
+        "text": "@theo Congrats!",
+        "createdAt": "2026-12-21T21:14:00.000Z",
+        "url": "https://x.com/dkundel/status/2135121631089758715",
         "media": []
       }
     }
@@ -2149,7 +2149,15 @@
     "2135114767421653372": "6ea5f7e34407784251821465c22712905192f7a80f47966ac6ab5c923a3f9800",
     "2135080508904329337": "969f1383da1284dee2cc2730162b69b6f82d8f5caddb30f624d79e4ff3ece2cb",
     "2135080520795164912": "701b4d9a3248e3c8c853b6b7a58154f35ae8358c52199e55bf672da96406bce9",
-    "2135097340235219289": "6c14b23ac037ef78f98b61cc74be17faaa38afa245ec6185e31e3724ea33cb83"
+    "2135097340235219289": "6c14b23ac037ef78f98b61cc74be17faaa38afa245ec6185e31e3724ea33cb83",
+    "2135185860178116978": "734f5e5167cb8f0ac5e50ae03c13dc0490df05d9a1f4be506893abe69b79c110",
+    "2135186553198805012": "512ae1e9f1138e00ed6a3b6f15493a1d47b4ed2609a0eaf21cf096bced0b1aef",
+    "2135188013458305415": "65526cf0c91a8dd346e30ed02955b8d4c1745a772e21d0c63fb02a9f796f3f58",
+    "2135164718453260372": "28635c9ca4b85fae63634c30fcc578905018b3dfda75af107f453ed1dca8ee99",
+    "2135063419946754159": "61f024d64b252829a6b372eddcbef8600134729f3232974e6436bc1c58b18cc3",
+    "2135097831035994235": "46ee234f3c45577737f9a468dc5700d8bcdef86e1531a00269c0039ea4eedea7",
+    "2135112692432355467": "8695cf0fe049c3159b8f747db6adc59eb256f92b9a7b3507703e16cd4ebd15ee",
+    "2135121631089758715": "4eea360aabe252f4ebb79ece0780880a8d9de512b8bf2e52d2edce533171ffa4"
   },
   "eventParserVersion": 5
 }
