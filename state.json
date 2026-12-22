@@ -15,9 +15,9 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2135269557887451298",
-      "lastCheckedAt": "2026-12-22T10:43:17.981Z",
-      "lastSuccessAt": "2026-12-22T10:43:17.981Z",
-      "lastRunStatus": "checked-11-posts",
+      "lastCheckedAt": "2026-12-22T17:41:50.922Z",
+      "lastSuccessAt": "2026-12-22T17:41:50.922Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 540,
       "latestObservedPost": {
         "id": "2135269557887451298",
@@ -31,34 +31,34 @@
     "sama": {
       "username": "sama",
       "userId": "1605",
-      "sinceId": "2135018874408239401",
-      "lastCheckedAt": "2026-12-21T22:52:47.313Z",
-      "lastSuccessAt": "2026-12-21T22:52:47.313Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 89,
+      "sinceId": "2135179055028662577",
+      "lastCheckedAt": "2026-12-22T17:41:52.757Z",
+      "lastSuccessAt": "2026-12-22T17:41:52.757Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 90,
       "latestObservedPost": {
-        "id": "2135018874408239401",
-        "canonicalId": "2135018874408239401",
-        "text": "A very, very capable new model.\n\nWe want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention.\n\nWe will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can.\n\nThe future should be awesome, and broadly distributed.",
-        "createdAt": "2026-12-21T14:25:41.000Z",
-        "url": "https://x.com/sama/status/2135018874408239401",
+        "id": "2135179055028662577",
+        "canonicalId": "2135179055028662577",
+        "text": "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that:",
+        "createdAt": "2026-12-22T01:02:11.000Z",
+        "url": "https://x.com/sama/status/2135179055028662577",
         "media": []
       }
     },
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2135164718453260372",
-      "lastCheckedAt": "2026-12-22T03:35:25.827Z",
-      "lastSuccessAt": "2026-12-22T03:35:25.827Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 169,
+      "sinceId": "2135277548028547262",
+      "lastCheckedAt": "2026-12-22T17:41:54.650Z",
+      "lastSuccessAt": "2026-12-22T17:41:54.650Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 170,
       "latestObservedPost": {
-        "id": "2135164718453260372",
-        "canonicalId": "2135164718453260372",
-        "text": "ai empowers you",
-        "createdAt": "2026-12-22T00:05:12.000Z",
-        "url": "https://x.com/gdb/status/2135164718453260372",
+        "id": "2135277548028547262",
+        "canonicalId": "2135277548028547262",
+        "text": "the tokens must flow",
+        "createdAt": "2026-12-22T07:33:33.000Z",
+        "url": "https://x.com/gdb/status/2135277548028547262",
         "media": []
       }
     },
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135114767421653372",
-      "lastCheckedAt": "2026-12-22T10:43:24.056Z",
-      "lastSuccessAt": "2026-12-22T10:43:24.056Z",
+      "lastCheckedAt": "2026-12-22T17:41:55.217Z",
+      "lastSuccessAt": "2026-12-22T17:41:55.217Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 134,
       "latestObservedPost": {
@@ -117,22 +117,22 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2135121631089758715",
-      "lastCheckedAt": "2026-12-22T03:35:30.404Z",
-      "lastSuccessAt": "2026-12-22T03:35:30.404Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 210,
+      "sinceId": "2135423234308735164",
+      "lastCheckedAt": "2026-12-22T17:41:58.996Z",
+      "lastSuccessAt": "2026-12-22T17:41:58.996Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 213,
       "latestObservedPost": {
-        "id": "2135121631089758715",
-        "canonicalId": "2135121631089758715",
-        "text": "@theo Congrats!",
-        "createdAt": "2026-12-21T21:14:00.000Z",
-        "url": "https://x.com/dkundel/status/2135121631089758715",
+        "id": "2135423234308735164",
+        "canonicalId": "2135423234308735164",
+        "text": "@techwithhannahm If you say so 🫡",
+        "createdAt": "2026-12-22T17:12:27.000Z",
+        "url": "https://x.com/dkundel/status/2135423234308735164",
         "media": []
       }
     }
   },
-  "lastRunStatus": "degraded-2-of-6-accounts",
+  "lastRunStatus": "degraded-5-of-6-accounts",
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
@@ -2160,7 +2160,12 @@
     "2135265881873690766": "6b7c8a13916ba843d051bf19ace7ac35d943c720c399d9e24d9f7bba18ad83c0",
     "2135266551179694191": "0b69ee5e8194c3fffc34e0199b7e51cb88e739fca9bccd17d559775fd952c826",
     "2135267190563590246": "e3c32ed56853b5ca376db4d7762e9b347b9d34d6f65079bded45798968b5e1aa",
-    "2135269557887451298": "c83fd1a1bbaed88f33f35a4f15d7a3be535e30850d2fb061f9e3e539f2d0f2bc"
+    "2135269557887451298": "c83fd1a1bbaed88f33f35a4f15d7a3be535e30850d2fb061f9e3e539f2d0f2bc",
+    "2135179055028662577": "d0af6505fb3da4d189d870d7d144de813acc93d8f44be4f8b69eda50229546e7",
+    "2135277548028547262": "d91c178a39c7f70f48ef5810be3d704c06b88d8956a1df32b96b96019b063f80",
+    "2135272726667649513": "0abf3b83cf63ee8a6ba35c61354d600a67744ca819bff78127d995e90db270f5",
+    "2135413034801570043": "ec7c5c4ca63c578550e8dcb162589152c32c5c7a5547c256ac4d9076fa2f4e39",
+    "2135423234308735164": "80071b204582c977ddc7296b3a031d39dc663f628c45df89406768c26ac98acf"
   },
   "eventParserVersion": 5
 }
