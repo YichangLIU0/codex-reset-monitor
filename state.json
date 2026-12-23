@@ -14,26 +14,34 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2135459661264621631",
-      "lastCheckedAt": "2026-12-23T02:44:01.653Z",
-      "lastSuccessAt": "2026-12-23T02:44:01.653Z",
-      "lastRunStatus": "checked-1-posts",
-      "postsScanned": 541,
+      "sinceId": "2135615064686363040",
+      "lastCheckedAt": "2026-12-23T09:09:23.496Z",
+      "lastSuccessAt": "2026-12-23T09:09:23.496Z",
+      "lastRunStatus": "checked-4-posts",
+      "postsScanned": 545,
       "latestObservedPost": {
-        "id": "2135459661264621631",
-        "canonicalId": "2135459661264621631",
-        "text": "@TimJayas You're special too",
-        "createdAt": "2026-12-22T19:37:12.000Z",
-        "url": "https://x.com/thsottiaux/status/2135459661264621631",
-        "media": []
+        "id": "2135615064686363040",
+        "canonicalId": "2135615064686363040",
+        "text": "@lucas_builds https://t.co/0EnggJ1HZH",
+        "createdAt": "2026-12-23T05:54:43.000Z",
+        "url": "https://x.com/thsottiaux/status/2135615064686363040",
+        "media": [
+          {
+            "mediaKey": "2135615019538903040",
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HaM6i5ia8AAwxxN.png?name=orig",
+            "previewImageUrl": null,
+            "altText": null
+          }
+        ]
       }
     },
     "sama": {
       "username": "sama",
       "userId": "1605",
       "sinceId": "2135179055028662577",
-      "lastCheckedAt": "2026-12-23T02:44:03.146Z",
-      "lastSuccessAt": "2026-12-23T02:44:03.146Z",
+      "lastCheckedAt": "2026-12-23T09:09:24.155Z",
+      "lastSuccessAt": "2026-12-23T09:09:24.155Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 90,
       "latestObservedPost": {
@@ -48,40 +56,40 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2135442804109418978",
-      "lastCheckedAt": "2026-12-22T22:27:59.404Z",
-      "lastSuccessAt": "2026-12-22T22:27:59.404Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 171,
+      "sinceId": "2135636807824126178",
+      "lastCheckedAt": "2026-12-23T09:09:25.679Z",
+      "lastSuccessAt": "2026-12-23T09:09:25.679Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 174,
       "latestObservedPost": {
-        "id": "2135442804109418978",
-        "canonicalId": "2135442804109418978",
-        "text": "gpt-6.2 cyber is very strong:",
-        "createdAt": "2026-12-22T18:30:13.000Z",
-        "url": "https://x.com/gdb/status/2135442804109418978",
+        "id": "2135636807824126178",
+        "canonicalId": "2135636807824126178",
+        "text": "how we've been building out our safety case process for every workload in our research environment:",
+        "createdAt": "2026-12-23T07:21:07.000Z",
+        "url": "https://x.com/gdb/status/2135636807824126178",
         "media": []
       }
     },
     "openai": {
       "username": "OpenAI",
       "userId": "4398626122",
-      "sinceId": "2135114767421653372",
-      "lastCheckedAt": "2026-12-22T17:41:55.217Z",
-      "lastSuccessAt": "2026-12-22T17:41:55.217Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 134,
+      "sinceId": "2135496525019255147",
+      "lastCheckedAt": "2026-12-23T09:09:26.718Z",
+      "lastSuccessAt": "2026-12-23T09:09:26.718Z",
+      "lastRunStatus": "checked-7-posts",
+      "postsScanned": 141,
       "latestObservedPost": {
-        "id": "2135114767421653372",
-        "canonicalId": "2135114767421653372",
-        "text": "Scan → Patch → Test → Ship\n\nAttackers can analyze a firmware update the moment it goes live. Security teams can use GPT-6.2 Cyber through Daybreak Red and other models through Daybreak Blue to stay ahead of potential vulnerabilities before they’re released. https://t.co/FuM3QFwJVw",
-        "createdAt": "2026-12-21T20:46:43.000Z",
-        "url": "https://x.com/OpenAI/status/2135114767421653372",
+        "id": "2135496525019255147",
+        "canonicalId": "2135496525019255147",
+        "text": "How would a ferret jump in a spacesuit? How would bubbles swim?\n\nWe used GPT-Ada to turn concept art into 3D characters and fine-tune how they move.\n\nWe’re opening the first round of OpenAI Voyager, our early access program, to studios to register their interest: https://t.co/WocPMlEQZe",
+        "createdAt": "2026-12-22T22:03:41.000Z",
+        "url": "https://x.com/OpenAI/status/2135496525019255147",
         "media": [
           {
-            "mediaKey": "2135114646021644288",
+            "mediaKey": "2135496494019190784",
             "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2135114646021644288/vid/avc1/3840x2160/LmGfUVJOpDPefy59.mp4?tag=29",
-            "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2135114646021644288/img/YVTzw-sAhbBBCp-E.jpg",
+            "url": "https://video.twimg.com/amplify_video/2135496494019190784/vid/avc1/1600x900/LMw6rcodDJniEko8.mp4?tag=29",
+            "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2135496494019190784/img/mXVawsxUMNO5fWzB.jpg",
             "altText": null
           }
         ]
@@ -91,9 +99,9 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2135458763918180446",
-      "lastCheckedAt": "2026-12-22T22:28:04.210Z",
-      "lastSuccessAt": "2026-12-22T22:28:04.210Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-23T09:09:27.936Z",
+      "lastSuccessAt": "2026-12-23T09:09:27.936Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 317,
       "latestObservedPost": {
         "id": "2135458763918180446",
@@ -117,22 +125,22 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2135450179859800395",
-      "lastCheckedAt": "2026-12-22T22:28:07.785Z",
-      "lastSuccessAt": "2026-12-22T22:28:07.785Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 217,
+      "sinceId": "2135650220503666876",
+      "lastCheckedAt": "2026-12-23T09:09:29.286Z",
+      "lastSuccessAt": "2026-12-23T09:09:29.286Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 218,
       "latestObservedPost": {
-        "id": "2135450179859800395",
-        "canonicalId": "2135450179859800395",
-        "text": "@simpsoka Definitely some growth PM work here 🤣",
-        "createdAt": "2026-12-22T18:59:32.000Z",
-        "url": "https://x.com/dkundel/status/2135450179859800395",
+        "id": "2135650220503666876",
+        "canonicalId": "2135650220503666876",
+        "text": "I'm excited for all the new ways we will stretch existing technology! This is a cool example",
+        "createdAt": "2026-12-23T08:14:25.000Z",
+        "url": "https://x.com/dkundel/status/2135650220503666876",
         "media": []
       }
     }
   },
-  "lastRunStatus": "degraded-2-of-6-accounts",
+  "lastRunStatus": "checked-6-accounts",
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
@@ -2173,7 +2181,22 @@
     "2135436235849994550": "ca020c359fc87eb1d914ff8e45c08e20852c5c3e1cff574f481d36df2111d85d",
     "2135439763167388082": "9da14267013cb5e41094a18ad1c54111e01aa00bfffdeb0f4e8f3a98a4a55cdb",
     "2135450179859800395": "3fffa42743956edcd585ae5bc93c66787f500ed72c8f93b7bcdece7ca7748568",
-    "2135459661264621631": "bd269e0c738d527e5ca7e910cdfa805318375078b4918b153cd6c47aa20d8333"
+    "2135459661264621631": "bd269e0c738d527e5ca7e910cdfa805318375078b4918b153cd6c47aa20d8333",
+    "2135597714704670741": "891138e17d6ca311a0f948309ba41e237b1b00ada81442d5142f8a1dab4ae203",
+    "2135597804961857644": "ef69fd3c804e836dcc5f2a7350d2fa187df8baa9481d00ea4463bdf12c5bbf7a",
+    "2135613618087690659": "dcac7efe7b91fa901114fbdaa93f0a28d896b6a1165435826465d929f0b663cb",
+    "2135615064686363040": "ce22140d54689442bc071c5b7cf93d14c150e354821edf8804349c427260391f",
+    "2135517108444488034": "c790186e8ea56003472732e2e8fa312ed831dd65fd0700b794d8624a040dc0be",
+    "2135635288143909067": "4261dbfe1854c3c4436856299c7f3829e9606f4fe71fad287a1eabc26d067744",
+    "2135636807824126178": "d60653dc79307a170ba00dd51e982bb29173511a3c77a20540abb201415ac414",
+    "2135455971493441626": "84ace39deda60da8b4376c3273e10a7b8c4d0162ed75dec850b3136153d42578",
+    "2135466129850249397": "7e74f9303b6d17a0c3a014f7162949681622365165a1cb82053580807bb8b941",
+    "2135466171248025862": "916a3e67c4a728051f03374731da6cf2e4d320ff8667776fef9a12a13695baa0",
+    "2135466216458469736": "7f64757bdc6eff7081303f16e190daf9c839f2e43f30bf0ad7175c4abc32fd76",
+    "2135495906405532006": "a0f1f0e5588608ec8a813819a320af7721d65bf1f7bf0aafc91676d25d07b9fe",
+    "2135496491523535063": "d180b2452a0b1c859e67af5284608ddc7a6b7fe98769d2df33f8e9f978e88540",
+    "2135496525019255147": "798f829b1ef856cf0ba39a5cf7fc5972a6126959a82bdfdf52a38da96e2532b9",
+    "2135650220503666876": "22586bfaaad247d9d6ef62903efd49609b1ace9ade1dba8bc0660de932a611be"
   },
   "eventParserVersion": 5
 }

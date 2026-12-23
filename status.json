@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T02:44:12.505Z",
+  "updatedAt": "2026-12-23T09:09:29.292Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-23T02:44:03.146Z",
-    "lastSuccessAt": "2026-12-23T02:44:03.146Z",
-    "lastRunStatus": "degraded-2-of-6-accounts"
+    "lastCheckedAt": "2026-12-23T09:09:29.286Z",
+    "lastSuccessAt": "2026-12-23T09:09:29.286Z",
+    "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2135459661264621631",
-    "text": "@TimJayas You're special too",
-    "url": "https://x.com/thsottiaux/status/2135459661264621631",
-    "postCreatedAt": "2026-12-22T19:37:12.000Z"
+    "id": "2135650220503666876",
+    "text": "I'm excited for all the new ways we will stretch existing technology! This is a cool example",
+    "url": "https://x.com/dkundel/status/2135650220503666876",
+    "postCreatedAt": "2026-12-23T08:14:25.000Z"
   },
   "latest": {
     "reset": {
