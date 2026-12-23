@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2135269557887451298",
-      "lastCheckedAt": "2026-12-22T17:41:50.922Z",
-      "lastSuccessAt": "2026-12-22T17:41:50.922Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 540,
+      "sinceId": "2135459661264621631",
+      "lastCheckedAt": "2026-12-23T02:44:01.653Z",
+      "lastSuccessAt": "2026-12-23T02:44:01.653Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 541,
       "latestObservedPost": {
-        "id": "2135269557887451298",
-        "canonicalId": "2135269557887451298",
-        "text": "@niodev_ Just you, you're special",
-        "createdAt": "2026-12-22T07:01:48.000Z",
-        "url": "https://x.com/thsottiaux/status/2135269557887451298",
+        "id": "2135459661264621631",
+        "canonicalId": "2135459661264621631",
+        "text": "@TimJayas You're special too",
+        "createdAt": "2026-12-22T19:37:12.000Z",
+        "url": "https://x.com/thsottiaux/status/2135459661264621631",
         "media": []
       }
     },
@@ -32,9 +32,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2135179055028662577",
-      "lastCheckedAt": "2026-12-22T17:41:52.757Z",
-      "lastSuccessAt": "2026-12-22T17:41:52.757Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-23T02:44:03.146Z",
+      "lastSuccessAt": "2026-12-23T02:44:03.146Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 90,
       "latestObservedPost": {
         "id": "2135179055028662577",
@@ -51,7 +51,7 @@
       "sinceId": "2135442804109418978",
       "lastCheckedAt": "2026-12-22T22:27:59.404Z",
       "lastSuccessAt": "2026-12-22T22:27:59.404Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 171,
       "latestObservedPost": {
         "id": "2135442804109418978",
@@ -93,7 +93,7 @@
       "sinceId": "2135458763918180446",
       "lastCheckedAt": "2026-12-22T22:28:04.210Z",
       "lastSuccessAt": "2026-12-22T22:28:04.210Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 317,
       "latestObservedPost": {
         "id": "2135458763918180446",
@@ -120,7 +120,7 @@
       "sinceId": "2135450179859800395",
       "lastCheckedAt": "2026-12-22T22:28:07.785Z",
       "lastSuccessAt": "2026-12-22T22:28:07.785Z",
-      "lastRunStatus": "checked-4-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 217,
       "latestObservedPost": {
         "id": "2135450179859800395",
@@ -132,7 +132,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-3-of-6-accounts",
+  "lastRunStatus": "degraded-2-of-6-accounts",
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
@@ -2172,7 +2172,8 @@
     "2135432788740354262": "e1530dccefa679f1c59eff5d4faf6ca5dacd9d4fcd02cd35b961d313be51f214",
     "2135436235849994550": "ca020c359fc87eb1d914ff8e45c08e20852c5c3e1cff574f481d36df2111d85d",
     "2135439763167388082": "9da14267013cb5e41094a18ad1c54111e01aa00bfffdeb0f4e8f3a98a4a55cdb",
-    "2135450179859800395": "3fffa42743956edcd585ae5bc93c66787f500ed72c8f93b7bcdece7ca7748568"
+    "2135450179859800395": "3fffa42743956edcd585ae5bc93c66787f500ed72c8f93b7bcdece7ca7748568",
+    "2135459661264621631": "bd269e0c738d527e5ca7e910cdfa805318375078b4918b153cd6c47aa20d8333"
   },
   "eventParserVersion": 5
 }
