@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T16:32:48.408Z",
+  "updatedAt": "2026-12-23T21:29:16.805Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-23T16:32:48.398Z",
-    "lastSuccessAt": "2026-12-23T16:32:48.398Z",
-    "lastRunStatus": "checked-6-accounts"
+    "lastCheckedAt": "2026-12-23T21:29:16.797Z",
+    "lastSuccessAt": "2026-12-23T21:29:16.797Z",
+    "lastRunStatus": "degraded-2-of-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2135650220503666876",
-    "text": "I'm excited for all the new ways we will stretch existing technology! This is a cool example",
-    "url": "https://x.com/dkundel/status/2135650220503666876",
-    "postCreatedAt": "2026-12-23T08:14:25.000Z"
+    "id": "2135793251282260248",
+    "text": "There may be a few seconds of your film you’d happily spend a month on. Those few seconds may be why you wanted to make it.\n\nWe want artists to be able to ask for help with the work surrounding those moments and still make every frame by hand if they choose.\n\nAs we continue this research, we want to understand how these capabilities can help individual artists and small teams take on projects that were previously beyond their reach, and give artists more freedom to experiment throughout production.",
+    "url": "https://x.com/OpenAI/status/2135793251282260248",
+    "postCreatedAt": "2026-12-23T17:42:46.000Z"
   },
   "latest": {
     "reset": {

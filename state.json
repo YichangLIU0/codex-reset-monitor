@@ -17,7 +17,7 @@
       "sinceId": "2135615064686363040",
       "lastCheckedAt": "2026-12-23T16:32:36.588Z",
       "lastSuccessAt": "2026-12-23T16:32:36.588Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 545,
       "latestObservedPost": {
         "id": "2135615064686363040",
@@ -42,7 +42,7 @@
       "sinceId": "2135179055028662577",
       "lastCheckedAt": "2026-12-23T16:32:38.338Z",
       "lastSuccessAt": "2026-12-23T16:32:38.338Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 90,
       "latestObservedPost": {
         "id": "2135179055028662577",
@@ -59,7 +59,7 @@
       "sinceId": "2135636807824126178",
       "lastCheckedAt": "2026-12-23T16:32:40.163Z",
       "lastSuccessAt": "2026-12-23T16:32:40.163Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 174,
       "latestObservedPost": {
         "id": "2135636807824126178",
@@ -73,23 +73,23 @@
     "openai": {
       "username": "OpenAI",
       "userId": "4398626122",
-      "sinceId": "2135496525019255147",
-      "lastCheckedAt": "2026-12-23T16:32:41.545Z",
-      "lastSuccessAt": "2026-12-23T16:32:41.545Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 141,
+      "sinceId": "2135793251282260248",
+      "lastCheckedAt": "2026-12-23T21:29:14.498Z",
+      "lastSuccessAt": "2026-12-23T21:29:14.498Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 144,
       "latestObservedPost": {
-        "id": "2135496525019255147",
-        "canonicalId": "2135496525019255147",
-        "text": "How would a ferret jump in a spacesuit? How would bubbles swim?\n\nWe used GPT-Ada to turn concept art into 3D characters and fine-tune how they move.\n\nWe’re opening the first round of OpenAI Voyager, our early access program, to studios to register their interest: https://t.co/WocPMlEQZe",
-        "createdAt": "2026-12-22T22:03:41.000Z",
-        "url": "https://x.com/OpenAI/status/2135496525019255147",
+        "id": "2135793251282260248",
+        "canonicalId": "2135793251282260248",
+        "text": "There may be a few seconds of your film you’d happily spend a month on. Those few seconds may be why you wanted to make it.\n\nWe want artists to be able to ask for help with the work surrounding those moments and still make every frame by hand if they choose.\n\nAs we continue this research, we want to understand how these capabilities can help individual artists and small teams take on projects that were previously beyond their reach, and give artists more freedom to experiment throughout production.",
+        "createdAt": "2026-12-23T17:42:46.000Z",
+        "url": "https://x.com/OpenAI/status/2135793251282260248",
         "media": [
           {
-            "mediaKey": "2135496494019190784",
+            "mediaKey": "2135793215299293184",
             "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2135496494019190784/vid/avc1/1600x900/LMw6rcodDJniEko8.mp4?tag=29",
-            "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2135496494019190784/img/mXVawsxUMNO5fWzB.jpg",
+            "url": "https://video.twimg.com/amplify_video/2135793215299293184/vid/avc1/1920x1080/XKanTxr4-X_NuXqu.mp4?tag=29",
+            "previewImageUrl": "https://pbs.twimg.com/amplify_video_thumb/2135793215299293184/img/T6S-UrUJDCnqlXH9.jpg",
             "altText": null
           }
         ]
@@ -101,7 +101,7 @@
       "sinceId": "2135458763918180446",
       "lastCheckedAt": "2026-12-23T16:32:44.981Z",
       "lastSuccessAt": "2026-12-23T16:32:44.981Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 317,
       "latestObservedPost": {
         "id": "2135458763918180446",
@@ -126,8 +126,8 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2135650220503666876",
-      "lastCheckedAt": "2026-12-23T16:32:48.398Z",
-      "lastSuccessAt": "2026-12-23T16:32:48.398Z",
+      "lastCheckedAt": "2026-12-23T21:29:16.797Z",
+      "lastSuccessAt": "2026-12-23T21:29:16.797Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 218,
       "latestObservedPost": {
@@ -140,7 +140,7 @@
       }
     }
   },
-  "lastRunStatus": "checked-6-accounts",
+  "lastRunStatus": "degraded-2-of-6-accounts",
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
@@ -2196,7 +2196,10 @@
     "2135495906405532006": "a0f1f0e5588608ec8a813819a320af7721d65bf1f7bf0aafc91676d25d07b9fe",
     "2135496491523535063": "d180b2452a0b1c859e67af5284608ddc7a6b7fe98769d2df33f8e9f978e88540",
     "2135496525019255147": "798f829b1ef856cf0ba39a5cf7fc5972a6126959a82bdfdf52a38da96e2532b9",
-    "2135650220503666876": "22586bfaaad247d9d6ef62903efd49609b1ace9ade1dba8bc0660de932a611be"
+    "2135650220503666876": "22586bfaaad247d9d6ef62903efd49609b1ace9ade1dba8bc0660de932a611be",
+    "2135793003688288338": "26383fd784217232035ec1d5ebbf9e77bf5818469747a02a81cea9729dae7983",
+    "2135793213541896601": "b2e92183af8e4ec86da27a458c358c4eaac41dd582f0988475a68abed9ae1ae0",
+    "2135793251282260248": "019203c69d0440d96d9283d0f2f07384d88ab5ceb0d27bb5651783fc964c9e4b"
   },
   "eventParserVersion": 5
 }
