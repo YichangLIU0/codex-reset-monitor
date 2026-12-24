@@ -15,9 +15,9 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2135894450614550969",
-      "lastCheckedAt": "2026-12-24T07:53:56.126Z",
-      "lastSuccessAt": "2026-12-24T07:53:56.126Z",
-      "lastRunStatus": "checked-7-posts",
+      "lastCheckedAt": "2026-12-24T15:13:09.662Z",
+      "lastSuccessAt": "2026-12-24T15:13:09.662Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 552,
       "latestObservedPost": {
         "id": "2135894450614550969",
@@ -34,7 +34,7 @@
       "sinceId": "2135843920395616380",
       "lastCheckedAt": "2026-12-24T07:53:57.191Z",
       "lastSuccessAt": "2026-12-24T07:53:57.191Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 92,
       "latestObservedPost": {
         "id": "2135843920395616380",
@@ -51,7 +51,7 @@
       "sinceId": "2136006809534206275",
       "lastCheckedAt": "2026-12-24T07:53:58.223Z",
       "lastSuccessAt": "2026-12-24T07:53:58.223Z",
-      "lastRunStatus": "checked-5-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 179,
       "latestObservedPost": {
         "id": "2136006809534206275",
@@ -68,7 +68,7 @@
       "sinceId": "2135793251282260248",
       "lastCheckedAt": "2026-12-24T07:53:59.115Z",
       "lastSuccessAt": "2026-12-24T07:53:59.115Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 144,
       "latestObservedPost": {
         "id": "2135793251282260248",
@@ -93,7 +93,7 @@
       "sinceId": "2135893554274898085",
       "lastCheckedAt": "2026-12-24T07:53:59.941Z",
       "lastSuccessAt": "2026-12-24T07:53:59.941Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 324,
       "latestObservedPost": {
         "id": "2135893554274898085",
@@ -120,7 +120,7 @@
       "sinceId": "2135650220503666876",
       "lastCheckedAt": "2026-12-24T07:54:00.984Z",
       "lastSuccessAt": "2026-12-24T07:54:00.984Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 218,
       "latestObservedPost": {
         "id": "2135650220503666876",
@@ -132,12 +132,11 @@
       }
     }
   },
-  "lastRunStatus": "checked-6-accounts",
+  "lastRunStatus": "degraded-1-of-6-accounts",
   "matches": [
     {
       "version": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
       "id": "2135894450614550969",
-      "canonicalId": "2135894450614550969",
       "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
       "createdAt": "2026-12-24T00:24:54.000Z",
       "url": "https://x.com/thsottiaux/status/2135894450614550969",
@@ -157,10 +156,10 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-24T07:54:00.988Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-24T07:54:00.988Z"
+      ]
     },
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
