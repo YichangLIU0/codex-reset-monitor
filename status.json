@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T21:29:16.805Z",
+  "updatedAt": "2026-12-24T01:44:00.818Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-23T21:29:16.797Z",
-    "lastSuccessAt": "2026-12-23T21:29:16.797Z",
-    "lastRunStatus": "degraded-2-of-6-accounts"
+    "lastCheckedAt": "2026-12-24T01:44:00.808Z",
+    "lastSuccessAt": "2026-12-24T01:44:00.808Z",
+    "lastRunStatus": "degraded-3-of-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2135793251282260248",
-    "text": "There may be a few seconds of your film you’d happily spend a month on. Those few seconds may be why you wanted to make it.\n\nWe want artists to be able to ask for help with the work surrounding those moments and still make every frame by hand if they choose.\n\nAs we continue this research, we want to understand how these capabilities can help individual artists and small teams take on projects that were previously beyond their reach, and give artists more freedom to experiment throughout production.",
-    "url": "https://x.com/OpenAI/status/2135793251282260248",
-    "postCreatedAt": "2026-12-23T17:42:46.000Z"
+    "id": "2135893554274898085",
+    "text": "Sound generation is available on desktop and web for all paid ChatGPT plans.\n\nLearn more about the model behind these capabilities and how we’re developing them responsibly:\n\nhttps://t.co/fKUx5YRoIB",
+    "url": "https://x.com/OpenAIDevs/status/2135893554274898085",
+    "postCreatedAt": "2026-12-24T00:21:20.000Z"
   },
   "latest": {
     "reset": {

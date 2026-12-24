@@ -74,9 +74,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-23T21:29:14.498Z",
-      "lastSuccessAt": "2026-12-23T21:29:14.498Z",
-      "lastRunStatus": "checked-3-posts",
+      "lastCheckedAt": "2026-12-24T01:43:55.904Z",
+      "lastSuccessAt": "2026-12-24T01:43:55.904Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 144,
       "latestObservedPost": {
         "id": "2135793251282260248",
@@ -98,17 +98,17 @@
     "openaidevs": {
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
-      "sinceId": "2135458763918180446",
-      "lastCheckedAt": "2026-12-23T16:32:44.981Z",
-      "lastSuccessAt": "2026-12-23T16:32:44.981Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 317,
+      "sinceId": "2135893554274898085",
+      "lastCheckedAt": "2026-12-24T01:43:58.320Z",
+      "lastSuccessAt": "2026-12-24T01:43:58.320Z",
+      "lastRunStatus": "checked-7-posts",
+      "postsScanned": 324,
       "latestObservedPost": {
-        "id": "2135458763918180446",
-        "canonicalId": "2135458763918180446",
-        "text": "@OdinLovis @montakaoh @TokenGremlin @_willdecker @alexyz @simonxxoo @ring_hyacinth @gofelixpy @pallavmac @talkaboutdesign @Maticated @mansfieldrv6 Explore all the community submissions:\n\nhttps://t.co/Y6FUui5pEc",
-        "createdAt": "2026-12-22T19:33:38.000Z",
-        "url": "https://x.com/OpenAIDevs/status/2135458763918180446",
+        "id": "2135893554274898085",
+        "canonicalId": "2135893554274898085",
+        "text": "Sound generation is available on desktop and web for all paid ChatGPT plans.\n\nLearn more about the model behind these capabilities and how we’re developing them responsibly:\n\nhttps://t.co/fKUx5YRoIB",
+        "createdAt": "2026-12-24T00:21:20.000Z",
+        "url": "https://x.com/OpenAIDevs/status/2135893554274898085",
         "media": []
       }
     },
@@ -126,8 +126,8 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2135650220503666876",
-      "lastCheckedAt": "2026-12-23T21:29:16.797Z",
-      "lastSuccessAt": "2026-12-23T21:29:16.797Z",
+      "lastCheckedAt": "2026-12-24T01:44:00.808Z",
+      "lastSuccessAt": "2026-12-24T01:44:00.808Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 218,
       "latestObservedPost": {
@@ -140,7 +140,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-2-of-6-accounts",
+  "lastRunStatus": "degraded-3-of-6-accounts",
   "matches": [
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
@@ -2199,7 +2199,14 @@
     "2135650220503666876": "22586bfaaad247d9d6ef62903efd49609b1ace9ade1dba8bc0660de932a611be",
     "2135793003688288338": "26383fd784217232035ec1d5ebbf9e77bf5818469747a02a81cea9729dae7983",
     "2135793213541896601": "b2e92183af8e4ec86da27a458c358c4eaac41dd582f0988475a68abed9ae1ae0",
-    "2135793251282260248": "019203c69d0440d96d9283d0f2f07384d88ab5ceb0d27bb5651783fc964c9e4b"
+    "2135793251282260248": "019203c69d0440d96d9283d0f2f07384d88ab5ceb0d27bb5651783fc964c9e4b",
+    "2135824420178682339": "b8db5a58f5ecaf943822b6b9426a21aa7f72cf1f1ce95202aa3cbf215ceb934c",
+    "2135824425035702352": "534538c7c068393e6150a22da032aece93c0481be54bd5e0fdb245ade48129a5",
+    "2135824428013703520": "c18c63652220f415b55e81282fa530f70902cab2c4db3f32c1279a49fe9d3c96",
+    "2135833899326455863": "6c67309537a2b578f9edaa5bb4426d4b95c5b78b89f6b255b1a73019a6b7dd82",
+    "2135893530501685493": "5a8ab16f4f1532cdc3f47dd01fad71c3c9c7a7185b404debbfed35aeaeb64f01",
+    "2135893542556123305": "70a23a84382bf0afe6f5c36da05e41452f93434a20ab84e4d18961d10fbe8ed5",
+    "2135893554274898085": "cb489ac51e1e7bfe6756ab626f24d912c313b43cb43584c626154a5d139f3cf7"
   },
   "eventParserVersion": 5
 }
