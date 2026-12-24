@@ -15,8 +15,8 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2135894450614550969",
-      "lastCheckedAt": "2026-12-24T15:13:09.662Z",
-      "lastSuccessAt": "2026-12-24T15:13:09.662Z",
+      "lastCheckedAt": "2026-12-24T20:39:17.132Z",
+      "lastSuccessAt": "2026-12-24T20:39:17.132Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 552,
       "latestObservedPost": {
@@ -48,17 +48,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2136006809534206275",
-      "lastCheckedAt": "2026-12-24T07:53:58.223Z",
-      "lastSuccessAt": "2026-12-24T07:53:58.223Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 179,
+      "sinceId": "2136187959221305353",
+      "lastCheckedAt": "2026-12-24T20:39:20.072Z",
+      "lastSuccessAt": "2026-12-24T20:39:20.072Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 181,
       "latestObservedPost": {
-        "id": "2136006809534206275",
-        "canonicalId": "2136006809534206275",
-        "text": "in about 40 minutes, used Codex to make a tower defense game that takes ideas from many games from my childhood. really cool to see it generate the graphics, the sound, and the whole balanced gameplay experience. and was actually pretty fun to play.",
-        "createdAt": "2026-12-24T07:51:23.000Z",
-        "url": "https://x.com/gdb/status/2136006809534206275",
+        "id": "2136187959221305353",
+        "canonicalId": "2136187959221305353",
+        "text": "skydive frees your body and mind from your keyboard and mouse",
+        "createdAt": "2026-12-24T19:51:12.000Z",
+        "url": "https://x.com/gdb/status/2136187959221305353",
         "media": []
       }
     },
@@ -66,9 +66,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-24T07:53:59.115Z",
-      "lastSuccessAt": "2026-12-24T07:53:59.115Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-24T20:39:20.660Z",
+      "lastSuccessAt": "2026-12-24T20:39:20.660Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 144,
       "latestObservedPost": {
         "id": "2135793251282260248",
@@ -91,9 +91,9 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2135893554274898085",
-      "lastCheckedAt": "2026-12-24T07:53:59.941Z",
-      "lastSuccessAt": "2026-12-24T07:53:59.941Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-24T20:39:22.698Z",
+      "lastSuccessAt": "2026-12-24T20:39:22.698Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 324,
       "latestObservedPost": {
         "id": "2135893554274898085",
@@ -118,9 +118,9 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2135650220503666876",
-      "lastCheckedAt": "2026-12-24T07:54:00.984Z",
-      "lastSuccessAt": "2026-12-24T07:54:00.984Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-24T20:39:24.111Z",
+      "lastSuccessAt": "2026-12-24T20:39:24.111Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 218,
       "latestObservedPost": {
         "id": "2135650220503666876",
@@ -132,7 +132,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-1-of-6-accounts",
+  "lastRunStatus": "degraded-5-of-6-accounts",
   "matches": [
     {
       "version": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
@@ -2212,7 +2212,9 @@
     "2135977917020881190": "0a4d440c3ffc8e5e4a5d9678c7bd265b0a63eea34ee6462f8b3c403de37806bf",
     "2135980731465961951": "3a5cb48951974c250fc311ced776f75f300e8a9e21115cfc7c39e986d09b6cc1",
     "2135984626216890509": "08ee437cceb4ec1ee1a5eadf9e6d2a8dd419836edea63488cecf4c60702489ce",
-    "2136006809534206275": "dcd1cf9fd6c99bbab5a7b0317fc36078e30ed5471333949fbd505b5eea9de465"
+    "2136006809534206275": "dcd1cf9fd6c99bbab5a7b0317fc36078e30ed5471333949fbd505b5eea9de465",
+    "2136165877812953337": "8df4fc1c5ae64b7d000b876f9db3a861feed724356c7b05b04f416f9bfc921de",
+    "2136187959221305353": "39bee960aba5f62bbe136b97936ccf3cb0a11470cc6d93669e97d0db266d972a"
   },
   "eventParserVersion": 5
 }

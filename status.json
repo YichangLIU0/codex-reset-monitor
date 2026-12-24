@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T15:13:17.212Z",
+  "updatedAt": "2026-12-24T20:39:24.120Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-24T15:13:09.662Z",
-    "lastSuccessAt": "2026-12-24T15:13:09.662Z",
-    "lastRunStatus": "degraded-1-of-6-accounts"
+    "lastCheckedAt": "2026-12-24T20:39:24.111Z",
+    "lastSuccessAt": "2026-12-24T20:39:24.111Z",
+    "lastRunStatus": "degraded-5-of-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2136006809534206275",
-    "text": "in about 40 minutes, used Codex to make a tower defense game that takes ideas from many games from my childhood. really cool to see it generate the graphics, the sound, and the whole balanced gameplay experience. and was actually pretty fun to play.",
-    "url": "https://x.com/gdb/status/2136006809534206275",
-    "postCreatedAt": "2026-12-24T07:51:23.000Z"
+    "id": "2136187959221305353",
+    "text": "skydive frees your body and mind from your keyboard and mouse",
+    "url": "https://x.com/gdb/status/2136187959221305353",
+    "postCreatedAt": "2026-12-24T19:51:12.000Z"
   },
   "latest": {
     "reset": {
