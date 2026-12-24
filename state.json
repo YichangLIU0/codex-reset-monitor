@@ -14,59 +14,51 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2135615064686363040",
-      "lastCheckedAt": "2026-12-23T16:32:36.588Z",
-      "lastSuccessAt": "2026-12-23T16:32:36.588Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 545,
+      "sinceId": "2135894450614550969",
+      "lastCheckedAt": "2026-12-24T07:53:56.126Z",
+      "lastSuccessAt": "2026-12-24T07:53:56.126Z",
+      "lastRunStatus": "checked-7-posts",
+      "postsScanned": 552,
       "latestObservedPost": {
-        "id": "2135615064686363040",
-        "canonicalId": "2135615064686363040",
-        "text": "@lucas_builds https://t.co/0EnggJ1HZH",
-        "createdAt": "2026-12-23T05:54:43.000Z",
-        "url": "https://x.com/thsottiaux/status/2135615064686363040",
-        "media": [
-          {
-            "mediaKey": "2135615019538903040",
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HaM6i5ia8AAwxxN.png?name=orig",
-            "previewImageUrl": null,
-            "altText": null
-          }
-        ]
+        "id": "2135894450614550969",
+        "canonicalId": "2135894450614550969",
+        "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+        "createdAt": "2026-12-24T00:24:54.000Z",
+        "url": "https://x.com/thsottiaux/status/2135894450614550969",
+        "media": []
       }
     },
     "sama": {
       "username": "sama",
       "userId": "1605",
-      "sinceId": "2135179055028662577",
-      "lastCheckedAt": "2026-12-23T16:32:38.338Z",
-      "lastSuccessAt": "2026-12-23T16:32:38.338Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 90,
+      "sinceId": "2135843920395616380",
+      "lastCheckedAt": "2026-12-24T07:53:57.191Z",
+      "lastSuccessAt": "2026-12-24T07:53:57.191Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 92,
       "latestObservedPost": {
-        "id": "2135179055028662577",
-        "canonicalId": "2135179055028662577",
-        "text": "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that:",
-        "createdAt": "2026-12-22T01:02:11.000Z",
-        "url": "https://x.com/sama/status/2135179055028662577",
+        "id": "2135843920395616380",
+        "canonicalId": "2135843920395616380",
+        "text": "@DhruvvSaroha ok",
+        "createdAt": "2026-12-23T21:04:07.000Z",
+        "url": "https://x.com/sama/status/2135843920395616380",
         "media": []
       }
     },
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2135636807824126178",
-      "lastCheckedAt": "2026-12-23T16:32:40.163Z",
-      "lastSuccessAt": "2026-12-23T16:32:40.163Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 174,
+      "sinceId": "2136006809534206275",
+      "lastCheckedAt": "2026-12-24T07:53:58.223Z",
+      "lastSuccessAt": "2026-12-24T07:53:58.223Z",
+      "lastRunStatus": "checked-5-posts",
+      "postsScanned": 179,
       "latestObservedPost": {
-        "id": "2135636807824126178",
-        "canonicalId": "2135636807824126178",
-        "text": "how we've been building out our safety case process for every workload in our research environment:",
-        "createdAt": "2026-12-23T07:21:07.000Z",
-        "url": "https://x.com/gdb/status/2135636807824126178",
+        "id": "2136006809534206275",
+        "canonicalId": "2136006809534206275",
+        "text": "in about 40 minutes, used Codex to make a tower defense game that takes ideas from many games from my childhood. really cool to see it generate the graphics, the sound, and the whole balanced gameplay experience. and was actually pretty fun to play.",
+        "createdAt": "2026-12-24T07:51:23.000Z",
+        "url": "https://x.com/gdb/status/2136006809534206275",
         "media": []
       }
     },
@@ -74,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-24T01:43:55.904Z",
-      "lastSuccessAt": "2026-12-24T01:43:55.904Z",
+      "lastCheckedAt": "2026-12-24T07:53:59.115Z",
+      "lastSuccessAt": "2026-12-24T07:53:59.115Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 144,
       "latestObservedPost": {
@@ -99,9 +91,9 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2135893554274898085",
-      "lastCheckedAt": "2026-12-24T01:43:58.320Z",
-      "lastSuccessAt": "2026-12-24T01:43:58.320Z",
-      "lastRunStatus": "checked-7-posts",
+      "lastCheckedAt": "2026-12-24T07:53:59.941Z",
+      "lastSuccessAt": "2026-12-24T07:53:59.941Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 324,
       "latestObservedPost": {
         "id": "2135893554274898085",
@@ -126,8 +118,8 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2135650220503666876",
-      "lastCheckedAt": "2026-12-24T01:44:00.808Z",
-      "lastSuccessAt": "2026-12-24T01:44:00.808Z",
+      "lastCheckedAt": "2026-12-24T07:54:00.984Z",
+      "lastSuccessAt": "2026-12-24T07:54:00.984Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 218,
       "latestObservedPost": {
@@ -140,8 +132,36 @@
       }
     }
   },
-  "lastRunStatus": "degraded-3-of-6-accounts",
+  "lastRunStatus": "checked-6-accounts",
   "matches": [
+    {
+      "version": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
+      "id": "2135894450614550969",
+      "canonicalId": "2135894450614550969",
+      "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+      "createdAt": "2026-12-24T00:24:54.000Z",
+      "url": "https://x.com/thsottiaux/status/2135894450614550969",
+      "media": [],
+      "detectedAt": "2026-12-24T07:53:56.126Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "or just for fun (generating one for my reset button right now)",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "or just for fun (generating one for my reset button right now)",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-24T07:54:00.988Z"
+    },
     {
       "version": "74273e428b0163f6210a0c0769b7c29b3dcdef3f519d43a60615ed5d8990c6df",
       "id": "2134162240869916889",
@@ -678,33 +698,6 @@
         }
       ],
       "notifiedAt": "2026-10-26T06:39:53.272Z",
-      "channels": [
-        "github-actions"
-      ]
-    },
-    {
-      "version": "684703fff5bf0ff96aef635fdc05aac74b5ffbb3d960bb7653f5e4b04cc9f41b",
-      "id": "2114588174249071102",
-      "text": "Day 21/ Wonder what happens the remaining seven days. But today is a reset.",
-      "createdAt": "2026-10-26T05:21:22.000Z",
-      "url": "https://x.com/thsottiaux/status/2114588174249071102",
-      "media": [],
-      "detectedAt": "2026-10-26T06:39:49.563Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "But today is a reset",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "But today is a reset",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "notifiedAt": "2026-10-26T06:39:53.266Z",
       "channels": [
         "github-actions"
       ]
@@ -2206,7 +2199,21 @@
     "2135833899326455863": "6c67309537a2b578f9edaa5bb4426d4b95c5b78b89f6b255b1a73019a6b7dd82",
     "2135893530501685493": "5a8ab16f4f1532cdc3f47dd01fad71c3c9c7a7185b404debbfed35aeaeb64f01",
     "2135893542556123305": "70a23a84382bf0afe6f5c36da05e41452f93434a20ab84e4d18961d10fbe8ed5",
-    "2135893554274898085": "cb489ac51e1e7bfe6756ab626f24d912c313b43cb43584c626154a5d139f3cf7"
+    "2135893554274898085": "cb489ac51e1e7bfe6756ab626f24d912c313b43cb43584c626154a5d139f3cf7",
+    "2135830820015546575": "12a063b86a1af06cee7dafefefcf451d8e63248b1712f771780ce3670b9581ba",
+    "2135836404206977379": "78e868040b37089f1bfabe04a2a8e52c4341cdcb1c469023a6c37668425e0054",
+    "2135837162646167813": "2384ac54d6a54a75924cf4b7f3faa206ff531667d16192eb7ce6b378154e688d",
+    "2135870320909381660": "e27f47f2a6307430d2f50e8ac12b9bc78257890191823486afba74fc8428f974",
+    "2135873593020199358": "1b5f3bfb9d523ae0c4441d2d9e968c65f128c3ea3dc5ef2d19fd667e69cd818f",
+    "2135885764068323510": "c8d1410001357ab43bb61dea5ed8c441506d3880d54a02bec4b819eb3dd1588d",
+    "2135894450614550969": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
+    "2135841878721589325": "b2e577cc77f39801355bfffac98afbd5f74e5e5734d5283cca73d1e3f32f73fd",
+    "2135843920395616380": "b1a2fe1d5be5d5e265020eeeb524cb6a695617920d3cface9c5065cfe1cab27e",
+    "2135806633389523194": "f5a75109b67db42555ef8bb0b548577b56752323eda7a38d77c7be5d5a38c408",
+    "2135977917020881190": "0a4d440c3ffc8e5e4a5d9678c7bd265b0a63eea34ee6462f8b3c403de37806bf",
+    "2135980731465961951": "3a5cb48951974c250fc311ced776f75f300e8a9e21115cfc7c39e986d09b6cc1",
+    "2135984626216890509": "08ee437cceb4ec1ee1a5eadf9e6d2a8dd419836edea63488cecf4c60702489ce",
+    "2136006809534206275": "dcd1cf9fd6c99bbab5a7b0317fc36078e30ed5471333949fbd505b5eea9de465"
   },
   "eventParserVersion": 5
 }
