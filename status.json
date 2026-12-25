@@ -1,38 +1,39 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T20:06:20.532Z",
+  "updatedAt": "2026-12-25T23:53:50.449Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-25T20:06:14.131Z",
-    "lastSuccessAt": "2026-12-25T20:06:14.131Z",
-    "lastRunStatus": "degraded-3-of-6-accounts"
+    "lastCheckedAt": "2026-12-25T23:53:46.950Z",
+    "lastSuccessAt": "2026-12-25T23:53:46.950Z",
+    "lastRunStatus": "degraded-4-of-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2136547424890200433",
-    "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
-    "url": "https://x.com/thsottiaux/status/2136547424890200433",
-    "postCreatedAt": "2026-12-25T19:39:35.000Z"
+    "id": "2136607024532292070",
+    "text": "@KinderDev I think someone must be paying him",
+    "url": "https://x.com/thsottiaux/status/2136607024532292070",
+    "postCreatedAt": "2026-12-25T23:36:25.000Z"
   },
   "latest": {
     "reset": {
-      "version": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
-      "id": "2136547424890200433",
-      "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
-      "url": "https://x.com/thsottiaux/status/2136547424890200433",
-      "postCreatedAt": "2026-12-25T19:39:35.000Z",
-      "detectedAt": "2026-12-25T20:06:11.168Z",
+      "version": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
+      "id": "2136595292728484104",
+      "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+      "url": "https://x.com/thsottiaux/status/2136595292728484104",
+      "postCreatedAt": "2026-12-25T22:49:48.000Z",
+      "detectedAt": "2026-12-25T23:53:44.732Z",
       "events": [
         {
           "type": "reset",
-          "status": "scheduled",
-          "evidence": "Reset lands before 1pm PST today",
+          "status": "announced",
+          "evidence": "Second reset landing tomorrow by 4pm PST",
           "time": {
-            "kind": "exact",
-            "start": "2026-12-25T21:00:00.000Z",
+            "kind": "unknown",
+            "start": null,
             "end": null,
-            "evidence": "1pm PST today"
+            "evidence": "Second reset landing tomorrow by 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
           }
         }
       ],
@@ -66,6 +67,30 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
+      "id": "2136595292728484104",
+      "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
+      "url": "https://x.com/thsottiaux/status/2136595292728484104",
+      "postCreatedAt": "2026-12-25T22:49:48.000Z",
+      "detectedAt": "2026-12-25T23:53:44.732Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "announced",
+          "evidence": "Second reset landing tomorrow by 4pm PST",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Second reset landing tomorrow by 4pm PST",
+            "note": "同一事件包含多个时间，需要核对原文"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     {
       "version": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
       "id": "2136547424890200433",
@@ -525,30 +550,6 @@
             "start": null,
             "end": null,
             "evidence": "Graduating from The Reset Company to The Token Company",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "deliveryChannels": [],
-      "origin": "live"
-    },
-    {
-      "version": "81aa0416a461f3aedd751e42cca996b60e3af36c5e8c7e391f5ef7d01ce6ef61",
-      "id": "2115273064481218829",
-      "text": "Day 23/ Much requested iCloud Main &amp; Calendar plugins. Just kidding, today is a reset. Still much requested though!",
-      "url": "https://x.com/thsottiaux/status/2115273064481218829",
-      "postCreatedAt": "2026-10-28T02:42:53.000Z",
-      "detectedAt": "2026-10-28T07:33:25.556Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Just kidding, today is a reset",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Just kidding, today is a reset",
             "note": "未形成明确的重置承诺或完成确认"
           }
         }
