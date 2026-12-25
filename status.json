@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T07:02:18.350Z",
+  "updatedAt": "2026-12-25T14:39:29.110Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-25T07:02:18.342Z",
-    "lastSuccessAt": "2026-12-25T07:02:18.342Z",
-    "lastRunStatus": "degraded-5-of-6-accounts"
+    "lastCheckedAt": "2026-12-25T14:39:29.102Z",
+    "lastSuccessAt": "2026-12-25T14:39:29.102Z",
+    "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2136233260065882174",
-    "text": "what used to take months can now take minutes",
-    "url": "https://x.com/gdb/status/2136233260065882174",
-    "postCreatedAt": "2026-12-24T22:51:13.000Z"
+    "id": "2136366195767226543",
+    "text": "building at the speed of thought",
+    "url": "https://x.com/gdb/status/2136366195767226543",
+    "postCreatedAt": "2026-12-25T07:39:27.000Z"
   },
   "latest": {
     "reset": {

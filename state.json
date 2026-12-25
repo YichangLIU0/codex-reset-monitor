@@ -15,8 +15,8 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2136217819234935272",
-      "lastCheckedAt": "2026-12-25T07:02:10.221Z",
-      "lastSuccessAt": "2026-12-25T07:02:10.221Z",
+      "lastCheckedAt": "2026-12-25T14:39:21.231Z",
+      "lastSuccessAt": "2026-12-25T14:39:21.231Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 553,
       "latestObservedPost": {
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-25T07:02:10.891Z",
-      "lastSuccessAt": "2026-12-25T07:02:10.891Z",
+      "lastCheckedAt": "2026-12-25T14:39:21.884Z",
+      "lastSuccessAt": "2026-12-25T14:39:21.884Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 93,
       "latestObservedPost": {
@@ -48,17 +48,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2136233260065882174",
-      "lastCheckedAt": "2026-12-25T07:02:12.441Z",
-      "lastSuccessAt": "2026-12-25T07:02:12.441Z",
+      "sinceId": "2136366195767226543",
+      "lastCheckedAt": "2026-12-25T14:39:23.852Z",
+      "lastSuccessAt": "2026-12-25T14:39:23.852Z",
       "lastRunStatus": "checked-1-posts",
-      "postsScanned": 182,
+      "postsScanned": 183,
       "latestObservedPost": {
-        "id": "2136233260065882174",
-        "canonicalId": "2136233260065882174",
-        "text": "what used to take months can now take minutes",
-        "createdAt": "2026-12-24T22:51:13.000Z",
-        "url": "https://x.com/gdb/status/2136233260065882174",
+        "id": "2136366195767226543",
+        "canonicalId": "2136366195767226543",
+        "text": "building at the speed of thought",
+        "createdAt": "2026-12-25T07:39:27.000Z",
+        "url": "https://x.com/gdb/status/2136366195767226543",
         "media": []
       }
     },
@@ -66,9 +66,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-25T00:45:07.875Z",
-      "lastSuccessAt": "2026-12-25T00:45:07.875Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-25T14:39:24.641Z",
+      "lastSuccessAt": "2026-12-25T14:39:24.641Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 144,
       "latestObservedPost": {
         "id": "2135793251282260248",
@@ -91,8 +91,8 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2135893554274898085",
-      "lastCheckedAt": "2026-12-25T07:02:16.498Z",
-      "lastSuccessAt": "2026-12-25T07:02:16.498Z",
+      "lastCheckedAt": "2026-12-25T14:39:27.411Z",
+      "lastSuccessAt": "2026-12-25T14:39:27.411Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 324,
       "latestObservedPost": {
@@ -118,8 +118,8 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2135650220503666876",
-      "lastCheckedAt": "2026-12-25T07:02:18.342Z",
-      "lastSuccessAt": "2026-12-25T07:02:18.342Z",
+      "lastCheckedAt": "2026-12-25T14:39:29.102Z",
+      "lastSuccessAt": "2026-12-25T14:39:29.102Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 218,
       "latestObservedPost": {
@@ -132,7 +132,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-5-of-6-accounts",
+  "lastRunStatus": "checked-6-accounts",
   "matches": [
     {
       "version": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
@@ -2217,7 +2217,8 @@
     "2136187959221305353": "39bee960aba5f62bbe136b97936ccf3cb0a11470cc6d93669e97d0db266d972a",
     "2136217819234935272": "429914554c40d5eacc5196143c0c9831e8d81ab56723a9e462f0bff5d7b46222",
     "2136163636779642958": "ab284157d192631265e91c0a9b2630ec5f1bad0b69d20d07bfdcf64646f4d5a1",
-    "2136233260065882174": "58d708b730282d02260e7e48e569088d67f99fcc30f43dd4be5bee23b67d5650"
+    "2136233260065882174": "58d708b730282d02260e7e48e569088d67f99fcc30f43dd4be5bee23b67d5650",
+    "2136366195767226543": "58f4532539a32d691d0356c777fcbf88eb2bab2ca3ed9dd395ffd79f9354799e"
   },
   "eventParserVersion": 5
 }
