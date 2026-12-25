@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2136217819234935272",
-      "lastCheckedAt": "2026-12-25T14:39:21.231Z",
-      "lastSuccessAt": "2026-12-25T14:39:21.231Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 553,
+      "sinceId": "2136547424890200433",
+      "lastCheckedAt": "2026-12-25T20:06:11.168Z",
+      "lastSuccessAt": "2026-12-25T20:06:11.168Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 556,
       "latestObservedPost": {
-        "id": "2136217819234935272",
-        "canonicalId": "2136217819234935272",
-        "text": "@Lumixlvow @niodev_ Yes",
-        "createdAt": "2026-12-24T21:49:51.000Z",
-        "url": "https://x.com/thsottiaux/status/2136217819234935272",
+        "id": "2136547424890200433",
+        "canonicalId": "2136547424890200433",
+        "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+        "createdAt": "2026-12-25T19:39:35.000Z",
+        "url": "https://x.com/thsottiaux/status/2136547424890200433",
         "media": []
       }
     },
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-25T14:39:21.884Z",
-      "lastSuccessAt": "2026-12-25T14:39:21.884Z",
+      "lastCheckedAt": "2026-12-25T20:06:11.859Z",
+      "lastSuccessAt": "2026-12-25T20:06:11.859Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 93,
       "latestObservedPost": {
@@ -48,17 +48,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2136366195767226543",
-      "lastCheckedAt": "2026-12-25T14:39:23.852Z",
-      "lastSuccessAt": "2026-12-25T14:39:23.852Z",
-      "lastRunStatus": "checked-1-posts",
-      "postsScanned": 183,
+      "sinceId": "2136547262516117781",
+      "lastCheckedAt": "2026-12-25T20:06:14.131Z",
+      "lastSuccessAt": "2026-12-25T20:06:14.131Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 185,
       "latestObservedPost": {
-        "id": "2136366195767226543",
-        "canonicalId": "2136366195767226543",
-        "text": "building at the speed of thought",
-        "createdAt": "2026-12-25T07:39:27.000Z",
-        "url": "https://x.com/gdb/status/2136366195767226543",
+        "id": "2136547262516117781",
+        "canonicalId": "2136547262516117781",
+        "text": "12 days of Astra:",
+        "createdAt": "2026-12-25T19:38:57.000Z",
+        "url": "https://x.com/gdb/status/2136547262516117781",
         "media": []
       }
     },
@@ -68,7 +68,7 @@
       "sinceId": "2135793251282260248",
       "lastCheckedAt": "2026-12-25T14:39:24.641Z",
       "lastSuccessAt": "2026-12-25T14:39:24.641Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 144,
       "latestObservedPost": {
         "id": "2135793251282260248",
@@ -93,7 +93,7 @@
       "sinceId": "2135893554274898085",
       "lastCheckedAt": "2026-12-25T14:39:27.411Z",
       "lastSuccessAt": "2026-12-25T14:39:27.411Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 324,
       "latestObservedPost": {
         "id": "2135893554274898085",
@@ -120,7 +120,7 @@
       "sinceId": "2135650220503666876",
       "lastCheckedAt": "2026-12-25T14:39:29.102Z",
       "lastSuccessAt": "2026-12-25T14:39:29.102Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 218,
       "latestObservedPost": {
         "id": "2135650220503666876",
@@ -132,8 +132,35 @@
       }
     }
   },
-  "lastRunStatus": "checked-6-accounts",
+  "lastRunStatus": "degraded-3-of-6-accounts",
   "matches": [
+    {
+      "version": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
+      "id": "2136547424890200433",
+      "canonicalId": "2136547424890200433",
+      "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+      "createdAt": "2026-12-25T19:39:35.000Z",
+      "url": "https://x.com/thsottiaux/status/2136547424890200433",
+      "media": [],
+      "detectedAt": "2026-12-25T20:06:11.168Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "Reset lands before 1pm PST today",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-25T21:00:00.000Z",
+            "end": null,
+            "evidence": "1pm PST today"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-25T20:06:20.524Z"
+    },
     {
       "version": "bd62f31748f8e2b35f1453538b3bc33d4364ed9d06251606d7f2c8754d0ec2f5",
       "id": "2135894450614550969",
@@ -670,33 +697,6 @@
         }
       ],
       "notifiedAt": "2026-10-28T07:33:30.415Z",
-      "channels": [
-        "github-actions"
-      ]
-    },
-    {
-      "version": "0ed9171ef1a5ce3545afbab8a929e6404915691424944a6d484536d78e66c1e3",
-      "id": "2114599388454481930",
-      "text": "@larsencc @bot Not enough resets",
-      "createdAt": "2026-10-26T06:05:56.000Z",
-      "url": "https://x.com/thsottiaux/status/2114599388454481930",
-      "media": [],
-      "detectedAt": "2026-10-26T06:39:49.565Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@larsencc @bot Not enough resets",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@larsencc @bot Not enough resets",
-            "note": "讨论、请求、弱判断或否定，不代表已确认的重置"
-          }
-        }
-      ],
-      "notifiedAt": "2026-10-26T06:39:53.272Z",
       "channels": [
         "github-actions"
       ]
@@ -2218,7 +2218,12 @@
     "2136217819234935272": "429914554c40d5eacc5196143c0c9831e8d81ab56723a9e462f0bff5d7b46222",
     "2136163636779642958": "ab284157d192631265e91c0a9b2630ec5f1bad0b69d20d07bfdcf64646f4d5a1",
     "2136233260065882174": "58d708b730282d02260e7e48e569088d67f99fcc30f43dd4be5bee23b67d5650",
-    "2136366195767226543": "58f4532539a32d691d0356c777fcbf88eb2bab2ca3ed9dd395ffd79f9354799e"
+    "2136366195767226543": "58f4532539a32d691d0356c777fcbf88eb2bab2ca3ed9dd395ffd79f9354799e",
+    "2136546208084885541": "3a2af0e551133a814aa9a5e09c0a39dc3d34d0d175c6e2007928e991512622aa",
+    "2136546872844271733": "9e98de30849cac1d0404e12db9a052ef222c4be7bec7be7eeac10983e6424788",
+    "2136547424890200433": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
+    "2136546222362317286": "255ae7dd3ab32d819970bca84571a6e905178774eeb8bc9c8d32511c68bb88e4",
+    "2136547262516117781": "b346a4d565682710faa9913623256341934ac8b735eb4270a3be3919d6e2fe20"
   },
   "eventParserVersion": 5
 }
