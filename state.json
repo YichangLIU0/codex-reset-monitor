@@ -14,34 +14,34 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2135894450614550969",
-      "lastCheckedAt": "2026-12-24T20:39:17.132Z",
-      "lastSuccessAt": "2026-12-24T20:39:17.132Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 552,
+      "sinceId": "2136217819234935272",
+      "lastCheckedAt": "2026-12-25T00:45:03.263Z",
+      "lastSuccessAt": "2026-12-25T00:45:03.263Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 553,
       "latestObservedPost": {
-        "id": "2135894450614550969",
-        "canonicalId": "2135894450614550969",
-        "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
-        "createdAt": "2026-12-24T00:24:54.000Z",
-        "url": "https://x.com/thsottiaux/status/2135894450614550969",
+        "id": "2136217819234935272",
+        "canonicalId": "2136217819234935272",
+        "text": "@Lumixlvow @niodev_ Yes",
+        "createdAt": "2026-12-24T21:49:51.000Z",
+        "url": "https://x.com/thsottiaux/status/2136217819234935272",
         "media": []
       }
     },
     "sama": {
       "username": "sama",
       "userId": "1605",
-      "sinceId": "2135843920395616380",
-      "lastCheckedAt": "2026-12-24T07:53:57.191Z",
-      "lastSuccessAt": "2026-12-24T07:53:57.191Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 92,
+      "sinceId": "2136163636779642958",
+      "lastCheckedAt": "2026-12-25T00:45:05.250Z",
+      "lastSuccessAt": "2026-12-25T00:45:05.250Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 93,
       "latestObservedPost": {
-        "id": "2135843920395616380",
-        "canonicalId": "2135843920395616380",
-        "text": "@DhruvvSaroha ok",
-        "createdAt": "2026-12-23T21:04:07.000Z",
-        "url": "https://x.com/sama/status/2135843920395616380",
+        "id": "2136163636779642958",
+        "canonicalId": "2136163636779642958",
+        "text": "Whoa",
+        "createdAt": "2026-12-24T18:14:33.000Z",
+        "url": "https://x.com/sama/status/2136163636779642958",
         "media": []
       }
     },
@@ -51,7 +51,7 @@
       "sinceId": "2136187959221305353",
       "lastCheckedAt": "2026-12-24T20:39:20.072Z",
       "lastSuccessAt": "2026-12-24T20:39:20.072Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 181,
       "latestObservedPost": {
         "id": "2136187959221305353",
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-24T20:39:20.660Z",
-      "lastSuccessAt": "2026-12-24T20:39:20.660Z",
+      "lastCheckedAt": "2026-12-25T00:45:07.875Z",
+      "lastSuccessAt": "2026-12-25T00:45:07.875Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 144,
       "latestObservedPost": {
@@ -91,8 +91,8 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2135893554274898085",
-      "lastCheckedAt": "2026-12-24T20:39:22.698Z",
-      "lastSuccessAt": "2026-12-24T20:39:22.698Z",
+      "lastCheckedAt": "2026-12-25T00:45:09.456Z",
+      "lastSuccessAt": "2026-12-25T00:45:09.456Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 324,
       "latestObservedPost": {
@@ -118,8 +118,8 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2135650220503666876",
-      "lastCheckedAt": "2026-12-24T20:39:24.111Z",
-      "lastSuccessAt": "2026-12-24T20:39:24.111Z",
+      "lastCheckedAt": "2026-12-25T00:45:11.240Z",
+      "lastSuccessAt": "2026-12-25T00:45:11.240Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 218,
       "latestObservedPost": {
@@ -2214,7 +2214,9 @@
     "2135984626216890509": "08ee437cceb4ec1ee1a5eadf9e6d2a8dd419836edea63488cecf4c60702489ce",
     "2136006809534206275": "dcd1cf9fd6c99bbab5a7b0317fc36078e30ed5471333949fbd505b5eea9de465",
     "2136165877812953337": "8df4fc1c5ae64b7d000b876f9db3a861feed724356c7b05b04f416f9bfc921de",
-    "2136187959221305353": "39bee960aba5f62bbe136b97936ccf3cb0a11470cc6d93669e97d0db266d972a"
+    "2136187959221305353": "39bee960aba5f62bbe136b97936ccf3cb0a11470cc6d93669e97d0db266d972a",
+    "2136217819234935272": "429914554c40d5eacc5196143c0c9831e8d81ab56723a9e462f0bff5d7b46222",
+    "2136163636779642958": "ab284157d192631265e91c0a9b2630ec5f1bad0b69d20d07bfdcf64646f4d5a1"
   },
   "eventParserVersion": 5
 }
