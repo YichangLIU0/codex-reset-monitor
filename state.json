@@ -15,9 +15,9 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2136217819234935272",
-      "lastCheckedAt": "2026-12-25T00:45:03.263Z",
-      "lastSuccessAt": "2026-12-25T00:45:03.263Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-25T07:02:10.221Z",
+      "lastSuccessAt": "2026-12-25T07:02:10.221Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 553,
       "latestObservedPost": {
         "id": "2136217819234935272",
@@ -32,9 +32,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-25T00:45:05.250Z",
-      "lastSuccessAt": "2026-12-25T00:45:05.250Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastCheckedAt": "2026-12-25T07:02:10.891Z",
+      "lastSuccessAt": "2026-12-25T07:02:10.891Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 93,
       "latestObservedPost": {
         "id": "2136163636779642958",
@@ -48,17 +48,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2136187959221305353",
-      "lastCheckedAt": "2026-12-24T20:39:20.072Z",
-      "lastSuccessAt": "2026-12-24T20:39:20.072Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 181,
+      "sinceId": "2136233260065882174",
+      "lastCheckedAt": "2026-12-25T07:02:12.441Z",
+      "lastSuccessAt": "2026-12-25T07:02:12.441Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 182,
       "latestObservedPost": {
-        "id": "2136187959221305353",
-        "canonicalId": "2136187959221305353",
-        "text": "skydive frees your body and mind from your keyboard and mouse",
-        "createdAt": "2026-12-24T19:51:12.000Z",
-        "url": "https://x.com/gdb/status/2136187959221305353",
+        "id": "2136233260065882174",
+        "canonicalId": "2136233260065882174",
+        "text": "what used to take months can now take minutes",
+        "createdAt": "2026-12-24T22:51:13.000Z",
+        "url": "https://x.com/gdb/status/2136233260065882174",
         "media": []
       }
     },
@@ -68,7 +68,7 @@
       "sinceId": "2135793251282260248",
       "lastCheckedAt": "2026-12-25T00:45:07.875Z",
       "lastSuccessAt": "2026-12-25T00:45:07.875Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 144,
       "latestObservedPost": {
         "id": "2135793251282260248",
@@ -91,8 +91,8 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2135893554274898085",
-      "lastCheckedAt": "2026-12-25T00:45:09.456Z",
-      "lastSuccessAt": "2026-12-25T00:45:09.456Z",
+      "lastCheckedAt": "2026-12-25T07:02:16.498Z",
+      "lastSuccessAt": "2026-12-25T07:02:16.498Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 324,
       "latestObservedPost": {
@@ -118,8 +118,8 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2135650220503666876",
-      "lastCheckedAt": "2026-12-25T00:45:11.240Z",
-      "lastSuccessAt": "2026-12-25T00:45:11.240Z",
+      "lastCheckedAt": "2026-12-25T07:02:18.342Z",
+      "lastSuccessAt": "2026-12-25T07:02:18.342Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 218,
       "latestObservedPost": {
@@ -2216,7 +2216,8 @@
     "2136165877812953337": "8df4fc1c5ae64b7d000b876f9db3a861feed724356c7b05b04f416f9bfc921de",
     "2136187959221305353": "39bee960aba5f62bbe136b97936ccf3cb0a11470cc6d93669e97d0db266d972a",
     "2136217819234935272": "429914554c40d5eacc5196143c0c9831e8d81ab56723a9e462f0bff5d7b46222",
-    "2136163636779642958": "ab284157d192631265e91c0a9b2630ec5f1bad0b69d20d07bfdcf64646f4d5a1"
+    "2136163636779642958": "ab284157d192631265e91c0a9b2630ec5f1bad0b69d20d07bfdcf64646f4d5a1",
+    "2136233260065882174": "58d708b730282d02260e7e48e569088d67f99fcc30f43dd4be5bee23b67d5650"
   },
   "eventParserVersion": 5
 }

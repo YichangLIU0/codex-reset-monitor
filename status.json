@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T00:45:11.249Z",
+  "updatedAt": "2026-12-25T07:02:18.350Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-25T00:45:11.240Z",
-    "lastSuccessAt": "2026-12-25T00:45:11.240Z",
+    "lastCheckedAt": "2026-12-25T07:02:18.342Z",
+    "lastSuccessAt": "2026-12-25T07:02:18.342Z",
     "lastRunStatus": "degraded-5-of-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2136217819234935272",
-    "text": "@Lumixlvow @niodev_ Yes",
-    "url": "https://x.com/thsottiaux/status/2136217819234935272",
-    "postCreatedAt": "2026-12-24T21:49:51.000Z"
+    "id": "2136233260065882174",
+    "text": "what used to take months can now take minutes",
+    "url": "https://x.com/gdb/status/2136233260065882174",
+    "postCreatedAt": "2026-12-24T22:51:13.000Z"
   },
   "latest": {
     "reset": {
