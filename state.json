@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2136607024532292070",
-      "lastCheckedAt": "2026-12-26T03:41:13.318Z",
-      "lastSuccessAt": "2026-12-26T03:41:13.318Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 559,
+      "sinceId": "2136714611739308541",
+      "lastCheckedAt": "2026-12-26T10:37:21.743Z",
+      "lastSuccessAt": "2026-12-26T10:37:21.743Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 562,
       "latestObservedPost": {
-        "id": "2136607024532292070",
-        "canonicalId": "2136607024532292070",
-        "text": "@KinderDev I think someone must be paying him",
-        "createdAt": "2026-12-25T23:36:25.000Z",
-        "url": "https://x.com/thsottiaux/status/2136607024532292070",
+        "id": "2136714611739308541",
+        "canonicalId": "2136714611739308541",
+        "text": "@zhoushuijie @kimmonismus Watch me",
+        "createdAt": "2026-12-26T06:43:56.000Z",
+        "url": "https://x.com/thsottiaux/status/2136714611739308541",
         "media": []
       }
     },
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-26T03:41:14.002Z",
-      "lastSuccessAt": "2026-12-26T03:41:14.002Z",
+      "lastCheckedAt": "2026-12-26T10:37:23.172Z",
+      "lastSuccessAt": "2026-12-26T10:37:23.172Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 93,
       "latestObservedPost": {
@@ -51,7 +51,7 @@
       "sinceId": "2136662259292418531",
       "lastCheckedAt": "2026-12-26T03:41:15.473Z",
       "lastSuccessAt": "2026-12-26T03:41:15.473Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 186,
       "latestObservedPost": {
         "id": "2136662259292418531",
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-26T03:41:16.300Z",
-      "lastSuccessAt": "2026-12-26T03:41:16.300Z",
+      "lastCheckedAt": "2026-12-26T10:37:25.344Z",
+      "lastSuccessAt": "2026-12-26T10:37:25.344Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 144,
       "latestObservedPost": {
@@ -91,8 +91,8 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2135893554274898085",
-      "lastCheckedAt": "2026-12-26T03:41:17.628Z",
-      "lastSuccessAt": "2026-12-26T03:41:17.628Z",
+      "lastCheckedAt": "2026-12-26T10:37:27.707Z",
+      "lastSuccessAt": "2026-12-26T10:37:27.707Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 324,
       "latestObservedPost": {
@@ -120,7 +120,7 @@
       "sinceId": "2135650220503666876",
       "lastCheckedAt": "2026-12-26T03:41:18.971Z",
       "lastSuccessAt": "2026-12-26T03:41:18.971Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 218,
       "latestObservedPost": {
         "id": "2135650220503666876",
@@ -132,7 +132,7 @@
       }
     }
   },
-  "lastRunStatus": "checked-6-accounts",
+  "lastRunStatus": "degraded-4-of-6-accounts",
   "matches": [
     {
       "version": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
@@ -2226,7 +2226,10 @@
     "2136554661037646150": "079491ea15b2fe5aaf8f4ee0c9847fa282f1b4f6e11d79a8ba8bfeb677ee7bd4",
     "2136595292728484104": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
     "2136607024532292070": "28e904716fabe9a933d14812c176a196279493721819bcfd502b6faede5e3303",
-    "2136662259292418531": "1078c308c71c9c22d627d89ff60ef44c0a37fd317d9dbb0c1f3e455ea6d1435d"
+    "2136662259292418531": "1078c308c71c9c22d627d89ff60ef44c0a37fd317d9dbb0c1f3e455ea6d1435d",
+    "2136700390423064813": "de9457751394cf10985a7b7cdeb0cd09fcb4bd08846afb04c080ce2f6a81a212",
+    "2136700672422650068": "363e080507ee2abfd4c3f64a1c1321d4d8bcfa5b0abf0ada4120df05fc694cdb",
+    "2136714611739308541": "f8e38f9b50e9fd23e1832ab7f2981070b96f18d630dad9232629ee5c4029dfee"
   },
   "eventParserVersion": 5
 }
