@@ -51,7 +51,7 @@
       "sinceId": "2136662259292418531",
       "lastCheckedAt": "2026-12-26T16:38:11.551Z",
       "lastSuccessAt": "2026-12-26T16:38:11.551Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 186,
       "latestObservedPost": {
         "id": "2136662259292418531",
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-26T16:38:12.778Z",
-      "lastSuccessAt": "2026-12-26T16:38:12.778Z",
+      "lastCheckedAt": "2026-12-26T20:26:00.077Z",
+      "lastSuccessAt": "2026-12-26T20:26:00.077Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 144,
       "latestObservedPost": {
@@ -93,7 +93,7 @@
       "sinceId": "2135893554274898085",
       "lastCheckedAt": "2026-12-26T16:38:15.465Z",
       "lastSuccessAt": "2026-12-26T16:38:15.465Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 324,
       "latestObservedPost": {
         "id": "2135893554274898085",
@@ -132,7 +132,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-3-of-6-accounts",
+  "lastRunStatus": "degraded-1-of-6-accounts",
   "matches": [
     {
       "version": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
