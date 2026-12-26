@@ -15,9 +15,9 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2136607024532292070",
-      "lastCheckedAt": "2026-12-25T23:53:44.733Z",
-      "lastSuccessAt": "2026-12-25T23:53:44.733Z",
-      "lastRunStatus": "checked-3-posts",
+      "lastCheckedAt": "2026-12-26T03:41:13.318Z",
+      "lastSuccessAt": "2026-12-26T03:41:13.318Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 559,
       "latestObservedPost": {
         "id": "2136607024532292070",
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-25T23:53:45.635Z",
-      "lastSuccessAt": "2026-12-25T23:53:45.635Z",
+      "lastCheckedAt": "2026-12-26T03:41:14.002Z",
+      "lastSuccessAt": "2026-12-26T03:41:14.002Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 93,
       "latestObservedPost": {
@@ -48,17 +48,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2136547262516117781",
-      "lastCheckedAt": "2026-12-25T23:53:46.391Z",
-      "lastSuccessAt": "2026-12-25T23:53:46.391Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 185,
+      "sinceId": "2136662259292418531",
+      "lastCheckedAt": "2026-12-26T03:41:15.473Z",
+      "lastSuccessAt": "2026-12-26T03:41:15.473Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 186,
       "latestObservedPost": {
-        "id": "2136547262516117781",
-        "canonicalId": "2136547262516117781",
-        "text": "12 days of Astra:",
-        "createdAt": "2026-12-25T19:38:57.000Z",
-        "url": "https://x.com/gdb/status/2136547262516117781",
+        "id": "2136662259292418531",
+        "canonicalId": "2136662259292418531",
+        "text": "@jankrom123 looks like fun!",
+        "createdAt": "2026-12-26T03:15:54.000Z",
+        "url": "https://x.com/gdb/status/2136662259292418531",
         "media": []
       }
     },
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-25T23:53:46.950Z",
-      "lastSuccessAt": "2026-12-25T23:53:46.950Z",
+      "lastCheckedAt": "2026-12-26T03:41:16.300Z",
+      "lastSuccessAt": "2026-12-26T03:41:16.300Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 144,
       "latestObservedPost": {
@@ -91,9 +91,9 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2135893554274898085",
-      "lastCheckedAt": "2026-12-25T14:39:27.411Z",
-      "lastSuccessAt": "2026-12-25T14:39:27.411Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-26T03:41:17.628Z",
+      "lastSuccessAt": "2026-12-26T03:41:17.628Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 324,
       "latestObservedPost": {
         "id": "2135893554274898085",
@@ -118,9 +118,9 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2135650220503666876",
-      "lastCheckedAt": "2026-12-25T14:39:29.102Z",
-      "lastSuccessAt": "2026-12-25T14:39:29.102Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-26T03:41:18.971Z",
+      "lastSuccessAt": "2026-12-26T03:41:18.971Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 218,
       "latestObservedPost": {
         "id": "2135650220503666876",
@@ -132,12 +132,11 @@
       }
     }
   },
-  "lastRunStatus": "degraded-4-of-6-accounts",
+  "lastRunStatus": "checked-6-accounts",
   "matches": [
     {
       "version": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
       "id": "2136595292728484104",
-      "canonicalId": "2136595292728484104",
       "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.",
       "createdAt": "2026-12-25T22:49:48.000Z",
       "url": "https://x.com/thsottiaux/status/2136595292728484104",
@@ -157,10 +156,10 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-25T23:53:50.436Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-25T23:53:50.436Z"
+      ]
     },
     {
       "version": "c6c6739136e20dd17d5a42200c5b07261e11a2cb8f40a51a43cbd45aac474cfd",
@@ -2226,7 +2225,8 @@
     "2136547262516117781": "b346a4d565682710faa9913623256341934ac8b735eb4270a3be3919d6e2fe20",
     "2136554661037646150": "079491ea15b2fe5aaf8f4ee0c9847fa282f1b4f6e11d79a8ba8bfeb677ee7bd4",
     "2136595292728484104": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
-    "2136607024532292070": "28e904716fabe9a933d14812c176a196279493721819bcfd502b6faede5e3303"
+    "2136607024532292070": "28e904716fabe9a933d14812c176a196279493721819bcfd502b6faede5e3303",
+    "2136662259292418531": "1078c308c71c9c22d627d89ff60ef44c0a37fd317d9dbb0c1f3e455ea6d1435d"
   },
   "eventParserVersion": 5
 }
