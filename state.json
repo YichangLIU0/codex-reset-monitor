@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-26T20:26:00.077Z",
-      "lastSuccessAt": "2026-12-26T20:26:00.077Z",
+      "lastCheckedAt": "2026-12-26T23:51:57.297Z",
+      "lastSuccessAt": "2026-12-26T23:51:57.297Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 144,
       "latestObservedPost": {
@@ -91,9 +91,9 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2135893554274898085",
-      "lastCheckedAt": "2026-12-26T16:38:15.465Z",
-      "lastSuccessAt": "2026-12-26T16:38:15.465Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-26T23:51:59.948Z",
+      "lastSuccessAt": "2026-12-26T23:51:59.948Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 324,
       "latestObservedPost": {
         "id": "2135893554274898085",
@@ -117,22 +117,22 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2135650220503666876",
-      "lastCheckedAt": "2026-12-26T03:41:18.971Z",
-      "lastSuccessAt": "2026-12-26T03:41:18.971Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 218,
+      "sinceId": "2136847902551023954",
+      "lastCheckedAt": "2026-12-26T23:52:02.204Z",
+      "lastSuccessAt": "2026-12-26T23:52:02.204Z",
+      "lastRunStatus": "checked-5-posts",
+      "postsScanned": 223,
       "latestObservedPost": {
-        "id": "2135650220503666876",
-        "canonicalId": "2135650220503666876",
-        "text": "I'm excited for all the new ways we will stretch existing technology! This is a cool example",
-        "createdAt": "2026-12-23T08:14:25.000Z",
-        "url": "https://x.com/dkundel/status/2135650220503666876",
+        "id": "2136847902551023954",
+        "canonicalId": "2136847902551023954",
+        "text": "@reach_vb You finally had a winter one?",
+        "createdAt": "2026-12-26T15:33:35.000Z",
+        "url": "https://x.com/dkundel/status/2136847902551023954",
         "media": []
       }
     }
   },
-  "lastRunStatus": "degraded-1-of-6-accounts",
+  "lastRunStatus": "degraded-3-of-6-accounts",
   "matches": [
     {
       "version": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
@@ -2229,7 +2229,12 @@
     "2136662259292418531": "1078c308c71c9c22d627d89ff60ef44c0a37fd317d9dbb0c1f3e455ea6d1435d",
     "2136700390423064813": "de9457751394cf10985a7b7cdeb0cd09fcb4bd08846afb04c080ce2f6a81a212",
     "2136700672422650068": "363e080507ee2abfd4c3f64a1c1321d4d8bcfa5b0abf0ada4120df05fc694cdb",
-    "2136714611739308541": "f8e38f9b50e9fd23e1832ab7f2981070b96f18d630dad9232629ee5c4029dfee"
+    "2136714611739308541": "f8e38f9b50e9fd23e1832ab7f2981070b96f18d630dad9232629ee5c4029dfee",
+    "2136789406170206369": "c5b9e55c958616284f3c11031d7dedbfd4816167c42ddb568706c395e0757154",
+    "2136803134060257537": "49a48ede60e4544a0ad6436974d4c77ead3b2c4c99bbcdcc6e8625d7bfb5c76b",
+    "2136839208547627413": "df621694c7b9ecd84fef4b0216590c5d4036a7b4e761e728059e76f2608e7a9e",
+    "2136844323178357185": "24e05c11b6fa26e4a8652655eea797a0b64f943933ad16b5d0b3e98654e0fe1d",
+    "2136847902551023954": "bbfc95f2e4fce1da5c57f7691a87073ff889a36118e0c38626fa582940b6d5d3"
   },
   "eventParserVersion": 5
 }

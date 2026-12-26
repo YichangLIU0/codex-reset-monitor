@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T20:26:01.593Z",
+  "updatedAt": "2026-12-26T23:52:02.215Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-26T20:26:00.077Z",
-    "lastSuccessAt": "2026-12-26T20:26:00.077Z",
-    "lastRunStatus": "degraded-1-of-6-accounts"
+    "lastCheckedAt": "2026-12-26T23:52:02.204Z",
+    "lastSuccessAt": "2026-12-26T23:52:02.204Z",
+    "lastRunStatus": "degraded-3-of-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2136714611739308541",
-    "text": "@zhoushuijie @kimmonismus Watch me",
-    "url": "https://x.com/thsottiaux/status/2136714611739308541",
-    "postCreatedAt": "2026-12-26T06:43:56.000Z"
+    "id": "2136847902551023954",
+    "text": "@reach_vb You finally had a winter one?",
+    "url": "https://x.com/dkundel/status/2136847902551023954",
+    "postCreatedAt": "2026-12-26T15:33:35.000Z"
   },
   "latest": {
     "reset": {
