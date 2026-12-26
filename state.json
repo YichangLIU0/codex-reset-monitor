@@ -17,7 +17,7 @@
       "sinceId": "2136714611739308541",
       "lastCheckedAt": "2026-12-26T10:37:21.743Z",
       "lastSuccessAt": "2026-12-26T10:37:21.743Z",
-      "lastRunStatus": "checked-3-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 562,
       "latestObservedPost": {
         "id": "2136714611739308541",
@@ -34,7 +34,7 @@
       "sinceId": "2136163636779642958",
       "lastCheckedAt": "2026-12-26T10:37:23.172Z",
       "lastSuccessAt": "2026-12-26T10:37:23.172Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 93,
       "latestObservedPost": {
         "id": "2136163636779642958",
@@ -49,9 +49,9 @@
       "username": "gdb",
       "userId": "162124540",
       "sinceId": "2136662259292418531",
-      "lastCheckedAt": "2026-12-26T03:41:15.473Z",
-      "lastSuccessAt": "2026-12-26T03:41:15.473Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-26T16:38:11.551Z",
+      "lastSuccessAt": "2026-12-26T16:38:11.551Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 186,
       "latestObservedPost": {
         "id": "2136662259292418531",
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-26T10:37:25.344Z",
-      "lastSuccessAt": "2026-12-26T10:37:25.344Z",
+      "lastCheckedAt": "2026-12-26T16:38:12.778Z",
+      "lastSuccessAt": "2026-12-26T16:38:12.778Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 144,
       "latestObservedPost": {
@@ -91,8 +91,8 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2135893554274898085",
-      "lastCheckedAt": "2026-12-26T10:37:27.707Z",
-      "lastSuccessAt": "2026-12-26T10:37:27.707Z",
+      "lastCheckedAt": "2026-12-26T16:38:15.465Z",
+      "lastSuccessAt": "2026-12-26T16:38:15.465Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 324,
       "latestObservedPost": {
@@ -132,7 +132,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-4-of-6-accounts",
+  "lastRunStatus": "degraded-3-of-6-accounts",
   "matches": [
     {
       "version": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
