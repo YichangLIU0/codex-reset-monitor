@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2136996318010884315",
-      "lastCheckedAt": "2026-12-27T02:55:10.165Z",
-      "lastSuccessAt": "2026-12-27T02:55:10.165Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 572,
+      "sinceId": "2137032230476333092",
+      "lastCheckedAt": "2026-12-27T16:38:30.968Z",
+      "lastSuccessAt": "2026-12-27T16:38:30.968Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 574,
       "latestObservedPost": {
-        "id": "2136996318010884315",
-        "canonicalId": "2136996318010884315",
-        "text": "@AIDispatchLab Better be on top of your token game with a name like that",
-        "createdAt": "2026-12-27T01:23:20.000Z",
-        "url": "https://x.com/thsottiaux/status/2136996318010884315",
+        "id": "2137032230476333092",
+        "canonicalId": "2137032230476333092",
+        "text": "The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do",
+        "createdAt": "2026-12-27T03:46:02.000Z",
+        "url": "https://x.com/thsottiaux/status/2137032230476333092",
         "media": []
       }
     },
@@ -32,9 +32,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-27T02:55:10.992Z",
-      "lastSuccessAt": "2026-12-27T02:55:10.992Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-27T16:38:32.740Z",
+      "lastSuccessAt": "2026-12-27T16:38:32.740Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 93,
       "latestObservedPost": {
         "id": "2136163636779642958",
@@ -48,17 +48,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2137015359102402842",
-      "lastCheckedAt": "2026-12-27T02:55:12.279Z",
-      "lastSuccessAt": "2026-12-27T02:55:12.279Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 188,
+      "sinceId": "2137109245749575957",
+      "lastCheckedAt": "2026-12-27T16:38:36.087Z",
+      "lastSuccessAt": "2026-12-27T16:38:36.087Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 189,
       "latestObservedPost": {
-        "id": "2137015359102402842",
-        "canonicalId": "2137015359102402842",
-        "text": "code is surprisingly often all you need",
-        "createdAt": "2026-12-27T02:39:00.000Z",
-        "url": "https://x.com/gdb/status/2137015359102402842",
+        "id": "2137109245749575957",
+        "canonicalId": "2137109245749575957",
+        "text": "proof of the full Birch and Swinnerton-Dyer conjecture, including some related theory development:",
+        "createdAt": "2026-12-27T08:52:04.000Z",
+        "url": "https://x.com/gdb/status/2137109245749575957",
         "media": []
       }
     },
@@ -66,9 +66,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-27T02:55:12.842Z",
-      "lastSuccessAt": "2026-12-27T02:55:12.842Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-27T16:38:37.567Z",
+      "lastSuccessAt": "2026-12-27T16:38:37.567Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 144,
       "latestObservedPost": {
         "id": "2135793251282260248",
@@ -118,9 +118,9 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2136847902551023954",
-      "lastCheckedAt": "2026-12-27T02:55:15.207Z",
-      "lastSuccessAt": "2026-12-27T02:55:15.207Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-27T16:38:42.671Z",
+      "lastSuccessAt": "2026-12-27T16:38:42.671Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 223,
       "latestObservedPost": {
         "id": "2136847902551023954",
@@ -132,7 +132,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-0-of-6-accounts",
+  "lastRunStatus": "degraded-5-of-6-accounts",
   "matches": [
     {
       "version": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
@@ -2245,7 +2245,10 @@
     "2136995950824673692": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
     "2136996318010884315": "d10741bd588789808b10315b485018502c815cb6dc88df3359b96b5d438ce388",
     "2136899505484443773": "93479e727f3444159d2d5f26d5a0826804f8cdd4baf32d7a4d7ef8214eff0a5d",
-    "2137015359102402842": "ed58a42509ee68be0e996c24df8f6fdbf6cfba1f1f4a6a3e6f3e2fda5559162d"
+    "2137015359102402842": "ed58a42509ee68be0e996c24df8f6fdbf6cfba1f1f4a6a3e6f3e2fda5559162d",
+    "2137031908076986797": "5b290d492b409bd5630a068c0f77f493ee3834da6e3b920462fe8bab48d1ed13",
+    "2137032230476333092": "1ffe5133f44a04b220d37b0cb68a59cc193ba9b6add0dca4294511c523e65e9d",
+    "2137109245749575957": "0b5cc0e32aa9e1763072553068b4fe7f7c8a07a5aef1017a0b20716e21dfd4f6"
   },
   "eventParserVersion": 5
 }

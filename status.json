@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T09:42:18.305Z",
+  "updatedAt": "2026-12-27T16:38:42.683Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-27T02:55:15.207Z",
-    "lastSuccessAt": "2026-12-27T02:55:15.207Z",
-    "lastRunStatus": "degraded-0-of-6-accounts"
+    "lastCheckedAt": "2026-12-27T16:38:42.671Z",
+    "lastSuccessAt": "2026-12-27T16:38:42.671Z",
+    "lastRunStatus": "degraded-5-of-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2137015359102402842",
-    "text": "code is surprisingly often all you need",
-    "url": "https://x.com/gdb/status/2137015359102402842",
-    "postCreatedAt": "2026-12-27T02:39:00.000Z"
+    "id": "2137109245749575957",
+    "text": "proof of the full Birch and Swinnerton-Dyer conjecture, including some related theory development:",
+    "url": "https://x.com/gdb/status/2137109245749575957",
+    "postCreatedAt": "2026-12-27T08:52:04.000Z"
   },
   "latest": {
     "reset": {
