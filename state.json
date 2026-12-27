@@ -17,7 +17,7 @@
       "sinceId": "2136996318010884315",
       "lastCheckedAt": "2026-12-27T02:55:10.165Z",
       "lastSuccessAt": "2026-12-27T02:55:10.165Z",
-      "lastRunStatus": "checked-10-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 572,
       "latestObservedPost": {
         "id": "2136996318010884315",
@@ -34,7 +34,7 @@
       "sinceId": "2136163636779642958",
       "lastCheckedAt": "2026-12-27T02:55:10.992Z",
       "lastSuccessAt": "2026-12-27T02:55:10.992Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 93,
       "latestObservedPost": {
         "id": "2136163636779642958",
@@ -51,7 +51,7 @@
       "sinceId": "2137015359102402842",
       "lastCheckedAt": "2026-12-27T02:55:12.279Z",
       "lastSuccessAt": "2026-12-27T02:55:12.279Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 188,
       "latestObservedPost": {
         "id": "2137015359102402842",
@@ -68,7 +68,7 @@
       "sinceId": "2135793251282260248",
       "lastCheckedAt": "2026-12-27T02:55:12.842Z",
       "lastSuccessAt": "2026-12-27T02:55:12.842Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 144,
       "latestObservedPost": {
         "id": "2135793251282260248",
@@ -93,7 +93,7 @@
       "sinceId": "2135893554274898085",
       "lastCheckedAt": "2026-12-27T02:55:14.036Z",
       "lastSuccessAt": "2026-12-27T02:55:14.036Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 324,
       "latestObservedPost": {
         "id": "2135893554274898085",
@@ -120,7 +120,7 @@
       "sinceId": "2136847902551023954",
       "lastCheckedAt": "2026-12-27T02:55:15.207Z",
       "lastSuccessAt": "2026-12-27T02:55:15.207Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 223,
       "latestObservedPost": {
         "id": "2136847902551023954",
@@ -132,12 +132,11 @@
       }
     }
   },
-  "lastRunStatus": "checked-6-accounts",
+  "lastRunStatus": "degraded-0-of-6-accounts",
   "matches": [
     {
       "version": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
       "id": "2136995950824673692",
-      "canonicalId": "2136995950824673692",
       "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
       "createdAt": "2026-12-27T01:21:52.000Z",
       "url": "https://x.com/thsottiaux/status/2136995950824673692",
@@ -156,10 +155,10 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-27T02:55:15.212Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-27T02:55:15.212Z"
+      ]
     },
     {
       "version": "9d5e022becb774aa053901671804042f4eff14b222fdc76c2e2fc735c690a3a6",
