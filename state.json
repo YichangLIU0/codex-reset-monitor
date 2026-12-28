@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-28T00:46:24.403Z",
-      "lastSuccessAt": "2026-12-28T00:46:24.403Z",
+      "lastCheckedAt": "2026-12-28T07:28:41.967Z",
+      "lastSuccessAt": "2026-12-28T07:28:41.967Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 93,
       "latestObservedPost": {
@@ -51,7 +51,7 @@
       "sinceId": "2137109245749575957",
       "lastCheckedAt": "2026-12-28T00:46:24.938Z",
       "lastSuccessAt": "2026-12-28T00:46:24.938Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 189,
       "latestObservedPost": {
         "id": "2137109245749575957",
@@ -91,9 +91,9 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2135893554274898085",
-      "lastCheckedAt": "2026-12-27T02:55:14.036Z",
-      "lastSuccessAt": "2026-12-27T02:55:14.036Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-28T07:28:46.617Z",
+      "lastSuccessAt": "2026-12-28T07:28:46.617Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 324,
       "latestObservedPost": {
         "id": "2135893554274898085",
@@ -118,8 +118,8 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2136847902551023954",
-      "lastCheckedAt": "2026-12-28T00:46:27.578Z",
-      "lastSuccessAt": "2026-12-28T00:46:27.578Z",
+      "lastCheckedAt": "2026-12-28T07:28:49.266Z",
+      "lastSuccessAt": "2026-12-28T07:28:49.266Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 223,
       "latestObservedPost": {
