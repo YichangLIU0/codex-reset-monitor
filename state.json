@@ -34,7 +34,7 @@
       "sinceId": "2136163636779642958",
       "lastCheckedAt": "2026-12-28T07:28:41.967Z",
       "lastSuccessAt": "2026-12-28T07:28:41.967Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 93,
       "latestObservedPost": {
         "id": "2136163636779642958",
@@ -93,7 +93,7 @@
       "sinceId": "2135893554274898085",
       "lastCheckedAt": "2026-12-28T07:28:46.617Z",
       "lastSuccessAt": "2026-12-28T07:28:46.617Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 324,
       "latestObservedPost": {
         "id": "2135893554274898085",
@@ -120,7 +120,7 @@
       "sinceId": "2136847902551023954",
       "lastCheckedAt": "2026-12-28T07:28:49.266Z",
       "lastSuccessAt": "2026-12-28T07:28:49.266Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 223,
       "latestObservedPost": {
         "id": "2136847902551023954",
@@ -132,7 +132,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-3-of-6-accounts",
+  "lastRunStatus": "degraded-0-of-6-accounts",
   "matches": [
     {
       "version": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
