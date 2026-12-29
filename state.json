@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2137032230476333092",
-      "lastCheckedAt": "2026-12-27T16:38:30.968Z",
-      "lastSuccessAt": "2026-12-27T16:38:30.968Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 574,
+      "sinceId": "2137718503365054966",
+      "lastCheckedAt": "2026-12-29T08:50:57.984Z",
+      "lastSuccessAt": "2026-12-29T08:50:57.984Z",
+      "lastRunStatus": "checked-5-posts",
+      "postsScanned": 579,
       "latestObservedPost": {
-        "id": "2137032230476333092",
-        "canonicalId": "2137032230476333092",
-        "text": "The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do",
-        "createdAt": "2026-12-27T03:46:02.000Z",
-        "url": "https://x.com/thsottiaux/status/2137032230476333092",
+        "id": "2137718503365054966",
+        "canonicalId": "2137718503365054966",
+        "text": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half the tokens.\n\nThe text hasn't changed. Only the machine reading it has.\n\nYou see, there is no universal token.\n\nAnd yet, entire industries are comparing the price of a million of them.\n\nBut we're barely scratching the surface.\n\nWhat if I told you that even if every model used the exact same tokenizer, you'd still be asking the wrong question?\n\nOne model takes 1,000 tokens to solve a problem. Another takes 10,000. A third takes 500, gets it wrong, and sends you back to the beginning.\n\nNow throw in reasoning, tool calls, retries, and the occasional infinite loop of an autonomous agent.\n\nSuddenly, that cheap million tokens doesn't look so cheap anymore.\n\nYou've been asking how much a token costs. You should be asking how much it costs to successfully complete a task. \n\nNow tell me… what exactly have you been optimizing for?",
+        "createdAt": "2026-12-29T01:13:02.000Z",
+        "url": "https://x.com/thsottiaux/status/2137718503365054966",
         "media": []
       }
     },
@@ -68,7 +68,7 @@
       "sinceId": "2135793251282260248",
       "lastCheckedAt": "2026-12-29T01:45:26.575Z",
       "lastSuccessAt": "2026-12-29T01:45:26.575Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 144,
       "latestObservedPost": {
         "id": "2135793251282260248",
@@ -93,7 +93,7 @@
       "sinceId": "2137619269257191865",
       "lastCheckedAt": "2026-12-29T01:45:28.258Z",
       "lastSuccessAt": "2026-12-29T01:45:28.258Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 326,
       "latestObservedPost": {
         "id": "2137619269257191865",
@@ -120,7 +120,7 @@
       "sinceId": "2137654673834160475",
       "lastCheckedAt": "2026-12-29T01:45:30.491Z",
       "lastSuccessAt": "2026-12-29T01:45:30.491Z",
-      "lastRunStatus": "checked-7-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 230,
       "latestObservedPost": {
         "id": "2137654673834160475",
@@ -132,8 +132,63 @@
       }
     }
   },
-  "lastRunStatus": "degraded-3-of-6-accounts",
+  "lastRunStatus": "degraded-1-of-6-accounts",
   "matches": [
+    {
+      "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
+      "id": "2137714741552595054",
+      "canonicalId": "2137714741552595054",
+      "text": "@mgeorgi We will reset again tomorrow",
+      "createdAt": "2026-12-29T00:58:05.000Z",
+      "url": "https://x.com/thsottiaux/status/2137714741552595054",
+      "media": [],
+      "detectedAt": "2026-12-29T08:50:57.983Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "@mgeorgi We will reset again tomorrow",
+          "time": {
+            "kind": "date",
+            "start": "2026-12-29T08:58:05.000Z",
+            "end": "2026-12-30T08:58:05.000Z",
+            "evidence": "tomorrow",
+            "note": "按配置假设原文时区为 America/Los_Angeles"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-29T08:51:04.839Z"
+    },
+    {
+      "version": "4170c932fe591d962a3d7ef600907df72a7156f8dfa4a87f7871da3fc1e3544a",
+      "id": "2137685978311720999",
+      "canonicalId": "2137685978311720999",
+      "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+      "createdAt": "2026-12-28T23:03:48.000Z",
+      "url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "media": [],
+      "detectedAt": "2026-12-29T08:50:57.893Z",
+      "events": [
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST",
+          "time": {
+            "kind": "exact",
+            "start": "2026-12-29T00:00:00.000Z",
+            "end": null,
+            "evidence": "4pm PST"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-29T08:51:04.832Z"
+    },
     {
       "version": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
       "id": "2136995950824673692",
@@ -641,60 +696,6 @@
         }
       ],
       "notifiedAt": "2026-11-01T17:56:47.797Z",
-      "channels": [
-        "github-actions"
-      ]
-    },
-    {
-      "version": "d880250cf53c9de3e43d0999b11779dbb682ffcabbab23287ce69a74332d8e6a",
-      "id": "2116405414921384099",
-      "text": "Day 26/ You can now easily switch between multiple accounts on mobile, and coming soon to desktop too. Next two days will be resets… banked… do with this what you may 👀.\n\nhttps://t.co/iQxsqbuk0f",
-      "createdAt": "2026-10-31T05:42:26.000Z",
-      "url": "https://x.com/thsottiaux/status/2116405414921384099",
-      "media": [],
-      "detectedAt": "2026-10-31T07:31:25.364Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Next two days will be resets… banked… do with this what you may 👀",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Next two days will be resets… banked… do with this what you may 👀",
-            "note": "讨论、请求、弱判断或否定，不代表已确认的重置"
-          }
-        }
-      ],
-      "notifiedAt": "2026-10-31T07:31:28.612Z",
-      "channels": [
-        "github-actions"
-      ]
-    },
-    {
-      "version": "42d1e792306fc62d5d3a8413bd25a38fb4c9ab5d530f62bb7e39a9179dfffb0a",
-      "id": "2116256600436641887",
-      "text": "@claudeai Better announce 28 days of reset",
-      "createdAt": "2026-10-30T19:51:06.000Z",
-      "url": "https://x.com/thsottiaux/status/2116256600436641887",
-      "media": [],
-      "detectedAt": "2026-10-30T22:26:52.767Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@claudeai Better announce 28 days of reset",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@claudeai Better announce 28 days of reset",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "notifiedAt": "2026-10-30T22:26:57.821Z",
       "channels": [
         "github-actions"
       ]
@@ -2257,7 +2258,12 @@
     "2137633336323424725": "774e9bfd44a56136297ae7e8f39c07eb119a1d04ecb6bc1f8327fd11198aa72f",
     "2137643814932378024": "8a2556f2c2dae48f7adf52928237a60a4a9d07e47d518e48c371c0857a2dc0ed",
     "2137651626928136370": "3078be17cf36872a7803db8bbcad5fb45e284e7882118ae0d2a358ae656df9c4",
-    "2137654673834160475": "4f7aa946bc6d5d625ffe0b0117520988b16a1a65a525c4c7052daffbb33102f6"
+    "2137654673834160475": "4f7aa946bc6d5d625ffe0b0117520988b16a1a65a525c4c7052daffbb33102f6",
+    "2137338978378641753": "460995fbb6281df99a96e4dc90b1bc60d457313bcc875e0c7a41ad8633ce26bd",
+    "2137685978311720999": "4170c932fe591d962a3d7ef600907df72a7156f8dfa4a87f7871da3fc1e3544a",
+    "2137714741552595054": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
+    "2137716780995125550": "0a07a1d6d05768bb8d4059c52b45c0849c0f498785510acb949dd483e46eb236",
+    "2137718503365054966": "9bb38f55ba60de88c3bdefbed01886e54ff5c36fb2166f681a22de677c5bf242"
   },
   "eventParserVersion": 5
 }
