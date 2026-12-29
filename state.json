@@ -15,9 +15,9 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2137718503365054966",
-      "lastCheckedAt": "2026-12-29T08:50:57.984Z",
-      "lastSuccessAt": "2026-12-29T08:50:57.984Z",
-      "lastRunStatus": "checked-5-posts",
+      "lastCheckedAt": "2026-12-29T16:49:28.535Z",
+      "lastSuccessAt": "2026-12-29T16:49:28.535Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 579,
       "latestObservedPost": {
         "id": "2137718503365054966",
@@ -32,9 +32,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-28T07:28:41.967Z",
-      "lastSuccessAt": "2026-12-28T07:28:41.967Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-29T16:49:29.698Z",
+      "lastSuccessAt": "2026-12-29T16:49:29.698Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 93,
       "latestObservedPost": {
         "id": "2136163636779642958",
@@ -48,17 +48,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2137109245749575957",
-      "lastCheckedAt": "2026-12-28T00:46:24.938Z",
-      "lastSuccessAt": "2026-12-28T00:46:24.938Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 189,
+      "sinceId": "2137437198291255308",
+      "lastCheckedAt": "2026-12-29T16:49:31.805Z",
+      "lastSuccessAt": "2026-12-29T16:49:31.805Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 191,
       "latestObservedPost": {
-        "id": "2137109245749575957",
-        "canonicalId": "2137109245749575957",
-        "text": "proof of the full Birch and Swinnerton-Dyer conjecture, including some related theory development:",
-        "createdAt": "2026-12-27T08:52:04.000Z",
-        "url": "https://x.com/gdb/status/2137109245749575957",
+        "id": "2137437198291255308",
+        "canonicalId": "2137437198291255308",
+        "text": "using skydive is living in the future",
+        "createdAt": "2026-12-28T06:35:14.000Z",
+        "url": "https://x.com/gdb/status/2137437198291255308",
         "media": []
       }
     },
@@ -66,9 +66,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-29T01:45:26.575Z",
-      "lastSuccessAt": "2026-12-29T01:45:26.575Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-29T16:49:32.752Z",
+      "lastSuccessAt": "2026-12-29T16:49:32.752Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 144,
       "latestObservedPost": {
         "id": "2135793251282260248",
@@ -91,9 +91,9 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2137619269257191865",
-      "lastCheckedAt": "2026-12-29T01:45:28.258Z",
-      "lastSuccessAt": "2026-12-29T01:45:28.258Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-29T16:49:34.350Z",
+      "lastSuccessAt": "2026-12-29T16:49:34.350Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 326,
       "latestObservedPost": {
         "id": "2137619269257191865",
@@ -117,27 +117,26 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2137654673834160475",
-      "lastCheckedAt": "2026-12-29T01:45:30.491Z",
-      "lastSuccessAt": "2026-12-29T01:45:30.491Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 230,
+      "sinceId": "2137937861932695759",
+      "lastCheckedAt": "2026-12-29T16:49:36.783Z",
+      "lastSuccessAt": "2026-12-29T16:49:36.783Z",
+      "lastRunStatus": "checked-4-posts",
+      "postsScanned": 234,
       "latestObservedPost": {
-        "id": "2137654673834160475",
-        "canonicalId": "2137654673834160475",
-        "text": "I love seeing how Astra can help bring creative ideas into reality ✨\n\nAlso I can never get enough of @covacut storytelling!",
-        "createdAt": "2026-12-28T20:59:24.000Z",
-        "url": "https://x.com/dkundel/status/2137654673834160475",
+        "id": "2137937861932695759",
+        "canonicalId": "2137937861932695759",
+        "text": "@misakagogogo @thsottiaux @OpenAI @DJIGlobal @0xmts @chefbrent 👀",
+        "createdAt": "2026-12-29T15:44:41.000Z",
+        "url": "https://x.com/dkundel/status/2137937861932695759",
         "media": []
       }
     }
   },
-  "lastRunStatus": "degraded-1-of-6-accounts",
+  "lastRunStatus": "checked-6-accounts",
   "matches": [
     {
       "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
       "id": "2137714741552595054",
-      "canonicalId": "2137714741552595054",
       "text": "@mgeorgi We will reset again tomorrow",
       "createdAt": "2026-12-29T00:58:05.000Z",
       "url": "https://x.com/thsottiaux/status/2137714741552595054",
@@ -157,15 +156,14 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-29T08:51:04.839Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-29T08:51:04.839Z"
+      ]
     },
     {
       "version": "4170c932fe591d962a3d7ef600907df72a7156f8dfa4a87f7871da3fc1e3544a",
       "id": "2137685978311720999",
-      "canonicalId": "2137685978311720999",
       "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
       "createdAt": "2026-12-28T23:03:48.000Z",
       "url": "https://x.com/thsottiaux/status/2137685978311720999",
@@ -184,10 +182,10 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-29T08:51:04.832Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-29T08:51:04.832Z"
+      ]
     },
     {
       "version": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
@@ -2263,7 +2261,13 @@
     "2137685978311720999": "4170c932fe591d962a3d7ef600907df72a7156f8dfa4a87f7871da3fc1e3544a",
     "2137714741552595054": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
     "2137716780995125550": "0a07a1d6d05768bb8d4059c52b45c0849c0f498785510acb949dd483e46eb236",
-    "2137718503365054966": "9bb38f55ba60de88c3bdefbed01886e54ff5c36fb2166f681a22de677c5bf242"
+    "2137718503365054966": "9bb38f55ba60de88c3bdefbed01886e54ff5c36fb2166f681a22de677c5bf242",
+    "2137395205393526786": "64fd2f5f8ebc50ada8516f5d70de23e0f8e4d3c0b51e277ecc228a39ec094370",
+    "2137437198291255308": "8cda48ff31dde8f3bde652740870a08dbb8cf547b90561a2070c4d2f641279b4",
+    "2137802625462522134": "6dfd83759beabc43d25799dcdb6c42c00000d1b63376319e241dacfcf2dd2c65",
+    "2137805023992230190": "fe71d05f543ffa2e214a7576591039ab2958cff61e4a853655894583aafe7e98",
+    "2137871442385719730": "0ec3d9b4802df49b5c6b2dae77b689826ec1cad0c0519d3931e6af758beb81fc",
+    "2137937861932695759": "b60feeec9f5800996ac276b3e90911295b3f636aca7cd9fe4433cbca5fc579bf"
   },
   "eventParserVersion": 5
 }

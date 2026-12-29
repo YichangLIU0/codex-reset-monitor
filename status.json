@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T08:51:04.847Z",
+  "updatedAt": "2026-12-29T16:49:36.792Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-29T08:50:57.984Z",
-    "lastSuccessAt": "2026-12-29T08:50:57.984Z",
-    "lastRunStatus": "degraded-1-of-6-accounts"
+    "lastCheckedAt": "2026-12-29T16:49:36.783Z",
+    "lastSuccessAt": "2026-12-29T16:49:36.783Z",
+    "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2137718503365054966",
-    "text": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half the tokens.\n\nThe text hasn't changed. Only the machine reading it has.\n\nYou see, there is no universal token.\n\nAnd yet, entire industries are comparing the price of a million of them.\n\nBut we're barely scratching the surface.\n\nWhat if I told you that even if every model used the exact same tokenizer, you'd still be asking the wrong question?\n\nOne model takes 1,000 tokens to solve a problem. Another takes 10,000. A third takes 500, gets it wrong, and sends you back to the beginning.\n\nNow throw in reasoning, tool calls, retries, and the occasional infinite loop of an autonomous agent.\n\nSuddenly, that cheap million tokens doesn't look so cheap anymore.\n\nYou've been asking how much a token costs. You should be asking how much it costs to successfully complete a task. \n\nNow tell me… what exactly have you been optimizing for?",
-    "url": "https://x.com/thsottiaux/status/2137718503365054966",
-    "postCreatedAt": "2026-12-29T01:13:02.000Z"
+    "id": "2137937861932695759",
+    "text": "@misakagogogo @thsottiaux @OpenAI @DJIGlobal @0xmts @chefbrent 👀",
+    "url": "https://x.com/dkundel/status/2137937861932695759",
+    "postCreatedAt": "2026-12-29T15:44:41.000Z"
   },
   "latest": {
     "reset": {
