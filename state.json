@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2137718503365054966",
-      "lastCheckedAt": "2026-12-29T16:49:28.535Z",
-      "lastSuccessAt": "2026-12-29T16:49:28.535Z",
-      "lastRunStatus": "checked-0-posts",
-      "postsScanned": 579,
+      "sinceId": "2138024890246799435",
+      "lastCheckedAt": "2026-12-29T22:28:52.648Z",
+      "lastSuccessAt": "2026-12-29T22:28:52.648Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 581,
       "latestObservedPost": {
-        "id": "2137718503365054966",
-        "canonicalId": "2137718503365054966",
-        "text": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half the tokens.\n\nThe text hasn't changed. Only the machine reading it has.\n\nYou see, there is no universal token.\n\nAnd yet, entire industries are comparing the price of a million of them.\n\nBut we're barely scratching the surface.\n\nWhat if I told you that even if every model used the exact same tokenizer, you'd still be asking the wrong question?\n\nOne model takes 1,000 tokens to solve a problem. Another takes 10,000. A third takes 500, gets it wrong, and sends you back to the beginning.\n\nNow throw in reasoning, tool calls, retries, and the occasional infinite loop of an autonomous agent.\n\nSuddenly, that cheap million tokens doesn't look so cheap anymore.\n\nYou've been asking how much a token costs. You should be asking how much it costs to successfully complete a task. \n\nNow tell me… what exactly have you been optimizing for?",
-        "createdAt": "2026-12-29T01:13:02.000Z",
-        "url": "https://x.com/thsottiaux/status/2137718503365054966",
+        "id": "2138024890246799435",
+        "canonicalId": "2138024890246799435",
+        "text": "@AdamHoltererer Need this for groceries",
+        "createdAt": "2026-12-29T21:30:31.000Z",
+        "url": "https://x.com/thsottiaux/status/2138024890246799435",
         "media": []
       }
     },
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-29T16:49:29.698Z",
-      "lastSuccessAt": "2026-12-29T16:49:29.698Z",
+      "lastCheckedAt": "2026-12-29T22:28:52.694Z",
+      "lastSuccessAt": "2026-12-29T22:28:52.694Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 93,
       "latestObservedPost": {
@@ -51,7 +51,7 @@
       "sinceId": "2137437198291255308",
       "lastCheckedAt": "2026-12-29T16:49:31.805Z",
       "lastSuccessAt": "2026-12-29T16:49:31.805Z",
-      "lastRunStatus": "checked-2-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 191,
       "latestObservedPost": {
         "id": "2137437198291255308",
@@ -66,8 +66,8 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-29T16:49:32.752Z",
-      "lastSuccessAt": "2026-12-29T16:49:32.752Z",
+      "lastCheckedAt": "2026-12-29T22:28:55.132Z",
+      "lastSuccessAt": "2026-12-29T22:28:55.132Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 144,
       "latestObservedPost": {
@@ -93,7 +93,7 @@
       "sinceId": "2137619269257191865",
       "lastCheckedAt": "2026-12-29T16:49:34.350Z",
       "lastSuccessAt": "2026-12-29T16:49:34.350Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 326,
       "latestObservedPost": {
         "id": "2137619269257191865",
@@ -120,7 +120,7 @@
       "sinceId": "2137937861932695759",
       "lastCheckedAt": "2026-12-29T16:49:36.783Z",
       "lastSuccessAt": "2026-12-29T16:49:36.783Z",
-      "lastRunStatus": "checked-4-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 234,
       "latestObservedPost": {
         "id": "2137937861932695759",
@@ -132,7 +132,7 @@
       }
     }
   },
-  "lastRunStatus": "checked-6-accounts",
+  "lastRunStatus": "degraded-3-of-6-accounts",
   "matches": [
     {
       "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
@@ -2267,7 +2267,9 @@
     "2137802625462522134": "6dfd83759beabc43d25799dcdb6c42c00000d1b63376319e241dacfcf2dd2c65",
     "2137805023992230190": "fe71d05f543ffa2e214a7576591039ab2958cff61e4a853655894583aafe7e98",
     "2137871442385719730": "0ec3d9b4802df49b5c6b2dae77b689826ec1cad0c0519d3931e6af758beb81fc",
-    "2137937861932695759": "b60feeec9f5800996ac276b3e90911295b3f636aca7cd9fe4433cbca5fc579bf"
+    "2137937861932695759": "b60feeec9f5800996ac276b3e90911295b3f636aca7cd9fe4433cbca5fc579bf",
+    "2137980066672112019": "4bc0540da3fc503bc401997d005f60383cd0847f4de8b2b75f63f31e8318510e",
+    "2138024890246799435": "246346bab5d69558ecb689c3fbafc740ebb9ecf9614186ea28cabb9f22c569ab"
   },
   "eventParserVersion": 5
 }

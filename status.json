@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T16:49:36.792Z",
+  "updatedAt": "2026-12-29T22:28:57.685Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-29T16:49:36.783Z",
-    "lastSuccessAt": "2026-12-29T16:49:36.783Z",
-    "lastRunStatus": "checked-6-accounts"
+    "lastCheckedAt": "2026-12-29T22:28:55.132Z",
+    "lastSuccessAt": "2026-12-29T22:28:55.132Z",
+    "lastRunStatus": "degraded-3-of-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2137937861932695759",
-    "text": "@misakagogogo @thsottiaux @OpenAI @DJIGlobal @0xmts @chefbrent 👀",
-    "url": "https://x.com/dkundel/status/2137937861932695759",
-    "postCreatedAt": "2026-12-29T15:44:41.000Z"
+    "id": "2138024890246799435",
+    "text": "@AdamHoltererer Need this for groceries",
+    "url": "https://x.com/thsottiaux/status/2138024890246799435",
+    "postCreatedAt": "2026-12-29T21:30:31.000Z"
   },
   "latest": {
     "reset": {
