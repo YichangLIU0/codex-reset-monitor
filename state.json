@@ -66,9 +66,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-27T16:38:37.567Z",
-      "lastSuccessAt": "2026-12-27T16:38:37.567Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-29T01:45:26.575Z",
+      "lastSuccessAt": "2026-12-29T01:45:26.575Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 144,
       "latestObservedPost": {
         "id": "2135793251282260248",
@@ -90,17 +90,17 @@
     "openaidevs": {
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
-      "sinceId": "2135893554274898085",
-      "lastCheckedAt": "2026-12-28T07:28:46.617Z",
-      "lastSuccessAt": "2026-12-28T07:28:46.617Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 324,
+      "sinceId": "2137619269257191865",
+      "lastCheckedAt": "2026-12-29T01:45:28.258Z",
+      "lastSuccessAt": "2026-12-29T01:45:28.258Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 326,
       "latestObservedPost": {
-        "id": "2135893554274898085",
-        "canonicalId": "2135893554274898085",
-        "text": "Sound generation is available on desktop and web for all paid ChatGPT plans.\n\nLearn more about the model behind these capabilities and how we’re developing them responsibly:\n\nhttps://t.co/fKUx5YRoIB",
-        "createdAt": "2026-12-24T00:21:20.000Z",
-        "url": "https://x.com/OpenAIDevs/status/2135893554274898085",
+        "id": "2137619269257191865",
+        "canonicalId": "2137619269257191865",
+        "text": "Previews support iPhone and iPad app development.\n\nOn ChatGPT Plus, Pro, or Business plans, select a cloud environment in Codex and start building:\n\nhttps://t.co/Yr4Iq5g3mo",
+        "createdAt": "2026-12-28T18:38:43.000Z",
+        "url": "https://x.com/OpenAIDevs/status/2137619269257191865",
         "media": []
       }
     },
@@ -117,22 +117,22 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2136847902551023954",
-      "lastCheckedAt": "2026-12-28T07:28:49.266Z",
-      "lastSuccessAt": "2026-12-28T07:28:49.266Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 223,
+      "sinceId": "2137654673834160475",
+      "lastCheckedAt": "2026-12-29T01:45:30.491Z",
+      "lastSuccessAt": "2026-12-29T01:45:30.491Z",
+      "lastRunStatus": "checked-7-posts",
+      "postsScanned": 230,
       "latestObservedPost": {
-        "id": "2136847902551023954",
-        "canonicalId": "2136847902551023954",
-        "text": "@reach_vb You finally had a winter one?",
-        "createdAt": "2026-12-26T15:33:35.000Z",
-        "url": "https://x.com/dkundel/status/2136847902551023954",
+        "id": "2137654673834160475",
+        "canonicalId": "2137654673834160475",
+        "text": "I love seeing how Astra can help bring creative ideas into reality ✨\n\nAlso I can never get enough of @covacut storytelling!",
+        "createdAt": "2026-12-28T20:59:24.000Z",
+        "url": "https://x.com/dkundel/status/2137654673834160475",
         "media": []
       }
     }
   },
-  "lastRunStatus": "degraded-0-of-6-accounts",
+  "lastRunStatus": "degraded-3-of-6-accounts",
   "matches": [
     {
       "version": "e88ec6ef19742469fe5493e123fcbc5571087219fcff318a20cbf1de26453168",
@@ -2248,7 +2248,16 @@
     "2137015359102402842": "ed58a42509ee68be0e996c24df8f6fdbf6cfba1f1f4a6a3e6f3e2fda5559162d",
     "2137031908076986797": "5b290d492b409bd5630a068c0f77f493ee3834da6e3b920462fe8bab48d1ed13",
     "2137032230476333092": "1ffe5133f44a04b220d37b0cb68a59cc193ba9b6add0dca4294511c523e65e9d",
-    "2137109245749575957": "0b5cc0e32aa9e1763072553068b4fe7f7c8a07a5aef1017a0b20716e21dfd4f6"
+    "2137109245749575957": "0b5cc0e32aa9e1763072553068b4fe7f7c8a07a5aef1017a0b20716e21dfd4f6",
+    "2137619257206976604": "b7d11530dea4043b9905a463c8f6682a3d2bf1f7bedc686049f489ede81edbfe",
+    "2137619269257191865": "558f08d22ef32bee29b2165ca3b88f214f09721d73ce0f43bc5805c402479db9",
+    "2137469792437272935": "3c0bc0ec28e08f985c31dbe0ce183231e9767628257b1e8e3dde68b9cacd1094",
+    "2137589045936951396": "aaddc2ba9ec6ed74a3b34224b1950d9254661b632c20e99e224ac16d4b632901",
+    "2137593528704192919": "3860f8767c2f679ff0b357f73429bac32af18ad74979cb5296263614459e7a80",
+    "2137633336323424725": "774e9bfd44a56136297ae7e8f39c07eb119a1d04ecb6bc1f8327fd11198aa72f",
+    "2137643814932378024": "8a2556f2c2dae48f7adf52928237a60a4a9d07e47d518e48c371c0857a2dc0ed",
+    "2137651626928136370": "3078be17cf36872a7803db8bbcad5fb45e284e7882118ae0d2a358ae656df9c4",
+    "2137654673834160475": "4f7aa946bc6d5d625ffe0b0117520988b16a1a65a525c4c7052daffbb33102f6"
   },
   "eventParserVersion": 5
 }

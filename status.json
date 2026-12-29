@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T18:03:16.045Z",
+  "updatedAt": "2026-12-29T01:45:30.503Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-28T07:28:49.266Z",
-    "lastSuccessAt": "2026-12-28T07:28:49.266Z",
-    "lastRunStatus": "degraded-0-of-6-accounts"
+    "lastCheckedAt": "2026-12-29T01:45:30.491Z",
+    "lastSuccessAt": "2026-12-29T01:45:30.491Z",
+    "lastRunStatus": "degraded-3-of-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2137109245749575957",
-    "text": "proof of the full Birch and Swinnerton-Dyer conjecture, including some related theory development:",
-    "url": "https://x.com/gdb/status/2137109245749575957",
-    "postCreatedAt": "2026-12-27T08:52:04.000Z"
+    "id": "2137654673834160475",
+    "text": "I love seeing how Astra can help bring creative ideas into reality ✨\n\nAlso I can never get enough of @covacut storytelling!",
+    "url": "https://x.com/dkundel/status/2137654673834160475",
+    "postCreatedAt": "2026-12-28T20:59:24.000Z"
   },
   "latest": {
     "reset": {
