@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T02:55:17.053Z",
+  "updatedAt": "2026-12-30T10:09:31.937Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-29T22:28:55.132Z",
-    "lastSuccessAt": "2026-12-29T22:28:55.132Z",
-    "lastRunStatus": "degraded-0-of-6-accounts"
+    "lastCheckedAt": "2026-12-30T10:09:29.507Z",
+    "lastSuccessAt": "2026-12-30T10:09:29.507Z",
+    "lastRunStatus": "degraded-2-of-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2138024890246799435",
-    "text": "@AdamHoltererer Need this for groceries",
-    "url": "https://x.com/thsottiaux/status/2138024890246799435",
-    "postCreatedAt": "2026-12-29T21:30:31.000Z"
+    "id": "2138187410047631381",
+    "text": "Time of the day should not matter.\n\nIf you can share more details in DM on history on/off then can take a look with the team, it definitely influences behavior based on past feedback and trajectories, but what you’re describing sounds more drastic.\n\nIf you want to truly push it, ask to increase the configuration for max subagents to 16 or 32 and use ultra.",
+    "url": "https://x.com/thsottiaux/status/2138187410047631381",
+    "postCreatedAt": "2026-12-30T08:16:18.000Z"
   },
   "latest": {
     "reset": {
