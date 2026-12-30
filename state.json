@@ -15,9 +15,9 @@
       "username": "thsottiaux",
       "userId": "1953337039510003712",
       "sinceId": "2138187410047631381",
-      "lastCheckedAt": "2026-12-30T10:09:28.991Z",
-      "lastSuccessAt": "2026-12-30T10:09:28.991Z",
-      "lastRunStatus": "checked-6-posts",
+      "lastCheckedAt": "2026-12-30T17:39:21.604Z",
+      "lastSuccessAt": "2026-12-30T17:39:21.604Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 587,
       "latestObservedPost": {
         "id": "2138187410047631381",
@@ -34,7 +34,7 @@
       "sinceId": "2136163636779642958",
       "lastCheckedAt": "2026-12-30T10:09:29.507Z",
       "lastSuccessAt": "2026-12-30T10:09:29.507Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 93,
       "latestObservedPost": {
         "id": "2136163636779642958",
@@ -66,9 +66,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-29T22:28:55.132Z",
-      "lastSuccessAt": "2026-12-29T22:28:55.132Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-30T17:39:24.113Z",
+      "lastSuccessAt": "2026-12-30T17:39:24.113Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 144,
       "latestObservedPost": {
         "id": "2135793251282260248",
@@ -90,17 +90,17 @@
     "openaidevs": {
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
-      "sinceId": "2137619269257191865",
-      "lastCheckedAt": "2026-12-29T16:49:34.350Z",
-      "lastSuccessAt": "2026-12-29T16:49:34.350Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 326,
+      "sinceId": "2137989118311170332",
+      "lastCheckedAt": "2026-12-30T17:39:25.255Z",
+      "lastSuccessAt": "2026-12-30T17:39:25.255Z",
+      "lastRunStatus": "checked-2-posts",
+      "postsScanned": 328,
       "latestObservedPost": {
-        "id": "2137619269257191865",
-        "canonicalId": "2137619269257191865",
-        "text": "Previews support iPhone and iPad app development.\n\nOn ChatGPT Plus, Pro, or Business plans, select a cloud environment in Codex and start building:\n\nhttps://t.co/Yr4Iq5g3mo",
-        "createdAt": "2026-12-28T18:38:43.000Z",
-        "url": "https://x.com/OpenAIDevs/status/2137619269257191865",
+        "id": "2137989118311170332",
+        "canonicalId": "2137989118311170332",
+        "text": "Learn how to prompt for individual sounds, simulate the acoustics of a space, and sync music and sound effects to the action on screen in your own games, videos, and worlds:\n\nhttps://t.co/UxhWqQEnyf",
+        "createdAt": "2026-12-29T19:08:22.000Z",
+        "url": "https://x.com/OpenAIDevs/status/2137989118311170332",
         "media": []
       }
     },
@@ -118,9 +118,9 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2137937861932695759",
-      "lastCheckedAt": "2026-12-29T16:49:36.783Z",
-      "lastSuccessAt": "2026-12-29T16:49:36.783Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-30T17:39:26.867Z",
+      "lastSuccessAt": "2026-12-30T17:39:26.867Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 234,
       "latestObservedPost": {
         "id": "2137937861932695759",
@@ -132,7 +132,7 @@
       }
     }
   },
-  "lastRunStatus": "degraded-2-of-6-accounts",
+  "lastRunStatus": "degraded-4-of-6-accounts",
   "matches": [
     {
       "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
@@ -2275,7 +2275,9 @@
     "2138087855608275015": "22bcd4f27dcc3cafd12886aacc1dcc26c9bbb2b479604c7251beb23381f10e8c",
     "2138183421675569180": "a32e25d80d219ad5301b244a626132a7105fffcaf02a957c7767c7947c3ef5cb",
     "2138184585750180332": "92d37eada460e333e21ad97c3516d3d33c79d17fd516fa2d50f240cc966140bf",
-    "2138187410047631381": "d9a0188fdacea8d9364b2a4f20c29302b2fdde073783c75a876112341a5235fc"
+    "2138187410047631381": "d9a0188fdacea8d9364b2a4f20c29302b2fdde073783c75a876112341a5235fc",
+    "2137989116163707147": "30edf18831be5f13e900e7111b6fc865bcfbef7041d395296fac62e9abd841a9",
+    "2137989118311170332": "febfbb52fb0c0ff4067f8a7dc655fd3cdfb6f137c4ec0c63064126bd2f6b19cd"
   },
   "eventParserVersion": 5
 }
