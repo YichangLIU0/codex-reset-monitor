@@ -17,7 +17,7 @@
       "sinceId": "2138708920264990785",
       "lastCheckedAt": "2026-12-31T18:54:00.222Z",
       "lastSuccessAt": "2026-12-31T18:54:00.222Z",
-      "lastRunStatus": "checked-8-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 605,
       "latestObservedPost": {
         "id": "2138708920264990785",
@@ -32,8 +32,8 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-31T18:54:00.842Z",
-      "lastSuccessAt": "2026-12-31T18:54:00.842Z",
+      "lastCheckedAt": "2026-12-31T23:56:37.467Z",
+      "lastSuccessAt": "2026-12-31T23:56:37.467Z",
       "lastRunStatus": "checked-0-posts",
       "postsScanned": 93,
       "latestObservedPost": {
@@ -51,7 +51,7 @@
       "sinceId": "2138580643252744533",
       "lastCheckedAt": "2026-12-31T18:54:03.140Z",
       "lastSuccessAt": "2026-12-31T18:54:03.140Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 195,
       "latestObservedPost": {
         "id": "2138580643252744533",
@@ -68,7 +68,7 @@
       "sinceId": "2135793251282260248",
       "lastCheckedAt": "2026-12-31T18:54:03.630Z",
       "lastSuccessAt": "2026-12-31T18:54:03.630Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 144,
       "latestObservedPost": {
         "id": "2135793251282260248",
@@ -93,7 +93,7 @@
       "sinceId": "2137989118311170332",
       "lastCheckedAt": "2026-12-31T18:54:04.953Z",
       "lastSuccessAt": "2026-12-31T18:54:04.953Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 328,
       "latestObservedPost": {
         "id": "2137989118311170332",
@@ -120,7 +120,7 @@
       "sinceId": "2138362583887577120",
       "lastCheckedAt": "2026-12-31T18:54:06.270Z",
       "lastSuccessAt": "2026-12-31T18:54:06.270Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 235,
       "latestObservedPost": {
         "id": "2138362583887577120",
@@ -132,12 +132,11 @@
       }
     }
   },
-  "lastRunStatus": "checked-6-accounts",
+  "lastRunStatus": "degraded-1-of-6-accounts",
   "matches": [
     {
       "version": "ca417bdafc3bb612ae6a1f32da681c8849f5e401947cb10db13d610316ff4e1d",
       "id": "2138509638547222619",
-      "canonicalId": "2138509638547222619",
       "text": "@Cowsep Tomorrow = Reset",
       "createdAt": "2026-12-31T05:36:44.000Z",
       "url": "https://x.com/thsottiaux/status/2138509638547222619",
@@ -157,15 +156,14 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-31T18:54:06.280Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-31T18:54:06.280Z"
+      ]
     },
     {
       "version": "5db4f6937a357c9db17c97277dddad26d61abdf59bdb56cc47ffadebf74b9090",
       "id": "2138488687654748540",
-      "canonicalId": "2138488687654748540",
       "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
       "createdAt": "2026-12-31T04:13:28.000Z",
       "url": "https://x.com/thsottiaux/status/2138488687654748540",
@@ -209,10 +207,10 @@
           }
         }
       ],
+      "notifiedAt": "2026-12-31T18:54:06.275Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2026-12-31T18:54:06.275Z"
+      ]
     },
     {
       "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
