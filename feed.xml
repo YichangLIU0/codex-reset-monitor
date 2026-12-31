@@ -4,8 +4,33 @@
     <title>Codex Reset Signal · @thsottiaux</title>
     <link>https://x.com/thsottiaux</link>
     <description>Actionable reset and bank-credit signals detected by codex-reset-signal.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 11:22:50 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:54:06 GMT</lastBuildDate>
     <generator>codex-reset-signal</generator>
+    <item>
+      <guid isPermaLink="false">2138488687654748540:reset</guid>
+      <title>Reset · scheduled · @thsottiaux</title>
+      <link>https://x.com/thsottiaux/status/2138488687654748540</link>
+      <pubDate>Thu, 31 Dec 2026 04:13:28 GMT</pubDate>
+      <category>reset</category>
+      <description>Reset · scheduled
+Time: 2027-12-30T08:13:28.000Z → 2027-12-31T08:13:28.000Z
+Note: 按配置假设原文时区为 America/Los_Angeles
+Evidence: In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one
+
+I want to say that we’re sorry.
+
+The amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.
+
+We gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.
+
+You shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.
+
+Many of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.
+
+Having reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.
+
+I know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.</description>
+    </item>
     <item>
       <guid isPermaLink="false">2137714741552595054:reset</guid>
       <title>Reset · scheduled · @thsottiaux</title>

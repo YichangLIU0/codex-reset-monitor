@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2138435659216089127",
-      "lastCheckedAt": "2026-12-31T03:25:00.098Z",
-      "lastSuccessAt": "2026-12-31T03:25:00.098Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 597,
+      "sinceId": "2138708920264990785",
+      "lastCheckedAt": "2026-12-31T18:54:00.222Z",
+      "lastSuccessAt": "2026-12-31T18:54:00.222Z",
+      "lastRunStatus": "checked-8-posts",
+      "postsScanned": 605,
       "latestObservedPost": {
-        "id": "2138435659216089127",
-        "canonicalId": "2138435659216089127",
-        "text": "@itssotsot OpenAI",
-        "createdAt": "2026-12-31T00:42:46.000Z",
-        "url": "https://x.com/thsottiaux/status/2138435659216089127",
+        "id": "2138708920264990785",
+        "canonicalId": "2138708920264990785",
+        "text": "Great questions. Let me go through them one by one\n\n> You mentioned the data reached your servers but went unused. Was that data retained anywhere, including logs or backups? And will previously collected data be permanently deleted?\n\nData was stored without processing. All data that unintentionally made it to our servers is in the process of being deleted and that deletion will be completed today.\n\n> Also, when did OpenAI first become aware of this issue?\n\nWe became aware of it a couple of hours ago some time after 7:30am, after which the investigation immediately started to understand the issue. We receive a too many GitHub issues to go through, but I am looking with the team for better ways to surface issues filed that are related to privacy & security.\n\n> Given that this dates back to June, will affected users be able to determine what information was collected from their machines?\n\nWe're deleting the data that made it to the servers by mistake and will not retain the data or any information about the data itself, which means that we won't be able to provide this information.",
+        "createdAt": "2026-12-31T18:48:36.000Z",
+        "url": "https://x.com/thsottiaux/status/2138708920264990785",
         "media": []
       }
     },
@@ -32,9 +32,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-31T03:25:00.838Z",
-      "lastSuccessAt": "2026-12-31T03:25:00.838Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-31T18:54:00.842Z",
+      "lastSuccessAt": "2026-12-31T18:54:00.842Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 93,
       "latestObservedPost": {
         "id": "2136163636779642958",
@@ -48,17 +48,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2138374030289772571",
-      "lastCheckedAt": "2026-12-31T03:25:02.905Z",
-      "lastSuccessAt": "2026-12-31T03:25:02.905Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 194,
+      "sinceId": "2138580643252744533",
+      "lastCheckedAt": "2026-12-31T18:54:03.140Z",
+      "lastSuccessAt": "2026-12-31T18:54:03.140Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 195,
       "latestObservedPost": {
-        "id": "2138374030289772571",
-        "canonicalId": "2138374030289772571",
-        "text": "skydive for small businesses:",
-        "createdAt": "2026-12-30T20:37:52.000Z",
-        "url": "https://x.com/gdb/status/2138374030289772571",
+        "id": "2138580643252744533",
+        "canonicalId": "2138580643252744533",
+        "text": "Astra for creating a new kind of game:",
+        "createdAt": "2026-12-31T10:18:52.000Z",
+        "url": "https://x.com/gdb/status/2138580643252744533",
         "media": []
       }
     },
@@ -66,9 +66,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-31T03:25:03.886Z",
-      "lastSuccessAt": "2026-12-31T03:25:03.886Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-31T18:54:03.630Z",
+      "lastSuccessAt": "2026-12-31T18:54:03.630Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 144,
       "latestObservedPost": {
         "id": "2135793251282260248",
@@ -91,9 +91,9 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2137989118311170332",
-      "lastCheckedAt": "2026-12-30T17:39:25.255Z",
-      "lastSuccessAt": "2026-12-30T17:39:25.255Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-31T18:54:04.953Z",
+      "lastSuccessAt": "2026-12-31T18:54:04.953Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 328,
       "latestObservedPost": {
         "id": "2137989118311170332",
@@ -118,9 +118,9 @@
       "username": "dkundel",
       "userId": "53388766",
       "sinceId": "2138362583887577120",
-      "lastCheckedAt": "2026-12-31T03:25:07.205Z",
-      "lastSuccessAt": "2026-12-31T03:25:07.205Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-31T18:54:06.270Z",
+      "lastSuccessAt": "2026-12-31T18:54:06.270Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 235,
       "latestObservedPost": {
         "id": "2138362583887577120",
@@ -132,8 +132,88 @@
       }
     }
   },
-  "lastRunStatus": "degraded-0-of-6-accounts",
+  "lastRunStatus": "checked-6-accounts",
   "matches": [
+    {
+      "version": "ca417bdafc3bb612ae6a1f32da681c8849f5e401947cb10db13d610316ff4e1d",
+      "id": "2138509638547222619",
+      "canonicalId": "2138509638547222619",
+      "text": "@Cowsep Tomorrow = Reset",
+      "createdAt": "2026-12-31T05:36:44.000Z",
+      "url": "https://x.com/thsottiaux/status/2138509638547222619",
+      "media": [],
+      "detectedAt": "2026-12-31T18:54:00.220Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@Cowsep Tomorrow = Reset",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@Cowsep Tomorrow = Reset",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-31T18:54:06.280Z"
+    },
+    {
+      "version": "5db4f6937a357c9db17c97277dddad26d61abdf59bdb56cc47ffadebf74b9090",
+      "id": "2138488687654748540",
+      "canonicalId": "2138488687654748540",
+      "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+      "createdAt": "2026-12-31T04:13:28.000Z",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "media": [],
+      "detectedAt": "2026-12-31T18:54:00.218Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Humans here decide when to reset your rate limits",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Humans here decide when to reset your rate limits",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "I know some of you trust me less now when I say that was the last reset of the year",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "I know some of you trust me less now when I say that was the last reset of the year",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one",
+          "time": {
+            "kind": "date",
+            "start": "2027-12-30T08:13:28.000Z",
+            "end": "2027-12-31T08:13:28.000Z",
+            "evidence": "the year",
+            "note": "按配置假设原文时区为 America/Los_Angeles"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2026-12-31T18:54:06.275Z"
+    },
     {
       "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
       "id": "2137714741552595054",
@@ -640,60 +720,6 @@
         }
       ],
       "notifiedAt": "2026-11-11T09:52:34.146Z",
-      "channels": [
-        "github-actions"
-      ]
-    },
-    {
-      "version": "968ea4e2d85d2fccdde068e8c8c332ee6bf0c9be3748cd7bfc83a6b8dbfa8074",
-      "id": "2119308687676432672",
-      "text": "@ForwardEditor We hesitated to embed https://t.co/TnRNoyTR5X into the codex app to make sense of the resets, but decided against it.",
-      "createdAt": "2026-11-08T05:59:00.000Z",
-      "url": "https://x.com/thsottiaux/status/2119308687676432672",
-      "media": [],
-      "detectedAt": "2026-11-08T07:52:25.980Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@ForwardEditor We hesitated to embed https://t.co/TnRNoyTR5X into the codex app to make sense of the resets, but decided against it",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@ForwardEditor We hesitated to embed https://t.co/TnRNoyTR5X into the codex app to make sense of the resets, but decided against it",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "notifiedAt": "2026-11-08T07:52:29.288Z",
-      "channels": [
-        "github-actions"
-      ]
-    },
-    {
-      "version": "6a0352a666b5c4ffc34f77971b93a57597a5bdeb2dead2d594cb6421abdce663",
-      "id": "2116942192497533418",
-      "text": "@TokenGremlin I demand a banked reset",
-      "createdAt": "2026-11-01T17:15:24.000Z",
-      "url": "https://x.com/thsottiaux/status/2116942192497533418",
-      "media": [],
-      "detectedAt": "2026-11-01T17:56:43.556Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@TokenGremlin I demand a banked reset",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@TokenGremlin I demand a banked reset",
-            "note": "原文没有可确定的时间"
-          }
-        }
-      ],
-      "notifiedAt": "2026-11-01T17:56:47.797Z",
       "channels": [
         "github-actions"
       ]
@@ -2291,7 +2317,16 @@
     "2138065276310896829": "76cd96549dc99150297e572eeee02c211c7340493180e772c734a0a5e67e215d",
     "2138115213119631655": "e0c37aa9196b8e33fb8ebb3824e6eb97aa24128baedfd5b22ff1578e0af8195f",
     "2138374030289772571": "d56732e6b82e217539350877576e865e51db8c639bcf20cb8bb29b2f321d4924",
-    "2138362583887577120": "88bddf96303bb1a00a519aff17e3d3c76ef6dfa636b8152375ce11fba368532b"
+    "2138362583887577120": "88bddf96303bb1a00a519aff17e3d3c76ef6dfa636b8152375ce11fba368532b",
+    "2138488687654748540": "5db4f6937a357c9db17c97277dddad26d61abdf59bdb56cc47ffadebf74b9090",
+    "2138490146693820855": "25c76f0eb4bbd5507eff91f6400ee7623068aa4b4ca2a755179aca7ae6233028",
+    "2138509638547222619": "ca417bdafc3bb612ae6a1f32da681c8849f5e401947cb10db13d610316ff4e1d",
+    "2138509895813218755": "34ff762d787492c30a4d61720970e4a746d91a9d0e8e9444019137ebca662f9b",
+    "2138543053027909717": "313063e455b13601f699044639d2fce47b5f39256162e3d54bd4dac3ef4546aa",
+    "2138705110570336332": "a35828eaf96f6b5b8bc5059b1e125fdcc98ddca0bdbda4cec32ee17d0d211c74",
+    "2138705787627417750": "b590c9e29980ad2034500f86a08517fbbd13d4353a11c2641657f6239c23dd90",
+    "2138708920264990785": "e322a07ee9818aab8cd37c255073764c15fcf055fadd6dadf62fdb53a027a74a",
+    "2138580643252744533": "9c2774f5e30d6a85ede69eaac82aff333fb3fcfae359cb9a828a6984d74d1f33"
   },
   "eventParserVersion": 5
 }

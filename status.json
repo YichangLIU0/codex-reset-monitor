@@ -1,38 +1,62 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T11:22:50.018Z",
+  "updatedAt": "2026-12-31T18:54:06.290Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-31T03:25:07.205Z",
-    "lastSuccessAt": "2026-12-31T03:25:07.205Z",
-    "lastRunStatus": "degraded-0-of-6-accounts"
+    "lastCheckedAt": "2026-12-31T18:54:06.270Z",
+    "lastSuccessAt": "2026-12-31T18:54:06.270Z",
+    "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2138435659216089127",
-    "text": "@itssotsot OpenAI",
-    "url": "https://x.com/thsottiaux/status/2138435659216089127",
-    "postCreatedAt": "2026-12-31T00:42:46.000Z"
+    "id": "2138708920264990785",
+    "text": "Great questions. Let me go through them one by one\n\n> You mentioned the data reached your servers but went unused. Was that data retained anywhere, including logs or backups? And will previously collected data be permanently deleted?\n\nData was stored without processing. All data that unintentionally made it to our servers is in the process of being deleted and that deletion will be completed today.\n\n> Also, when did OpenAI first become aware of this issue?\n\nWe became aware of it a couple of hours ago some time after 7:30am, after which the investigation immediately started to understand the issue. We receive a too many GitHub issues to go through, but I am looking with the team for better ways to surface issues filed that are related to privacy & security.\n\n> Given that this dates back to June, will affected users be able to determine what information was collected from their machines?\n\nWe're deleting the data that made it to the servers by mistake and will not retain the data or any information about the data itself, which means that we won't be able to provide this information.",
+    "url": "https://x.com/thsottiaux/status/2138708920264990785",
+    "postCreatedAt": "2026-12-31T18:48:36.000Z"
   },
   "latest": {
     "reset": {
-      "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
-      "id": "2137714741552595054",
-      "text": "@mgeorgi We will reset again tomorrow",
-      "url": "https://x.com/thsottiaux/status/2137714741552595054",
-      "postCreatedAt": "2026-12-29T00:58:05.000Z",
-      "detectedAt": "2026-12-29T08:50:57.983Z",
+      "version": "5db4f6937a357c9db17c97277dddad26d61abdf59bdb56cc47ffadebf74b9090",
+      "id": "2138488687654748540",
+      "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "postCreatedAt": "2026-12-31T04:13:28.000Z",
+      "detectedAt": "2026-12-31T18:54:00.218Z",
       "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Humans here decide when to reset your rate limits",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Humans here decide when to reset your rate limits",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "I know some of you trust me less now when I say that was the last reset of the year",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "I know some of you trust me less now when I say that was the last reset of the year",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
         {
           "type": "reset",
           "status": "scheduled",
-          "evidence": "@mgeorgi We will reset again tomorrow",
+          "evidence": "In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one",
           "time": {
             "kind": "date",
-            "start": "2026-12-29T08:58:05.000Z",
-            "end": "2026-12-30T08:58:05.000Z",
-            "evidence": "tomorrow",
+            "start": "2027-12-30T08:13:28.000Z",
+            "end": "2027-12-31T08:13:28.000Z",
+            "evidence": "the year",
             "note": "按配置假设原文时区为 America/Los_Angeles"
           }
         }
@@ -67,6 +91,78 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "ca417bdafc3bb612ae6a1f32da681c8849f5e401947cb10db13d610316ff4e1d",
+      "id": "2138509638547222619",
+      "text": "@Cowsep Tomorrow = Reset",
+      "url": "https://x.com/thsottiaux/status/2138509638547222619",
+      "postCreatedAt": "2026-12-31T05:36:44.000Z",
+      "detectedAt": "2026-12-31T18:54:00.220Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@Cowsep Tomorrow = Reset",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@Cowsep Tomorrow = Reset",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
+    {
+      "version": "5db4f6937a357c9db17c97277dddad26d61abdf59bdb56cc47ffadebf74b9090",
+      "id": "2138488687654748540",
+      "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "postCreatedAt": "2026-12-31T04:13:28.000Z",
+      "detectedAt": "2026-12-31T18:54:00.218Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Humans here decide when to reset your rate limits",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Humans here decide when to reset your rate limits",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "I know some of you trust me less now when I say that was the last reset of the year",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "I know some of you trust me less now when I say that was the last reset of the year",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        },
+        {
+          "type": "reset",
+          "status": "scheduled",
+          "evidence": "In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one",
+          "time": {
+            "kind": "date",
+            "start": "2027-12-30T08:13:28.000Z",
+            "end": "2027-12-31T08:13:28.000Z",
+            "evidence": "the year",
+            "note": "按配置假设原文时区为 America/Los_Angeles"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     {
       "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
       "id": "2137714741552595054",
@@ -501,54 +597,6 @@
             "end": null,
             "evidence": "It’s been a while without resets",
             "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "deliveryChannels": [],
-      "origin": "live"
-    },
-    {
-      "version": "968ea4e2d85d2fccdde068e8c8c332ee6bf0c9be3748cd7bfc83a6b8dbfa8074",
-      "id": "2119308687676432672",
-      "text": "@ForwardEditor We hesitated to embed https://t.co/TnRNoyTR5X into the codex app to make sense of the resets, but decided against it.",
-      "url": "https://x.com/thsottiaux/status/2119308687676432672",
-      "postCreatedAt": "2026-11-08T05:59:00.000Z",
-      "detectedAt": "2026-11-08T07:52:25.980Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@ForwardEditor We hesitated to embed https://t.co/TnRNoyTR5X into the codex app to make sense of the resets, but decided against it",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@ForwardEditor We hesitated to embed https://t.co/TnRNoyTR5X into the codex app to make sense of the resets, but decided against it",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "deliveryChannels": [],
-      "origin": "live"
-    },
-    {
-      "version": "6a0352a666b5c4ffc34f77971b93a57597a5bdeb2dead2d594cb6421abdce663",
-      "id": "2116942192497533418",
-      "text": "@TokenGremlin I demand a banked reset",
-      "url": "https://x.com/thsottiaux/status/2116942192497533418",
-      "postCreatedAt": "2026-11-01T17:15:24.000Z",
-      "detectedAt": "2026-11-01T17:56:43.556Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "@TokenGremlin I demand a banked reset",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "@TokenGremlin I demand a banked reset",
-            "note": "原文没有可确定的时间"
           }
         }
       ],
