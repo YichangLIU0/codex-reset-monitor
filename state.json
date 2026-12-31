@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2138187410047631381",
-      "lastCheckedAt": "2026-12-30T17:39:21.604Z",
-      "lastSuccessAt": "2026-12-30T17:39:21.604Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 587,
+      "sinceId": "2138435659216089127",
+      "lastCheckedAt": "2026-12-31T03:25:00.098Z",
+      "lastSuccessAt": "2026-12-31T03:25:00.098Z",
+      "lastRunStatus": "checked-10-posts",
+      "postsScanned": 597,
       "latestObservedPost": {
-        "id": "2138187410047631381",
-        "canonicalId": "2138187410047631381",
-        "text": "Time of the day should not matter.\n\nIf you can share more details in DM on history on/off then can take a look with the team, it definitely influences behavior based on past feedback and trajectories, but what you’re describing sounds more drastic.\n\nIf you want to truly push it, ask to increase the configuration for max subagents to 16 or 32 and use ultra.",
-        "createdAt": "2026-12-30T08:16:18.000Z",
-        "url": "https://x.com/thsottiaux/status/2138187410047631381",
+        "id": "2138435659216089127",
+        "canonicalId": "2138435659216089127",
+        "text": "@itssotsot OpenAI",
+        "createdAt": "2026-12-31T00:42:46.000Z",
+        "url": "https://x.com/thsottiaux/status/2138435659216089127",
         "media": []
       }
     },
@@ -32,9 +32,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-30T10:09:29.507Z",
-      "lastSuccessAt": "2026-12-30T10:09:29.507Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-31T03:25:00.838Z",
+      "lastSuccessAt": "2026-12-31T03:25:00.838Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 93,
       "latestObservedPost": {
         "id": "2136163636779642958",
@@ -48,17 +48,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2137437198291255308",
-      "lastCheckedAt": "2026-12-29T16:49:31.805Z",
-      "lastSuccessAt": "2026-12-29T16:49:31.805Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 191,
+      "sinceId": "2138374030289772571",
+      "lastCheckedAt": "2026-12-31T03:25:02.905Z",
+      "lastSuccessAt": "2026-12-31T03:25:02.905Z",
+      "lastRunStatus": "checked-3-posts",
+      "postsScanned": 194,
       "latestObservedPost": {
-        "id": "2137437198291255308",
-        "canonicalId": "2137437198291255308",
-        "text": "using skydive is living in the future",
-        "createdAt": "2026-12-28T06:35:14.000Z",
-        "url": "https://x.com/gdb/status/2137437198291255308",
+        "id": "2138374030289772571",
+        "canonicalId": "2138374030289772571",
+        "text": "skydive for small businesses:",
+        "createdAt": "2026-12-30T20:37:52.000Z",
+        "url": "https://x.com/gdb/status/2138374030289772571",
         "media": []
       }
     },
@@ -66,9 +66,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-30T17:39:24.113Z",
-      "lastSuccessAt": "2026-12-30T17:39:24.113Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2026-12-31T03:25:03.886Z",
+      "lastSuccessAt": "2026-12-31T03:25:03.886Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 144,
       "latestObservedPost": {
         "id": "2135793251282260248",
@@ -117,22 +117,22 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2137937861932695759",
-      "lastCheckedAt": "2026-12-30T17:39:26.867Z",
-      "lastSuccessAt": "2026-12-30T17:39:26.867Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 234,
+      "sinceId": "2138362583887577120",
+      "lastCheckedAt": "2026-12-31T03:25:07.205Z",
+      "lastSuccessAt": "2026-12-31T03:25:07.205Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 235,
       "latestObservedPost": {
-        "id": "2137937861932695759",
-        "canonicalId": "2137937861932695759",
-        "text": "@misakagogogo @thsottiaux @OpenAI @DJIGlobal @0xmts @chefbrent 👀",
-        "createdAt": "2026-12-29T15:44:41.000Z",
-        "url": "https://x.com/dkundel/status/2137937861932695759",
+        "id": "2138362583887577120",
+        "canonicalId": "2138362583887577120",
+        "text": "@altryne Can you shoot me a feedback ID with an example?",
+        "createdAt": "2026-12-30T19:52:23.000Z",
+        "url": "https://x.com/dkundel/status/2138362583887577120",
         "media": []
       }
     }
   },
-  "lastRunStatus": "degraded-0-of-6-accounts",
+  "lastRunStatus": "degraded-5-of-6-accounts",
   "matches": [
     {
       "version": "bce5fc67835037a995615cf811134f7660b7efde4f80ba2b05f2dae8fd944292",
@@ -2277,7 +2277,21 @@
     "2138184585750180332": "92d37eada460e333e21ad97c3516d3d33c79d17fd516fa2d50f240cc966140bf",
     "2138187410047631381": "d9a0188fdacea8d9364b2a4f20c29302b2fdde073783c75a876112341a5235fc",
     "2137989116163707147": "30edf18831be5f13e900e7111b6fc865bcfbef7041d395296fac62e9abd841a9",
-    "2137989118311170332": "febfbb52fb0c0ff4067f8a7dc655fd3cdfb6f137c4ec0c63064126bd2f6b19cd"
+    "2137989118311170332": "febfbb52fb0c0ff4067f8a7dc655fd3cdfb6f137c4ec0c63064126bd2f6b19cd",
+    "2138391202001297668": "e92c08abcf5bf48758c0a19e62db05e97197477cdd8c9d40859d3757931bf4c6",
+    "2138391633905508386": "a6ca3e434b7f40fd166d9da359df4648fd087cd662f9799b4da78b6266901088",
+    "2138392508099121291": "69a5dfeae3a30ae006dcfbd86f33aeb4939be113ea4dce59f453ecf3a5a13556",
+    "2138396989427707926": "552e65ff313bebb90459a08f1cb13a7d34483f253dc893fe6ea81b8105a60bfe",
+    "2138400778054504849": "b589123eeaa2b299dc8f29065a56a8791270b947c9814a70f608154a39ad7a7e",
+    "2138401327361507837": "aec496f230e24375140e7644f7b7eebbeb409f86e8246ec2a9e2e28ca4568ade",
+    "2138418160546218012": "8cb1e0e1117e455c37eb4908635b8c894bd837b38d2dded47f6c04c3860ad842",
+    "2138427656140116438": "5e63f90224ce604bbf7adc0dee25377f552d0be37e7e60f64408e50ec5be4c2a",
+    "2138433617319936035": "38c46c76d7c14558666d165bb85ec4a66c4468e02697691c2a3655e9a55c3901",
+    "2138435659216089127": "0a43d9175dc729f99f0023f912a98856f6869030424af4ade9138e18cde2994a",
+    "2138065276310896829": "76cd96549dc99150297e572eeee02c211c7340493180e772c734a0a5e67e215d",
+    "2138115213119631655": "e0c37aa9196b8e33fb8ebb3824e6eb97aa24128baedfd5b22ff1578e0af8195f",
+    "2138374030289772571": "d56732e6b82e217539350877576e865e51db8c639bcf20cb8bb29b2f321d4924",
+    "2138362583887577120": "88bddf96303bb1a00a519aff17e3d3c76ef6dfa636b8152375ce11fba368532b"
   },
   "eventParserVersion": 5
 }
