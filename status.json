@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T05:13:52.779Z",
+  "updatedAt": "2027-01-01T13:41:03.606Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2026-12-31T23:56:37.467Z",
-    "lastSuccessAt": "2026-12-31T23:56:37.467Z",
-    "lastRunStatus": "degraded-0-of-6-accounts"
+    "lastCheckedAt": "2027-01-01T13:40:57.714Z",
+    "lastSuccessAt": "2027-01-01T13:40:57.714Z",
+    "lastRunStatus": "degraded-1-of-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2138708920264990785",
-    "text": "Great questions. Let me go through them one by one\n\n> You mentioned the data reached your servers but went unused. Was that data retained anywhere, including logs or backups? And will previously collected data be permanently deleted?\n\nData was stored without processing. All data that unintentionally made it to our servers is in the process of being deleted and that deletion will be completed today.\n\n> Also, when did OpenAI first become aware of this issue?\n\nWe became aware of it a couple of hours ago some time after 7:30am, after which the investigation immediately started to understand the issue. We receive a too many GitHub issues to go through, but I am looking with the team for better ways to surface issues filed that are related to privacy & security.\n\n> Given that this dates back to June, will affected users be able to determine what information was collected from their machines?\n\nWe're deleting the data that made it to the servers by mistake and will not retain the data or any information about the data itself, which means that we won't be able to provide this information.",
-    "url": "https://x.com/thsottiaux/status/2138708920264990785",
-    "postCreatedAt": "2026-12-31T18:48:36.000Z"
+    "id": "2138919977566765506",
+    "text": "@davis7 Theo started a lab?",
+    "url": "https://x.com/thsottiaux/status/2138919977566765506",
+    "postCreatedAt": "2027-01-01T08:47:16.000Z"
   },
   "latest": {
     "reset": {
@@ -91,6 +91,30 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "1539e4e17da61aeed25af07fb4205f0207c2573b901aa8ef6c0fd22248834533",
+      "id": "2138805081932001443",
+      "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.",
+      "url": "https://x.com/thsottiaux/status/2138805081932001443",
+      "postCreatedAt": "2027-01-01T01:10:43.000Z",
+      "detectedAt": "2027-01-01T13:40:57.713Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Enjoy a full usage reset to start the year in style",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Enjoy a full usage reset to start the year in style",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     {
       "version": "ca417bdafc3bb612ae6a1f32da681c8849f5e401947cb10db13d610316ff4e1d",
       "id": "2138509638547222619",
@@ -573,30 +597,6 @@
             "end": null,
             "evidence": "Perhaps also a good time for a banked reset",
             "note": "原文没有可确定的时间"
-          }
-        }
-      ],
-      "deliveryChannels": [],
-      "origin": "live"
-    },
-    {
-      "version": "a6fabd09590cac47be5bd963153253f6474ae46827adab01a0182a0b02185c1d",
-      "id": "2120410006273380750",
-      "text": "It’s been a while without resets. Maybe I should come back out of the basement",
-      "url": "https://x.com/thsottiaux/status/2120410006273380750",
-      "postCreatedAt": "2026-11-11T06:55:15.000Z",
-      "detectedAt": "2026-11-11T09:52:30.443Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "It’s been a while without resets",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "It’s been a while without resets",
-            "note": "未形成明确的重置承诺或完成确认"
           }
         }
       ],

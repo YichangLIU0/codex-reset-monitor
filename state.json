@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2138708920264990785",
-      "lastCheckedAt": "2026-12-31T18:54:00.222Z",
-      "lastSuccessAt": "2026-12-31T18:54:00.222Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 605,
+      "sinceId": "2138919977566765506",
+      "lastCheckedAt": "2027-01-01T13:40:57.714Z",
+      "lastSuccessAt": "2027-01-01T13:40:57.714Z",
+      "lastRunStatus": "checked-8-posts",
+      "postsScanned": 613,
       "latestObservedPost": {
-        "id": "2138708920264990785",
-        "canonicalId": "2138708920264990785",
-        "text": "Great questions. Let me go through them one by one\n\n> You mentioned the data reached your servers but went unused. Was that data retained anywhere, including logs or backups? And will previously collected data be permanently deleted?\n\nData was stored without processing. All data that unintentionally made it to our servers is in the process of being deleted and that deletion will be completed today.\n\n> Also, when did OpenAI first become aware of this issue?\n\nWe became aware of it a couple of hours ago some time after 7:30am, after which the investigation immediately started to understand the issue. We receive a too many GitHub issues to go through, but I am looking with the team for better ways to surface issues filed that are related to privacy & security.\n\n> Given that this dates back to June, will affected users be able to determine what information was collected from their machines?\n\nWe're deleting the data that made it to the servers by mistake and will not retain the data or any information about the data itself, which means that we won't be able to provide this information.",
-        "createdAt": "2026-12-31T18:48:36.000Z",
-        "url": "https://x.com/thsottiaux/status/2138708920264990785",
+        "id": "2138919977566765506",
+        "canonicalId": "2138919977566765506",
+        "text": "@davis7 Theo started a lab?",
+        "createdAt": "2027-01-01T08:47:16.000Z",
+        "url": "https://x.com/thsottiaux/status/2138919977566765506",
         "media": []
       }
     },
@@ -132,8 +132,36 @@
       }
     }
   },
-  "lastRunStatus": "degraded-0-of-6-accounts",
+  "lastRunStatus": "degraded-1-of-6-accounts",
   "matches": [
+    {
+      "version": "1539e4e17da61aeed25af07fb4205f0207c2573b901aa8ef6c0fd22248834533",
+      "id": "2138805081932001443",
+      "canonicalId": "2138805081932001443",
+      "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.",
+      "createdAt": "2027-01-01T01:10:43.000Z",
+      "url": "https://x.com/thsottiaux/status/2138805081932001443",
+      "media": [],
+      "detectedAt": "2027-01-01T13:40:57.713Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "Enjoy a full usage reset to start the year in style",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "Enjoy a full usage reset to start the year in style",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2027-01-01T13:41:03.597Z"
+    },
     {
       "version": "ca417bdafc3bb612ae6a1f32da681c8849f5e401947cb10db13d610316ff4e1d",
       "id": "2138509638547222619",
@@ -691,33 +719,6 @@
         }
       ],
       "notifiedAt": "2026-11-11T09:52:34.151Z",
-      "channels": [
-        "github-actions"
-      ]
-    },
-    {
-      "version": "a6fabd09590cac47be5bd963153253f6474ae46827adab01a0182a0b02185c1d",
-      "id": "2120410006273380750",
-      "text": "It’s been a while without resets. Maybe I should come back out of the basement",
-      "createdAt": "2026-11-11T06:55:15.000Z",
-      "url": "https://x.com/thsottiaux/status/2120410006273380750",
-      "media": [],
-      "detectedAt": "2026-11-11T09:52:30.443Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "It’s been a while without resets",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "It’s been a while without resets",
-            "note": "未形成明确的重置承诺或完成确认"
-          }
-        }
-      ],
-      "notifiedAt": "2026-11-11T09:52:34.146Z",
       "channels": [
         "github-actions"
       ]
@@ -2324,7 +2325,15 @@
     "2138705110570336332": "a35828eaf96f6b5b8bc5059b1e125fdcc98ddca0bdbda4cec32ee17d0d211c74",
     "2138705787627417750": "b590c9e29980ad2034500f86a08517fbbd13d4353a11c2641657f6239c23dd90",
     "2138708920264990785": "e322a07ee9818aab8cd37c255073764c15fcf055fadd6dadf62fdb53a027a74a",
-    "2138580643252744533": "9c2774f5e30d6a85ede69eaac82aff333fb3fcfae359cb9a828a6984d74d1f33"
+    "2138580643252744533": "9c2774f5e30d6a85ede69eaac82aff333fb3fcfae359cb9a828a6984d74d1f33",
+    "2138759663550452084": "0e87d97d8ffa2b6b55c09b19c83159b92687f4b3f4944d904ffd5e7ccf8ad563",
+    "2138805081932001443": "1539e4e17da61aeed25af07fb4205f0207c2573b901aa8ef6c0fd22248834533",
+    "2138859167104557308": "6924b20b3268b17c15945d69dcc6d1c71f04073a9b95b013c7a4d25f5cd1eebc",
+    "2138862147052646419": "6957375d5694f6a3fcf2cb3c370c28814267c1a8abd1d49abed31678e062fb97",
+    "2138880492208574536": "f647428c79c08aa439a2239b2ea44b20526eeed0b8ec58a138dcd0867f5c383b",
+    "2138880616880095266": "4e965c9f79ed5e14b91670073f64eaba02204228d1822a6bf1e4304c2d2a2d56",
+    "2138881242385063951": "86123072f1f16d98c26b0bc9376a8e055319b836cae3e35f678502d5be25d87a",
+    "2138919977566765506": "5b46265e62e5c91de61680ce2c9d85ea091ac19a04d4225097141314dd7dd88a"
   },
   "eventParserVersion": 5
 }
