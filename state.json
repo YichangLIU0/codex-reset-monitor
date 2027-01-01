@@ -17,7 +17,7 @@
       "sinceId": "2138919977566765506",
       "lastCheckedAt": "2027-01-01T13:40:57.714Z",
       "lastSuccessAt": "2027-01-01T13:40:57.714Z",
-      "lastRunStatus": "checked-8-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 613,
       "latestObservedPost": {
         "id": "2138919977566765506",
@@ -132,12 +132,11 @@
       }
     }
   },
-  "lastRunStatus": "degraded-1-of-6-accounts",
+  "lastRunStatus": "degraded-0-of-6-accounts",
   "matches": [
     {
       "version": "1539e4e17da61aeed25af07fb4205f0207c2573b901aa8ef6c0fd22248834533",
       "id": "2138805081932001443",
-      "canonicalId": "2138805081932001443",
       "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.",
       "createdAt": "2027-01-01T01:10:43.000Z",
       "url": "https://x.com/thsottiaux/status/2138805081932001443",
@@ -157,10 +156,10 @@
           }
         }
       ],
+      "notifiedAt": "2027-01-01T13:41:03.597Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2027-01-01T13:41:03.597Z"
+      ]
     },
     {
       "version": "ca417bdafc3bb612ae6a1f32da681c8849f5e401947cb10db13d610316ff4e1d",
