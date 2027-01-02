@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T21:00:21.444Z",
+  "updatedAt": "2027-01-02T01:53:37.455Z",
   "username": "thsottiaux",
   "keyword": "reset",
   "monitor": {
     "provider": "fxembed",
-    "lastCheckedAt": "2027-01-01T13:40:57.714Z",
-    "lastSuccessAt": "2027-01-01T13:40:57.714Z",
-    "lastRunStatus": "degraded-0-of-6-accounts"
+    "lastCheckedAt": "2027-01-02T01:53:37.436Z",
+    "lastSuccessAt": "2027-01-02T01:53:37.436Z",
+    "lastRunStatus": "checked-6-accounts"
   },
   "latestObservedPost": {
-    "id": "2138919977566765506",
-    "text": "@davis7 Theo started a lab?",
-    "url": "https://x.com/thsottiaux/status/2138919977566765506",
-    "postCreatedAt": "2027-01-01T08:47:16.000Z"
+    "id": "2139159805067776473",
+    "text": "@wesbos Is it going to be Grok Host? Will Next.js become Grok.js? 😄",
+    "url": "https://x.com/dkundel/status/2139159805067776473",
+    "postCreatedAt": "2027-01-02T00:40:15.000Z"
   },
   "latest": {
     "reset": {
@@ -91,6 +91,30 @@
     "bankExpiry": null
   },
   "recent": [
+    {
+      "version": "c93eaf9d1f5e676fcc577724fa3166c62ed9c30422540a6b73fdec7634b22d28",
+      "id": "2139094921131041121",
+      "text": "@trq212 @Yuchenj_UW Sir, I’m in charge of resets",
+      "url": "https://x.com/thsottiaux/status/2139094921131041121",
+      "postCreatedAt": "2027-01-01T20:22:26.000Z",
+      "detectedAt": "2027-01-02T01:53:31.759Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@trq212 @Yuchenj_UW Sir, I’m in charge of resets",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@trq212 @Yuchenj_UW Sir, I’m in charge of resets",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        }
+      ],
+      "deliveryChannels": [],
+      "origin": "live"
+    },
     {
       "version": "1539e4e17da61aeed25af07fb4205f0207c2573b901aa8ef6c0fd22248834533",
       "id": "2138805081932001443",
@@ -573,30 +597,6 @@
             "end": null,
             "evidence": "We shipped some good updates to dots today and the banked reset has been activated and should land in everyones accounts sometime soon!",
             "note": "讨论、请求、弱判断或否定，不代表已确认的重置"
-          }
-        }
-      ],
-      "deliveryChannels": [],
-      "origin": "live"
-    },
-    {
-      "version": "c579a4bdbfd63ee59b12e3cbf573c888c235cf951566a35314f55135a2a37573",
-      "id": "2120410480204525936",
-      "text": "Thursday is feeling codexy to me. Perhaps also a good time for a banked reset.",
-      "url": "https://x.com/thsottiaux/status/2120410480204525936",
-      "postCreatedAt": "2026-11-11T06:57:08.000Z",
-      "detectedAt": "2026-11-11T09:52:30.470Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Perhaps also a good time for a banked reset",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Perhaps also a good time for a banked reset",
-            "note": "原文没有可确定的时间"
           }
         }
       ],

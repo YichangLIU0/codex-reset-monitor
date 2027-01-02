@@ -14,17 +14,17 @@
     "thsottiaux": {
       "username": "thsottiaux",
       "userId": "1953337039510003712",
-      "sinceId": "2138919977566765506",
-      "lastCheckedAt": "2027-01-01T13:40:57.714Z",
-      "lastSuccessAt": "2027-01-01T13:40:57.714Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 613,
+      "sinceId": "2139132536202920400",
+      "lastCheckedAt": "2027-01-02T01:53:31.760Z",
+      "lastSuccessAt": "2027-01-02T01:53:31.760Z",
+      "lastRunStatus": "checked-5-posts",
+      "postsScanned": 618,
       "latestObservedPost": {
-        "id": "2138919977566765506",
-        "canonicalId": "2138919977566765506",
-        "text": "@davis7 Theo started a lab?",
-        "createdAt": "2027-01-01T08:47:16.000Z",
-        "url": "https://x.com/thsottiaux/status/2138919977566765506",
+        "id": "2139132536202920400",
+        "canonicalId": "2139132536202920400",
+        "text": "@nishffx We’re having a look. Also see DM",
+        "createdAt": "2027-01-01T22:51:54.000Z",
+        "url": "https://x.com/thsottiaux/status/2139132536202920400",
         "media": []
       }
     },
@@ -32,9 +32,9 @@
       "username": "sama",
       "userId": "1605",
       "sinceId": "2136163636779642958",
-      "lastCheckedAt": "2026-12-31T23:56:37.467Z",
-      "lastSuccessAt": "2026-12-31T23:56:37.467Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2027-01-02T01:53:32.387Z",
+      "lastSuccessAt": "2027-01-02T01:53:32.387Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 93,
       "latestObservedPost": {
         "id": "2136163636779642958",
@@ -48,17 +48,17 @@
     "gdb": {
       "username": "gdb",
       "userId": "162124540",
-      "sinceId": "2138580643252744533",
-      "lastCheckedAt": "2026-12-31T18:54:03.140Z",
-      "lastSuccessAt": "2026-12-31T18:54:03.140Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 195,
+      "sinceId": "2138839639616291045",
+      "lastCheckedAt": "2027-01-02T01:53:34.526Z",
+      "lastSuccessAt": "2027-01-02T01:53:34.526Z",
+      "lastRunStatus": "checked-1-posts",
+      "postsScanned": 196,
       "latestObservedPost": {
-        "id": "2138580643252744533",
-        "canonicalId": "2138580643252744533",
-        "text": "Astra for creating a new kind of game:",
-        "createdAt": "2026-12-31T10:18:52.000Z",
-        "url": "https://x.com/gdb/status/2138580643252744533",
+        "id": "2138839639616291045",
+        "canonicalId": "2138839639616291045",
+        "text": "skydive frees you from the UI",
+        "createdAt": "2027-01-01T03:28:02.000Z",
+        "url": "https://x.com/gdb/status/2138839639616291045",
         "media": []
       }
     },
@@ -66,9 +66,9 @@
       "username": "OpenAI",
       "userId": "4398626122",
       "sinceId": "2135793251282260248",
-      "lastCheckedAt": "2026-12-31T18:54:03.630Z",
-      "lastSuccessAt": "2026-12-31T18:54:03.630Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2027-01-02T01:53:34.959Z",
+      "lastSuccessAt": "2027-01-02T01:53:34.959Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 144,
       "latestObservedPost": {
         "id": "2135793251282260248",
@@ -91,9 +91,9 @@
       "username": "OpenAIDevs",
       "userId": "1633874951508721686",
       "sinceId": "2137989118311170332",
-      "lastCheckedAt": "2026-12-31T18:54:04.953Z",
-      "lastSuccessAt": "2026-12-31T18:54:04.953Z",
-      "lastRunStatus": "collection-failed",
+      "lastCheckedAt": "2027-01-02T01:53:36.156Z",
+      "lastSuccessAt": "2027-01-02T01:53:36.156Z",
+      "lastRunStatus": "checked-0-posts",
       "postsScanned": 328,
       "latestObservedPost": {
         "id": "2137989118311170332",
@@ -117,23 +117,51 @@
     "dkundel": {
       "username": "dkundel",
       "userId": "53388766",
-      "sinceId": "2138362583887577120",
-      "lastCheckedAt": "2026-12-31T18:54:06.270Z",
-      "lastSuccessAt": "2026-12-31T18:54:06.270Z",
-      "lastRunStatus": "collection-failed",
-      "postsScanned": 235,
+      "sinceId": "2139159805067776473",
+      "lastCheckedAt": "2027-01-02T01:53:37.436Z",
+      "lastSuccessAt": "2027-01-02T01:53:37.436Z",
+      "lastRunStatus": "checked-9-posts",
+      "postsScanned": 244,
       "latestObservedPost": {
-        "id": "2138362583887577120",
-        "canonicalId": "2138362583887577120",
-        "text": "@altryne Can you shoot me a feedback ID with an example?",
-        "createdAt": "2026-12-30T19:52:23.000Z",
-        "url": "https://x.com/dkundel/status/2138362583887577120",
+        "id": "2139159805067776473",
+        "canonicalId": "2139159805067776473",
+        "text": "@wesbos Is it going to be Grok Host? Will Next.js become Grok.js? 😄",
+        "createdAt": "2027-01-02T00:40:15.000Z",
+        "url": "https://x.com/dkundel/status/2139159805067776473",
         "media": []
       }
     }
   },
-  "lastRunStatus": "degraded-0-of-6-accounts",
+  "lastRunStatus": "checked-6-accounts",
   "matches": [
+    {
+      "version": "c93eaf9d1f5e676fcc577724fa3166c62ed9c30422540a6b73fdec7634b22d28",
+      "id": "2139094921131041121",
+      "canonicalId": "2139094921131041121",
+      "text": "@trq212 @Yuchenj_UW Sir, I’m in charge of resets",
+      "createdAt": "2027-01-01T20:22:26.000Z",
+      "url": "https://x.com/thsottiaux/status/2139094921131041121",
+      "media": [],
+      "detectedAt": "2027-01-02T01:53:31.759Z",
+      "events": [
+        {
+          "type": "mention",
+          "status": "uncertain",
+          "evidence": "@trq212 @Yuchenj_UW Sir, I’m in charge of resets",
+          "time": {
+            "kind": "unknown",
+            "start": null,
+            "end": null,
+            "evidence": "@trq212 @Yuchenj_UW Sir, I’m in charge of resets",
+            "note": "未形成明确的重置承诺或完成确认"
+          }
+        }
+      ],
+      "channels": [
+        "github-actions"
+      ],
+      "notifiedAt": "2027-01-02T01:53:37.440Z"
+    },
     {
       "version": "1539e4e17da61aeed25af07fb4205f0207c2573b901aa8ef6c0fd22248834533",
       "id": "2138805081932001443",
@@ -691,33 +719,6 @@
         }
       ],
       "notifiedAt": "2026-11-13T01:20:23.775Z",
-      "channels": [
-        "github-actions"
-      ]
-    },
-    {
-      "version": "c579a4bdbfd63ee59b12e3cbf573c888c235cf951566a35314f55135a2a37573",
-      "id": "2120410480204525936",
-      "text": "Thursday is feeling codexy to me. Perhaps also a good time for a banked reset.",
-      "createdAt": "2026-11-11T06:57:08.000Z",
-      "url": "https://x.com/thsottiaux/status/2120410480204525936",
-      "media": [],
-      "detectedAt": "2026-11-11T09:52:30.470Z",
-      "events": [
-        {
-          "type": "mention",
-          "status": "uncertain",
-          "evidence": "Perhaps also a good time for a banked reset",
-          "time": {
-            "kind": "unknown",
-            "start": null,
-            "end": null,
-            "evidence": "Perhaps also a good time for a banked reset",
-            "note": "原文没有可确定的时间"
-          }
-        }
-      ],
-      "notifiedAt": "2026-11-11T09:52:34.151Z",
       "channels": [
         "github-actions"
       ]
@@ -2332,7 +2333,22 @@
     "2138880492208574536": "f647428c79c08aa439a2239b2ea44b20526eeed0b8ec58a138dcd0867f5c383b",
     "2138880616880095266": "4e965c9f79ed5e14b91670073f64eaba02204228d1822a6bf1e4304c2d2a2d56",
     "2138881242385063951": "86123072f1f16d98c26b0bc9376a8e055319b836cae3e35f678502d5be25d87a",
-    "2138919977566765506": "5b46265e62e5c91de61680ce2c9d85ea091ac19a04d4225097141314dd7dd88a"
+    "2138919977566765506": "5b46265e62e5c91de61680ce2c9d85ea091ac19a04d4225097141314dd7dd88a",
+    "2139094543618515440": "b316b3c2c38aa0c4ed150edbe5209261f85fb89385e935759aeebb91ae36490d",
+    "2139094703127871618": "c7ac821fde521a4e01ec4b4b1ab787e671e268f9259662650f53e96f5b7deb59",
+    "2139094921131041121": "c93eaf9d1f5e676fcc577724fa3166c62ed9c30422540a6b73fdec7634b22d28",
+    "2139126415882944938": "22f36d25086c7b0a06e6c3a74820fa788c7b20fe116d1a4841a9059eb46db82f",
+    "2139132536202920400": "b8723d41255911ee9ecf2014682c1f4c33488385f6e322b371f39ab4c150fb0b",
+    "2138839639616291045": "18d1b8038ddb12d2948b8c543c726b4d51ed9cf07361ce45f179157b507de21c",
+    "2138771385766089027": "33c7f2ea8a61999789b7e4d682313fc7e8dad937527fa574fe8792d4a38f79e5",
+    "2138786693398581677": "27ea80837ba717f2f9187e1d9e7f4d42fe8700d10d7ec5ff65538766a8674a51",
+    "2138788528352059844": "47554f4bf78fa7b38967f029389b2caba9fa2810b3cd7d2a8b44af9b7a6e4177",
+    "2138788606248718689": "30ea3c54ca4d825965c8a371db42ca43e59011a50ee4ccdb1a87db557935c012",
+    "2139014877725503898": "a0746682ae48b1d2beecd0fb38902128d52b7f1a08413859d186f3b2fd7327b4",
+    "2139095799321813021": "c302261074966c5b84b449d03d1607566b680593db22aa578610a15a1e63ce7e",
+    "2139158463448256935": "7a17544bb2b0ca63eb4592831ce1a12e82aef26eb596ace3db96e03056751dde",
+    "2139159015984931191": "7922988bd83878fcf9fec54ecb40c25a748bea0dd72d7cbda8e7cd6a5aa68886",
+    "2139159805067776473": "005e4db86e4bf9f8cd1340d486233913dc68d9be3cc3108490a2820d28bf0e10"
   },
   "eventParserVersion": 5
 }
