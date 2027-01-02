@@ -17,7 +17,7 @@
       "sinceId": "2139132536202920400",
       "lastCheckedAt": "2027-01-02T01:53:31.760Z",
       "lastSuccessAt": "2027-01-02T01:53:31.760Z",
-      "lastRunStatus": "checked-5-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 618,
       "latestObservedPost": {
         "id": "2139132536202920400",
@@ -34,7 +34,7 @@
       "sinceId": "2136163636779642958",
       "lastCheckedAt": "2027-01-02T01:53:32.387Z",
       "lastSuccessAt": "2027-01-02T01:53:32.387Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 93,
       "latestObservedPost": {
         "id": "2136163636779642958",
@@ -51,7 +51,7 @@
       "sinceId": "2138839639616291045",
       "lastCheckedAt": "2027-01-02T01:53:34.526Z",
       "lastSuccessAt": "2027-01-02T01:53:34.526Z",
-      "lastRunStatus": "checked-1-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 196,
       "latestObservedPost": {
         "id": "2138839639616291045",
@@ -68,7 +68,7 @@
       "sinceId": "2135793251282260248",
       "lastCheckedAt": "2027-01-02T01:53:34.959Z",
       "lastSuccessAt": "2027-01-02T01:53:34.959Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 144,
       "latestObservedPost": {
         "id": "2135793251282260248",
@@ -93,7 +93,7 @@
       "sinceId": "2137989118311170332",
       "lastCheckedAt": "2027-01-02T01:53:36.156Z",
       "lastSuccessAt": "2027-01-02T01:53:36.156Z",
-      "lastRunStatus": "checked-0-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 328,
       "latestObservedPost": {
         "id": "2137989118311170332",
@@ -120,7 +120,7 @@
       "sinceId": "2139159805067776473",
       "lastCheckedAt": "2027-01-02T01:53:37.436Z",
       "lastSuccessAt": "2027-01-02T01:53:37.436Z",
-      "lastRunStatus": "checked-9-posts",
+      "lastRunStatus": "collection-failed",
       "postsScanned": 244,
       "latestObservedPost": {
         "id": "2139159805067776473",
@@ -132,12 +132,11 @@
       }
     }
   },
-  "lastRunStatus": "checked-6-accounts",
+  "lastRunStatus": "degraded-0-of-6-accounts",
   "matches": [
     {
       "version": "c93eaf9d1f5e676fcc577724fa3166c62ed9c30422540a6b73fdec7634b22d28",
       "id": "2139094921131041121",
-      "canonicalId": "2139094921131041121",
       "text": "@trq212 @Yuchenj_UW Sir, I’m in charge of resets",
       "createdAt": "2027-01-01T20:22:26.000Z",
       "url": "https://x.com/thsottiaux/status/2139094921131041121",
@@ -157,10 +156,10 @@
           }
         }
       ],
+      "notifiedAt": "2027-01-02T01:53:37.440Z",
       "channels": [
         "github-actions"
-      ],
-      "notifiedAt": "2027-01-02T01:53:37.440Z"
+      ]
     },
     {
       "version": "1539e4e17da61aeed25af07fb4205f0207c2573b901aa8ef6c0fd22248834533",
